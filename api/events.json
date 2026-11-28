@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-28T17:31:23.706541",
-  "event_count": 36,
+  "last_updated": "2026-11-28T17:41:00.013046",
+  "event_count": 32,
   "events": {
     "events": [
       {
@@ -838,6 +838,14 @@
             "tokenApi": ""
           },
           {
+            "title": "PEACOCK ES - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/8lrksiilbb/out/v1/8461cf574b4647dcb7944109f1064495/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "086e9f0657cc57a1730f96ce68e49c88:a8bf90b6743586bf8f6c3d0fb39de42a",
+            "tokenApi": ""
+          },
+          {
             "title": "Live 1",
             "link": "https://chatgpt.hereisman.net/playlist/61270/load-playlist-multi?|Referer=https://gooz.aapmains.net",
             "logo": "",
@@ -891,6 +899,14 @@
           {
             "title": "USA NETWORK HD",
             "link": "https://chatgpt.hereisman.net/playlist/61269/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "HD SERVER ",
+            "link": "https://www.rtmpcdn.com/live/5a9cda05-3611-4759-b0d1-70ccde703dc3.m3u8",
             "logo": "",
             "type": 0,
             "api": "",
@@ -1095,6 +1111,14 @@
           {
             "title": "ESPN DEPORTES HD",
             "link": "https://chatgpt.hereisman.net/playlist/61271/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "HD SERVER",
+            "link": "https://www.rtmpcdn.com/live/86b34f09-f23d-44fd-8bcd-de8778ca1703.m3u8",
             "logo": "",
             "type": 0,
             "api": "",
@@ -1375,33 +1399,6 @@
         ]
       },
       {
-        "id": 15451,
-        "title": "Excelsior vs SC Telstar",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Excelsior",
-          "teamB": "SC Telstar",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/2967/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/2972/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/11/28 15:30:00 +0000",
-          "endTime": "2026/11/28 17:50:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.41/hls/KKKKAAAAQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
         "id": 15452,
         "title": "PSV Eindhoven vs Go Ahead Eagles",
         "image": "",
@@ -1451,87 +1448,6 @@
           "Status": "Upcoming",
           "startTime": "2026/11/28 20:00:00 +0000",
           "endTime": "2026/11/28 22:20:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "",
-            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
-        "id": 15454,
-        "title": "FC Arouca vs Rio Ave",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "FC Arouca",
-          "teamB": "Rio Ave",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/25777/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/3036/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/11/28 15:30:00 +0000",
-          "endTime": "2026/11/28 17:50:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.41/hls/KKKKAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
-        "id": 15455,
-        "title": "Moreirense vs Santa Clara",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Moreirense",
-          "teamB": "Santa Clara",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/3014/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/3011/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/11/28 15:30:00 +0000",
-          "endTime": "2026/11/28 17:50:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.41/hls/KKKKAAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
-        "id": 15456,
-        "title": "Academico Viseu FC vs FC Alverca",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Acad\u00e9mico Viseu FC",
-          "teamB": "FC Alverca",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/3022/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/190328/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Upcoming",
-          "startTime": "2026/11/28 18:00:00 +0000",
-          "endTime": "2026/11/28 20:20:00 +0000"
         },
         "channels_data": [
           {
