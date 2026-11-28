@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-28T17:11:01.624812",
-  "event_count": 39,
+  "last_updated": "2026-11-28T17:20:58.809848",
+  "event_count": 36,
   "events": {
     "events": [
       {
@@ -1028,41 +1028,6 @@
         ]
       },
       {
-        "id": 15425,
-        "title": "Malaga CF vs Athletic Club",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "M\u00e1laga CF",
-          "teamB": "Athletic Club",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/2830/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/2825/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/11/28 15:15:00 +0000",
-          "endTime": "2026/11/28 17:35:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "DAZN SPORTS - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/um0kkq6pea/out/v1/49c2ad5a13d14c4a895fb77f23f93fcb/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "c977d5dc5dd558690680f51ed66d948d:b8f0d19112c33479b9cfc6382beba457",
-            "tokenApi": ""
-          },
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.41/hls/KKKKAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
         "id": 15427,
         "title": "Elche vs Atletico Madrid",
         "image": "",
@@ -1420,6 +1385,14 @@
             "type": 7,
             "api": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",
             "tokenApi": ""
+          },
+          {
+            "title": "LOW SERVER ",
+            "link": "http://193.47.62.41/hls/HTTTTA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
           }
         ]
       },
@@ -1551,68 +1524,6 @@
           {
             "title": "",
             "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
-        "id": 15459,
-        "title": "Albacete Balompie vs CD Tenerife",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Albacete Balompi\u00e9",
-          "teamB": "CD Tenerife",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/2848/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/2822/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/11/28 15:15:00 +0000",
-          "endTime": "2026/11/28 17:35:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "LaLiga Hypermotion ",
-            "link": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
-        "id": 15460,
-        "title": "CD Eldense vs Girona FC",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "CD Eldense",
-          "teamB": "Girona FC",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/47321/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/24264/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/11/28 15:15:00 +0000",
-          "endTime": "2026/11/28 17:35:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "LaLiga Hypermotion ",
-            "link": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION2/dash_live_ez/HYPERMOTION2.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "5fc8da8b94c447468ffe392157f8c75e:333b934fdde4c1ee87e7f1c5dac4cb8f",
-            "tokenApi": ""
-          },
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.41/hls/KKKKA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
             "logo": "",
             "type": 0,
             "api": "",
