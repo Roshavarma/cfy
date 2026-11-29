@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T19:41:09.147677",
+  "last_updated": "2026-11-29T19:51:09.501352",
   "event_count": 50,
   "events": {
     "events": [
@@ -1050,11 +1050,19 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/2687/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/11/29 19:45:00 +0000",
           "endTime": "2026/11/29 22:05:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "PARAMOUNT+ - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/j2uj3on7o0/out/v1/95e8a32a8931478da4670891b75e176c/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "6a3a3fcea85366b86c33ac93b5b9b847:726c493e09fe43deab9cafda6d0b001d",
+            "tokenApi": ""
+          },
           {
             "title": "TNT SPORTS - AQ",
             "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
@@ -1136,7 +1144,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/2819/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Live",
+          "Status": "Finish",
           "startTime": "2026/11/29 17:30:00 +0000",
           "endTime": "2026/11/29 19:50:00 +0000"
         },
@@ -1219,7 +1227,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/1653/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/11/29 19:45:00 +0000",
           "endTime": "2026/11/29 22:05:00 +0000"
         },
@@ -1230,6 +1238,14 @@
             "logo": "",
             "type": 7,
             "api": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe",
+            "tokenApi": ""
+          },
+          {
+            "title": "DAZN SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f4iwda3trn/out/v1/98e15860204b4f9cad04a34ea986223f/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "e36a022ebb926c27be748120ee84ba25:38d6c1a6a72ccfa2de3ee87e7c4b9413",
             "tokenApi": ""
           }
         ]
@@ -1297,7 +1313,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/2850/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Live",
+          "Status": "Finish",
           "startTime": "2026/11/29 17:30:00 +0000",
           "endTime": "2026/11/29 19:50:00 +0000"
         },
