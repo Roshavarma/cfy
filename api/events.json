@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T13:51:09.071830",
+  "last_updated": "2026-11-29T14:01:37.208412",
   "event_count": 61,
   "events": {
     "events": [
@@ -1002,6 +1002,14 @@
         },
         "channels_data": [
           {
+            "title": "FUBO SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zwr8siqs5d/out/v1/07d94e5695564616bc21118f294f6cc7/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "e413865a6bba00e895bcf8dd9cf55d58:4a0eed03f9e13b48d1e4839b9d21d837",
+            "tokenApi": ""
+          },
+          {
             "title": "USA NETWORK HD",
             "link": "https://chatgpt.hereisman.net/playlist/61390/load-playlist-multi?|Referer=https://gooz.aapmains.net",
             "logo": "",
@@ -1036,6 +1044,22 @@
           "endTime": "2026/11/29 16:25:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "PEACOCK ENG - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nsnhxbq1uc/out/v1/0a0eb7855e244ccf83c6966e0e066aaf/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "ca350e6b836165d6168545af7c80a6fd:961cd9d7932f36763276000e63b97e61",
+            "tokenApi": ""
+          },
+          {
+            "title": "FUBO SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bbqncz9xze/out/v1/959c0e797f864fd5a2acfbf924cca5c2/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "7e83525522a6346a4392c36c23896eb7:ffe137e70a698675b966154b284a891c",
+            "tokenApi": ""
+          },
           {
             "title": "Live 1",
             "link": "https://chatgpt.hereisman.net/playlist/61388/load-playlist-multi?|Referer=https://gooz.aapmains.net",
@@ -1072,6 +1096,14 @@
         },
         "channels_data": [
           {
+            "title": "FUBO SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pbudec2iba/out/v1/4da9b7d2b1414cb28afd976da2c3b840/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "2908efe67349885748bea90aa7d469ff:cb21a6fe3d1ab7d02204eee92d4c1dd6",
+            "tokenApi": ""
+          },
+          {
             "title": "Live 1",
             "link": "https://chatgpt.hereisman.net/playlist/61389/load-playlist-multi?|Referer=https://gooz.aapmains.net",
             "logo": "",
@@ -1106,6 +1138,14 @@
           "endTime": "2026/11/29 16:25:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "FUBO SPORTS - AQ",
+            "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rsfrqo6oze/out/v1/b59284953fcd4c93a6977856612840ae/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "12eb4ea08a023716d98c9e818278856c:c39a7fbd03854882fd43db018af6d816",
+            "tokenApi": ""
+          },
           {
             "title": "Live 1",
             "link": "https://chatgpt.hereisman.net/playlist/61392/load-playlist-multi?|Referer=https://gooz.aapmains.net",
@@ -1341,17 +1381,41 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/2714/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/11/29 14:00:00 +0000",
           "endTime": "2026/11/29 16:20:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "DAZN SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rqtine63tt/out/v1/3c670fa866854b08ba181b2bc86a8249/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "28f3c2ecfc7dcaa8022f0ad16162f49d:8bc55933c092bbed4ea49c16fce9d1ec",
+            "tokenApi": ""
+          },
+          {
+            "title": "PARAMOUNT+ - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xvnzzsyllw/out/v1/f7ba3e824c1d4d8190f7bf5cd5a7ee3c/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "36ac5f669a356e66bbaad5af379e03f1:957eaf3e473b33460819944501f0ea59",
+            "tokenApi": ""
+          },
           {
             "title": "beIN ENGLISH - AQ",
             "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
             "logo": "",
             "type": 7,
             "api": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e",
+            "tokenApi": ""
+          },
+          {
+            "title": "PEACOCK ES - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/a7kkpzqq7w/out/v1/585dbdfcaa8e479b82e8d80aca895d35/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "553b5d766ec3ee145d958deb559332e2:4e9a004a64b20f2a5c3b8e9a7a8d7483",
             "tokenApi": ""
           },
           {
@@ -1666,11 +1730,19 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/1641/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/11/29 14:00:00 +0000",
           "endTime": "2026/11/29 16:20:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "DAZN SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7msjgkynyq/out/v1/2281c516ee2c44c8a2ad7bd55bc12b25/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "6c1ad8dd877731d318acdf3b7a2c3a37:123776cbe0d25e91ef27a436710b6e0c",
+            "tokenApi": ""
+          },
           {
             "title": "beIN SPORTS - AQ",
             "link": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
