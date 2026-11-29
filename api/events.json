@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T11:51:17.294763",
+  "last_updated": "2026-11-29T12:01:40.701764",
   "event_count": 63,
   "events": {
     "events": [
@@ -374,9 +374,9 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/187757/image",
           "eventName": "Cricket",
           "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/11/29 08:15:07 +0000",
-          "endTime": "2026/11/29 12:30:11 +0000"
+          "Status": "Upcoming",
+          "startTime": "2026/12/02 08:15:54 +0000",
+          "endTime": "2026/12/02 12:30:00 +0000"
         },
         "channels_data": [
           {
@@ -929,13 +929,21 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/44/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/11/29 12:00:00 +0000",
           "endTime": "2026/11/29 14:20:00 +0000"
         },
         "channels_data": [
           {
             "title": "FUBO SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7",
+            "tokenApi": ""
+          },
+          {
+            "title": "FUBO SPORTS - ALT",
             "link": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
             "logo": "",
             "type": 7,
@@ -953,6 +961,14 @@
           {
             "title": "USA NETWORK HD",
             "link": "https://chatgpt.hereisman.net/playlist/61384/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "HD SERVER",
+            "link": "https://www.rtmpcdn.com/live/migu1.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
             "logo": "",
             "type": 0,
             "api": "",
@@ -1742,11 +1758,19 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/61/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/11/29 12:00:00 +0000",
           "endTime": "2026/11/29 14:20:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "PARAMOUNT+ - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yklo3xitu4/out/v1/449e62f1ebea438289c58dd254978fcd/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "b43fc97cd1b5d1454259f89ab0adb8bd:bc4c911efd6f43a5ee98e8a9f045f9ec",
+            "tokenApi": ""
+          },
           {
             "title": "beIN ENGLISH - AQ",
             "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
