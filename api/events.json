@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-29T14:31:28.290000",
-  "event_count": 59,
+  "last_updated": "2026-11-29T14:41:10.893327",
+  "event_count": 56,
   "events": {
     "events": [
       {
@@ -800,6 +800,14 @@
             "logo": "",
             "type": 7,
             "api": "28e9ba662d3bd7186890bd87e9645d6c:d578f8b8b305687ec77544a7a7081df5",
+            "tokenApi": ""
+          },
+          {
+            "title": "TNT SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+            "logo": "",
+            "type": 7,
+            "api": "fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408",
             "tokenApi": ""
           },
           {
@@ -1808,111 +1816,6 @@
             "logo": "",
             "type": 7,
             "api": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
-        "id": 15493,
-        "title": "Eintracht Braunschweig vs VfL Wolfsburg",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Eintracht Braunschweig",
-          "teamB": "VfL Wolfsburg",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/2557/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/2524/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/11/29 12:30:00 +0000",
-          "endTime": "2026/11/29 14:50:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "SKY BUNDESLIGA - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3rm596wqdw/out/v1/9ba0ea722ef141b782c21d021ba45786/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "42650c79c7a241e79d18488fef3d75da:42c319fd698c3914b7bfbaa38d08e41e",
-            "tokenApi": ""
-          },
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.41/hls/7IIIAAAAQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
-        "id": 15494,
-        "title": "SpVgg Greuther Furth vs Arminia Bielefeld",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "SpVgg Greuther F\u00fcrth",
-          "teamB": "Arminia Bielefeld",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/2551/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/2540/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/11/29 12:30:00 +0000",
-          "endTime": "2026/11/29 14:50:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "SKY BUNDESLIGA - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pq38ujseug/out/v1/84544ed7c3b04cf08fe395708cfcedc6/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "f38ce843871b3e5aa97b8461a093a424:b51d62eeec9c136513c12ea7ec291f6f",
-            "tokenApi": ""
-          },
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.41/hls/RR111AAAAQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
-        "id": 15495,
-        "title": "1. FC Magdeburg vs Energie Cottbus",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "1. FC Magdeburg",
-          "teamB": "Energie Cottbus",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/2591/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/2532/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/11/29 12:30:00 +0000",
-          "endTime": "2026/11/29 14:50:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "SKY BUNDESLIGA - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hrejffyflm/out/v1/ad9a8d717bfc45d095f23a92925d7b1f/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "5e0ee93e86d783f011561f18ff8f34e6:b570eceee332c7e50f87fca1f51e0966",
-            "tokenApi": ""
-          },
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.41/hls/RR111AAAAQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
             "tokenApi": ""
           }
         ]
