@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-29T13:31:25.992705",
-  "event_count": 62,
+  "last_updated": "2026-11-29T13:41:10.149303",
+  "event_count": 61,
   "events": {
     "events": [
       {
@@ -789,8 +789,8 @@
           "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
           "eventName": "Cricket",
           "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/11/29 10:00:54 +0000",
+          "Status": "Upcoming",
+          "startTime": "2026/11/29 14:30:01 +0000",
           "endTime": "2026/11/29 18:30:59 +0000"
         },
         "channels_data": [
@@ -1290,89 +1290,6 @@
           {
             "title": "Live 1",
             "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
-        "id": 15481,
-        "title": "Udinese vs Fiorentina",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Udinese",
-          "teamB": "Fiorentina",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/2695/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/2693/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/11/29 11:30:00 +0000",
-          "endTime": "2026/11/29 13:50:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "PARAMOUNT+ - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fqweonbr6w/out/v1/7d9360ccd5404ae88d6089b46c132fb8/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "37896dadd070e07cb321a1cb7b2e013d:e17458cf57460a5de6bfcbadb9130ee7",
-            "tokenApi": ""
-          },
-          {
-            "title": "DAZN SPORTS - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/il0j73hglc/out/v1/38d29480cefc4a80a4dcbec9e7eb5402/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "a941312b73cf49511103766937b1c59e:e6685a687fb18848b1baa8234a162989",
-            "tokenApi": ""
-          },
-          {
-            "title": "FUBO SPORTS - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298",
-            "tokenApi": ""
-          },
-          {
-            "title": "PEACOCK ES - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9r99lflebv/out/v1/55312afec05d457e89921693a7456d68/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "a142b3adba4d55291a364e89bff94de0:6b2db729f2230f1734e7fef04ef92211",
-            "tokenApi": ""
-          },
-          {
-            "title": " DAZN ITALIA - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/8xuvy7e1rg/out/v1/25d6244b1b344822b8b0b7c58dabf6bb/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "f75eecd60cc409f394f75b2232bb57a9:c23ff6d0120b1f7ff0cc60757a6eb4f6",
-            "tokenApi": ""
-          },
-          {
-            "title": "beIN ENGLISH - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-            "logo": "",
-            "type": 7,
-            "api": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e",
-            "tokenApi": ""
-          },
-          {
-            "title": "SPORT 1 CZ - AQ",
-            "link": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
-            "tokenApi": ""
-          },
-          {
-            "title": "LOW SERVER",
-            "link": "http://193.47.62.41/hls/D222AAAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
             "logo": "",
             "type": 0,
             "api": "",
