@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-30T15:20:56.291699",
-  "event_count": 24,
+  "last_updated": "2026-11-30T15:31:19.256071",
+  "event_count": 23,
   "events": {
     "events": [
       {
@@ -728,6 +728,14 @@
             "tokenApi": ""
           },
           {
+            "title": "FANCODE - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+            "logo": "",
+            "type": 7,
+            "api": "82dfca238e8c4b430a3269db71965db9:a00b28caf4ac628e77a553d440c0ddca",
+            "tokenApi": ""
+          },
+          {
             "title": "WILLOW - ALT",
             "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/pmsdyytxdo/out/v1/75de9f2b0eca4126841e37a79de349d9/cenc.mpd",
             "logo": "",
@@ -736,11 +744,27 @@
             "tokenApi": ""
           },
           {
+            "title": "UNITE8 HIN HD",
+            "link": "http://103.205.132.29:8081/Unite8-sports-1/index.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
             "title": "TEN SPORTS HD",
             "link": "https://live.msnetworks.net/ten-sports/master.m3u8",
             "logo": "",
             "type": 0,
             "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "FANCODE - LQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash-sd/enc/iwpchve3wl/out/v1/946019f85dc64ae99ff9ce64a9727a62/cenc-sd.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "286eb7dc538143790fa9913639531920:e3f5cb08d14d9e9c08438c673819540f",
             "tokenApi": ""
           },
           {
@@ -1074,41 +1098,6 @@
         ]
       },
       {
-        "id": 15529,
-        "title": "Belgium U17 vs Saudi Arabia U17",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Belgium U17",
-          "teamB": "Saudi Arabia U17",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/22583/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/468403/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/11/30 13:30:00 +0000",
-          "endTime": "2026/11/30 15:50:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "HD SERVER ",
-            "link": "https://live3979.zundrixmediapipeline.com/live/channel17.m3u8?|Referer=https://xlz.domainkqt.cc/",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.41/hls/ZJJJJAAAQQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
         "id": 15530,
         "title": "Ireland U17 vs Cote dIvoire U17",
         "image": "",
@@ -1155,11 +1144,19 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/22662/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/11/30 15:30:00 +0000",
           "endTime": "2026/11/30 17:50:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "HD SERVER ",
+            "link": "https://live3979.zundrixmediapipeline.com/live/channel6.m3u8?|Referer=https://xlz.domainkqt.cc/",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
           {
             "title": "LOW SERVER ",
             "link": "http://193.47.62.41/hls/ZJJJJAAAQQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
@@ -1233,11 +1230,19 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/48862/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/11/30 15:30:00 +0000",
           "endTime": "2026/11/30 17:50:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "HD SERVER ",
+            "link": "https://live3979.zundrixmediapipeline.com/live/channel4.m3u8?|Referer=https://xlz.domainkqt.cc/",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
           {
             "title": "LOW SERVER ",
             "link": "http://193.47.62.41/hls/ZJJJJAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
