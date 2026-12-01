@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-01T15:21:01.795324",
-  "event_count": 30,
+  "last_updated": "2026-12-01T15:31:17.106299",
+  "event_count": 29,
   "events": {
     "events": [
       {
@@ -771,41 +771,6 @@
         ]
       },
       {
-        "id": 15548,
-        "title": "Serbia U17 vs China U17",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Serbia U17",
-          "teamB": "China U17",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/22478/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/468402/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/01 13:30:00 +0000",
-          "endTime": "2026/12/01 15:50:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "FOX SPORTS - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae",
-            "tokenApi": ""
-          },
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.55/hls/G555AAAAQQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
         "id": 15549,
         "title": "Greece U17 vs Ecuador U17",
         "image": "",
@@ -903,7 +868,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/1077159/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/01 15:30:00 +0000",
           "endTime": "2026/12/01 17:50:00 +0000"
         },
@@ -914,6 +879,14 @@
             "logo": "",
             "type": 7,
             "api": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae",
+            "tokenApi": ""
+          },
+          {
+            "title": "HD SERVER ",
+            "link": "https://live3979.zundrixmediapipeline.com/live/channel5.m3u8?|Referer=https://xlz.domainkqt.cc/",
+            "logo": "",
+            "type": 0,
+            "api": "",
             "tokenApi": ""
           },
           {
@@ -938,11 +911,19 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/37321/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/01 15:30:00 +0000",
           "endTime": "2026/12/01 17:50:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "HD SERVER ",
+            "link": "https://live3979.zundrixmediapipeline.com/live/channel11.m3u8?|Referer=https://xlz.domainkqt.cc/",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
           {
             "title": "LOW SERVER ",
             "link": "http://193.47.62.55/hls/G555AAAAQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
