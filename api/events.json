@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T20:55:25.372781",
+  "last_updated": "2026-12-02T21:01:42.863495",
   "event_count": 30,
   "events": {
     "events": [
@@ -705,7 +705,40 @@
           "startTime": "2026/12/02 19:30:00 +0000",
           "endTime": "2026/12/02 21:50:00 +0000"
         },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "FUBO SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/piqxil2msx/out/v1/d7f4f63d6d22400abc3e83956523a283/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "50fd949bc2c4da728257e2198a78d2ce:8ca9de2eab52e4d547b2a75e29165ee3",
+            "tokenApi": ""
+          },
+          {
+            "title": "NOVA SPORTS - AQ",
+            "link": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+            "tokenApi": ""
+          },
+          {
+            "title": "USA NETWORK HD",
+            "link": "https://chatgpt.hereisman.net/playlist/61660/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "LOW SERVER ",
+            "link": "http://193.47.62.59/hls/ooooAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
       },
       {
         "id": 15570,
