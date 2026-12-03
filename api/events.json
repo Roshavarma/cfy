@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-03T07:01:35.821631",
-  "event_count": 23,
+  "last_updated": "2026-12-03T07:10:59.011820",
+  "event_count": 24,
   "events": {
     "events": [
       {
@@ -972,6 +972,33 @@
           "Status": "Upcoming",
           "startTime": "2026/12/03 20:00:00 +0000",
           "endTime": "2026/12/03 22:20:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15609,
+        "title": "Los Angeles Rams vs Kansas City Chiefs",
+        "image": "",
+        "cat": "American football",
+        "eventInfo": {
+          "teamA": "Los Angeles Rams",
+          "teamB": "Kansas City Chiefs",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/4387/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/4422/image",
+          "eventName": "American football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/04 01:15:00 +0000",
+          "endTime": "2026/12/04 04:15:00 +0000"
         },
         "channels_data": [
           {
