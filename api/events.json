@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-03T11:41:01.359490",
-  "event_count": 24,
+  "last_updated": "2026-12-03T11:50:55.978726",
+  "event_count": 27,
   "events": {
     "events": [
       {
@@ -1151,6 +1151,87 @@
             "logo": "",
             "type": 7,
             "api": "51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15610,
+        "title": "Australia vs New Zealand",
+        "image": "",
+        "cat": "Cricket",
+        "eventInfo": {
+          "teamA": "Australia",
+          "teamB": "New Zealand",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/187746/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/187755/image",
+          "eventName": "Cricket",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/09 02:20:00 +0000",
+          "endTime": "2026/12/09 11:00:14 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15611,
+        "title": "West Indies Women vs Pakistan Women",
+        "image": "",
+        "cat": "Cricket",
+        "eventInfo": {
+          "teamA": "West Indies Women",
+          "teamB": "Pakistan Women",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/213120/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/187808/image",
+          "eventName": "Cricket",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/08 22:30:00 +0000",
+          "endTime": "2026/12/09 02:30:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15612,
+        "title": "South Africa Women vs India Women",
+        "image": "",
+        "cat": "Cricket",
+        "eventInfo": {
+          "teamA": "South Africa Women",
+          "teamB": "India Women",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/213118/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/213119/image",
+          "eventName": "Cricket",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/09 08:00:00 +0000",
+          "endTime": "2026/12/09 16:00:57 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
             "tokenApi": ""
           }
         ]
