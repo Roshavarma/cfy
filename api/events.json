@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-05T17:21:03.555743",
-  "event_count": 35,
+  "last_updated": "2026-12-05T17:31:13.889602",
+  "event_count": 33,
   "events": {
     "events": [
       {
@@ -530,11 +530,19 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/2534/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/05 17:30:00 +0000",
           "endTime": "2026/12/05 19:50:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "DAZN SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/st6ab2wext/out/v1/9f3250f71df44c5d9f6c25a570a4bf0a/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "20e1ebc18705b9d153f5140af1369f84:e571256e853c6ba8c6523660dfd8f3a7",
+            "tokenApi": ""
+          },
           {
             "title": "SKY TOP EVENT - AQ",
             "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
@@ -675,17 +683,25 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/30/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/05 17:30:00 +0000",
           "endTime": "2026/12/05 19:50:00 +0000"
         },
         "channels_data": [
           {
-            "title": "SKY SPORT PL - AQ",
-            "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yd0huk04ob/out/v1/bc2ed690e3134c4c82a7c51b7174b5ae/cenc.mpd",
+            "title": "FUBO SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/omjljd4lqh/out/v1/959c0e797f864fd5a2acfbf924cca5c2/cenc.mpd",
             "logo": "",
             "type": 7,
-            "api": "09d34ac8d64803c1f8b1bddada99d638:752ab3efc7eb3601c8d3c6b5a89ffa39",
+            "api": "ce4084f660b18c2cd8fb2465843a0ef0:0db3bcba1c39453c732fa2c82261a906",
+            "tokenApi": ""
+          },
+          {
+            "title": "SKY SPORT PL - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f",
             "tokenApi": ""
           },
           {
@@ -836,17 +852,33 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/2824/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/05 17:30:00 +0000",
           "endTime": "2026/12/05 19:50:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "DAZN SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yxokkf99nw/out/v1/be5678b32e2b470196740ea9926e6cc2/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "726dd7c33bc958cf5c959549327b9cec:ca9988ad7db4078ab7df8871ff8a5440",
+            "tokenApi": ""
+          },
           {
             "title": "beIN ENGLISH - AQ",
             "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
             "logo": "",
             "type": 7,
             "api": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8",
+            "tokenApi": ""
+          },
+          {
+            "title": "FANCODE - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+            "logo": "",
+            "type": 7,
+            "api": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
             "tokenApi": ""
           },
           {
@@ -1097,41 +1129,6 @@
         ]
       },
       {
-        "id": 15671,
-        "title": "Willem II Tilburg vs Feyenoord",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Willem II Tilburg",
-          "teamB": "Feyenoord",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/2961/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/2959/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/05 15:30:00 +0000",
-          "endTime": "2026/12/05 17:50:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "SportDigital FussBall",
-            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",
-            "tokenApi": ""
-          },
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.41/hls/FEEEAAQAQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
         "id": 15672,
         "title": "Sparta Rotterdam vs NEC Nijmegen",
         "image": "",
@@ -1221,49 +1218,6 @@
         ]
       },
       {
-        "id": 15675,
-        "title": "CD Nacional vs Benfica",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "CD Nacional",
-          "teamB": "Benfica",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/3013/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/3006/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/05 15:30:00 +0000",
-          "endTime": "2026/12/05 17:50:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "beIN SPORTS - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qliqgf2krl/out/v1/ac20b8713f634afdab61a6d93b0821d3/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c",
-            "tokenApi": ""
-          },
-          {
-            "title": "D SPORTS - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-            "logo": "",
-            "type": 7,
-            "api": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3",
-            "tokenApi": ""
-          },
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.41/hls/FEEEAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
         "id": 15676,
         "title": "Santa Clara vs FC Porto",
         "image": "",
@@ -1337,7 +1291,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/2851/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/05 17:30:00 +0000",
           "endTime": "2026/12/05 19:50:00 +0000"
         },
