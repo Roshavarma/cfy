@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-05T15:01:38.743304",
-  "event_count": 54,
+  "last_updated": "2026-12-05T15:11:20.613195",
+  "event_count": 51,
   "events": {
     "events": [
       {
@@ -775,11 +775,11 @@
             "tokenApi": ""
           },
           {
-            "title": "NOVA SPORTS - AQ",
-            "link": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
+            "title": "SKY SPORT PL - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oln41tn1gj/out/v1/1247ce6ac92b4ee3be02e7082954348a/cenc.mpd",
             "logo": "",
             "type": 7,
-            "api": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+            "api": "fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0",
             "tokenApi": ""
           },
           {
@@ -817,6 +817,14 @@
           "endTime": "2026/12/05 17:20:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "PEACOCK - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bznbkvomgj/out/v1/dab1d67aecaa4bdea44b718335b48817/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "3919ff2f1a673a9cc3714e0e0bb50068:fe183174f70369e8b94ffc08693e0cb0",
+            "tokenApi": ""
+          },
           {
             "title": "FUBO SPORTS - AQ",
             "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/urhcy6qnmg/out/v1/a8645e4080344c53b38dc66983651d99/cenc.mpd",
@@ -861,6 +869,14 @@
         },
         "channels_data": [
           {
+            "title": "PEACOCK - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fv8rw7yfhu/out/v1/6de5f75438094ec6b897ae2351579d67/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "648a3ad1e04592f45593c69540a2f8bb:2ff0e48be60b83f0c4204040deb9f6ff",
+            "tokenApi": ""
+          },
+          {
             "title": "FUBO SPORTS - AQ",
             "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vppkquhod6/out/v1/4f4679779d1b4c4d9ef5db79174645cd/cenc.mpd",
             "logo": "",
@@ -903,6 +919,14 @@
           "endTime": "2026/12/05 17:20:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "PEACOCK - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/imrqqctlqg/out/v1/a98ed68176e84953a0b557ad1da293a8/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "821d9f67965b36b2cdd155b93a437aa5:dd691eaa2303c32645f49233fec00fdc",
+            "tokenApi": ""
+          },
           {
             "title": "FUBO SPORTS - AQ",
             "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gdnzqqqr7f/out/v1/4379e830995b4993a974c6cd682b8b54/cenc.mpd",
@@ -1137,57 +1161,6 @@
         ]
       },
       {
-        "id": 15646,
-        "title": "Real Racing Club vs Deportivo de A Coruna",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Real Racing Club",
-          "teamB": "Deportivo de A Coru\u00f1a",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/2835/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/2832/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/05 13:00:00 +0000",
-          "endTime": "2026/12/05 15:20:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "DAZN SPORTS - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gsmu73qbzm/out/v1/13d0eb90ee814abea59ca0cf58ead923/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "c7585ce6f875a280fdbf422ba91e7f7d:71d223ca0c1137654b656afab94757fd",
-            "tokenApi": ""
-          },
-          {
-            "title": "beIN ENGLISH - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8",
-            "tokenApi": ""
-          },
-          {
-            "title": "D SPORTS - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-            "logo": "",
-            "type": 7,
-            "api": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3",
-            "tokenApi": ""
-          },
-          {
-            "title": "ESPN DEPORTES HD",
-            "link": "https://chatgpt.hereisman.net/playlist/61840/load-playlist-multi?|Referer=https://gooz.aapmains.net",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
         "id": 15647,
         "title": "Rayo Vallecano vs Levante UD",
         "image": "",
@@ -1205,11 +1178,35 @@
         },
         "channels_data": [
           {
+            "title": "DAZN SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b8kewgnsj0/out/v1/45b2d5dac7894765baaa2ceaa872a010/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "03883a99174f7f407d48cc9464929721:9df2eb15ad5efdfd846323d4eb7d3528",
+            "tokenApi": ""
+          },
+          {
             "title": "beIN ENGLISH - AQ",
             "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
             "logo": "",
             "type": 7,
             "api": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8",
+            "tokenApi": ""
+          },
+          {
+            "title": "ESPN DEPORTES HD ",
+            "link": "https://chatgpt.hereisman.net/playlist/61855/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "LOW SERVER ",
+            "link": "http://193.47.62.41/hls/J5555AAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "logo": "",
+            "type": 0,
+            "api": "",
             "tokenApi": ""
           }
         ]
@@ -1921,33 +1918,6 @@
         ]
       },
       {
-        "id": 15678,
-        "title": "Real Sociedad B vs Leganes",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Real Sociedad B",
-          "teamB": "Legan\u00e9s",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/24360/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/2845/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/05 13:00:00 +0000",
-          "endTime": "2026/12/05 15:20:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "Live 1",
-            "link": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
         "id": 15679,
         "title": "SC Freiburg vs TSG Hoffenheim",
         "image": "",
@@ -2083,33 +2053,6 @@
             "logo": "",
             "type": 7,
             "api": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
-        "id": 15684,
-        "title": "Amedspor vs Alanyaspor",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Amedspor",
-          "teamB": "Alanyaspor",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/207011/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/6362/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/05 13:00:00 +0000",
-          "endTime": "2026/12/05 15:20:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.41/hls/JCCCAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
             "tokenApi": ""
           }
         ]
