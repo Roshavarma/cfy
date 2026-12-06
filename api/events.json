@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-06T18:11:09.601651",
-  "event_count": 53,
+  "last_updated": "2026-12-06T18:21:05.329102",
+  "event_count": 52,
   "events": {
     "events": [
       {
@@ -374,9 +374,9 @@
           "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
           "eventName": "Cricket",
           "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/06 14:30:17 +0000",
-          "endTime": "2026/12/06 18:30:57 +0000"
+          "Status": "Upcoming",
+          "startTime": "2026/12/07 14:30:19 +0000",
+          "endTime": "2026/12/07 18:30:23 +0000"
         },
         "channels_data": [
           {
@@ -930,57 +930,6 @@
             "logo": "",
             "type": 7,
             "api": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
-        "id": 15702,
-        "title": "Stade Rennais vs Stade Brestois",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Stade Rennais",
-          "teamB": "Stade Brestois",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/1658/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/1715/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/06 16:15:00 +0000",
-          "endTime": "2026/12/06 18:35:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "DAZN SPORTS - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7ljiksbcdj/out/v1/c1260fe4cb034016aba75db097da6a39/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "678a395890862bd519ca8cc10df7795e:37756f469cc3f1f9af888ed1055f5eca",
-            "tokenApi": ""
-          },
-          {
-            "title": "LIGUE1+ - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/pzfm0szw3t/out/v1/f244ee39d25f4816bda1fdd18774befc/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "7dd0e534ce517ad281bfa15319c3a6ac:1506e8621c17bfec3948abd4272daec2",
-            "tokenApi": ""
-          },
-          {
-            "title": "beIN SPORTS - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-            "logo": "",
-            "type": 7,
-            "api": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c",
-            "tokenApi": ""
-          },
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.55/hls/HYHYHYHYA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
             "tokenApi": ""
           }
         ]
