@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-06T15:42:24.271046",
-  "event_count": 47,
+  "last_updated": "2026-12-06T15:56:09.927414",
+  "event_count": 45,
   "events": {
     "events": [
       {
@@ -1330,7 +1330,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/2967/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/06 15:45:00 +0000",
           "endTime": "2026/12/06 18:05:00 +0000"
         },
@@ -1338,60 +1338,6 @@
           {
             "title": "Live 1",
             "link": "http://193.47.62.55/hls/K8888AAAQQQAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
-        "id": 15712,
-        "title": "CF Estrela Amadora vs Gil Vicente",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "CF Estrela Amadora",
-          "teamB": "Gil Vicente",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/3035/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/3010/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/06 15:30:00 +0000",
-          "endTime": "2026/12/06 17:50:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "Live 1",
-            "link": "http://193.47.62.55/hls/K8888.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
-        "id": 15713,
-        "title": "Rio Ave vs Casa Pia",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Rio Ave",
-          "teamB": "Casa Pia",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/3036/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/36365/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/06 15:30:00 +0000",
-          "endTime": "2026/12/06 17:50:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "Live 1",
-            "link": "http://193.47.62.55/hls/K8888A.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
             "logo": "",
             "type": 0,
             "api": "",
@@ -1496,7 +1442,16 @@
           "startTime": "2026/12/06 17:30:00 +0000",
           "endTime": "2026/12/06 19:50:00 +0000"
         },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION2/dash_live_ez/HYPERMOTION2.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "5fc8da8b94c447468ffe392157f8c75e:333b934fdde4c1ee87e7f1c5dac4cb8f",
+            "tokenApi": ""
+          }
+        ]
       },
       {
         "id": 15719,
