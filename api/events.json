@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T13:51:06.593277",
+  "last_updated": "2026-12-06T14:01:30.886720",
   "event_count": 55,
   "events": {
     "events": [
@@ -374,8 +374,8 @@
           "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
           "eventName": "Cricket",
           "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/06 10:00:52 +0000",
+          "Status": "Upcoming",
+          "startTime": "2026/12/06 14:30:17 +0000",
           "endTime": "2026/12/06 18:30:57 +0000"
         },
         "channels_data": [
@@ -681,17 +681,33 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/43/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/06 14:00:00 +0000",
           "endTime": "2026/12/06 16:20:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "PEACOCK - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rzsvzld1e1/out/v1/e17a8cf39782415dac4b5b3c9a2e7a2e/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "bd1e94c74a57e51a1d40ac07ff8369d2:bca415c22bd0417d56703aef777acdc9",
+            "tokenApi": ""
+          },
           {
             "title": "FUBO SPORTS - AQ",
             "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/h5lhj1vovv/out/v1/4379e830995b4993a974c6cd682b8b54/cenc.mpd",
             "logo": "",
             "type": 7,
             "api": "45a560ff95b42ccc5c320c641531aee0:8b3685769cf08495fa62a2a002a71f3c",
+            "tokenApi": ""
+          },
+          {
+            "title": "SKY SPORT PL - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oln41tn1gj/out/v1/1247ce6ac92b4ee3be02e7082954348a/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0",
             "tokenApi": ""
           },
           {
@@ -716,17 +732,33 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/41/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/06 14:00:00 +0000",
           "endTime": "2026/12/06 16:20:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "PEACOCK - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wjnpbiq5zy/out/v1/766d58a6b2a14b9fb8c1820eb5be4d8d/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "feea90140037633ff5ee046ddc9c48b9:72a32a4e4feabf27d59471c836753e08",
+            "tokenApi": ""
+          },
           {
             "title": "FUBO SPORTS - AQ",
             "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mtn0ac5zi5/out/v1/07d94e5695564616bc21118f294f6cc7/cenc.mpd",
             "logo": "",
             "type": 7,
             "api": "a5e6329d79659a6305825b1e2cbf6f9e:074c2ca693c24b1bf4c7306d06f4de8d",
+            "tokenApi": ""
+          },
+          {
+            "title": "SKY SPORT PL - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wnj8aqoogh/out/v1/b427d030aa6c40b1ab5acccc70497a2f/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f",
             "tokenApi": ""
           },
           {
@@ -759,11 +791,43 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/2686/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/06 14:00:00 +0000",
           "endTime": "2026/12/06 16:20:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "DAZN SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4c8n6qxnch/out/v1/2b6f2ce0a14a4cb0bba1a0259642a21f/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "87c45c1266845792aa845d3817a2a751:2ff129856178d3b7c5653090952a2eb3",
+            "tokenApi": ""
+          },
+          {
+            "title": "PARAMOUNT+ - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yzkpi6czmq/out/v1/c21f84a8458946fb8c8a321f404cc4ce/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "08eadbcf0c14afb1527ee8d4b2f2d392:9fa9784bcab8b0b8256aea9784e79b99",
+            "tokenApi": ""
+          },
+          {
+            "title": "FUBO SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mibl1kagx8/out/v1/38d1a6a0ee4e4ff2aa8b760d07cabb9e/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298",
+            "tokenApi": ""
+          },
+          {
+            "title": "DAZN ITALIA - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/u69faavp9f/out/v1/04ffc4a8cac7468c9d41f2642bdf5a14/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "315ccb27deb389085b06f5d6f16db8d3:846f821d0ab88d4582c475047c1b5b90",
+            "tokenApi": ""
+          },
           {
             "title": "SPORT 1 CZ - AQ",
             "link": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
@@ -1116,7 +1180,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/1649/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/06 14:00:00 +0000",
           "endTime": "2026/12/06 16:20:00 +0000"
         },
