@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T14:21:22.909627",
+  "last_updated": "2026-12-06T14:31:41.916431",
   "event_count": 54,
   "events": {
     "events": [
@@ -374,7 +374,7 @@
           "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
           "eventName": "Cricket",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/06 14:30:17 +0000",
           "endTime": "2026/12/06 18:30:57 +0000"
         },
@@ -385,14 +385,6 @@
             "logo": "",
             "type": 7,
             "api": "28c7bd8a394e13d0d6754eaf9b181fd7:ba9bbb4e5a234bb5a81ade1e35984cf5",
-            "tokenApi": ""
-          },
-          {
-            "title": "TNT SPORTS - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-            "logo": "",
-            "type": 7,
-            "api": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
             "tokenApi": ""
           },
           {
@@ -619,11 +611,19 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/2673/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/06 14:30:00 +0000",
           "endTime": "2026/12/06 16:50:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "beIN ENGLISH - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281",
+            "tokenApi": ""
+          },
           {
             "title": "PEACOCK - AQ",
             "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1ljpjxtw0q/out/v1/50e2abae5a8c4d4f9a6e7fddb9b8b8c3/cenc.mpd",
@@ -638,14 +638,6 @@
             "logo": "",
             "type": 7,
             "api": "3d804916f908680548154fc8c9a251ee:0877c5c64bec6414555130c1b4845415",
-            "tokenApi": ""
-          },
-          {
-            "title": "beIN ENGLISH - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281",
             "tokenApi": ""
           },
           {
