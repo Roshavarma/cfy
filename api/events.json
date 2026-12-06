@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-06T17:51:29.918185",
-  "event_count": 36,
+  "last_updated": "2026-12-06T18:01:22.791280",
+  "event_count": 35,
   "events": {
     "events": [
       {
@@ -1137,49 +1137,6 @@
         ]
       },
       {
-        "id": 15724,
-        "title": "Trabzonspor vs Corum FK",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Trabzonspor",
-          "teamB": "\u00c7orum FK",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/3051/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/77629/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/06 16:00:00 +0000",
-          "endTime": "2026/12/06 18:20:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "beIN SPORTS - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-            "logo": "",
-            "type": 7,
-            "api": "4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c",
-            "tokenApi": ""
-          },
-          {
-            "title": "beIN ENGLISH - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-            "logo": "",
-            "type": 7,
-            "api": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe",
-            "tokenApi": ""
-          },
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.55/hls/NHNHNHAQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
         "id": 15725,
         "title": "New York Giants vs San Francisco 49ers",
         "image": "",
@@ -1191,11 +1148,19 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/4389/image",
           "eventName": "American football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/06 18:00:00 +0000",
           "endTime": "2026/12/06 21:00:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "DAZN SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gscbhhhoo0/out/v1/34fe8a34d5494ab5b10742d5132e5282/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "f7334bb675a5cf1bac48403490eb7d23:e4af43cf42498dca7d340c6bda0b3dbf",
+            "tokenApi": ""
+          },
           {
             "title": "Live 1",
             "link": "https://chatgpt.hereisman.net/playlist/61999/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
@@ -1234,7 +1199,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/4420/image",
           "eventName": "American football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/06 18:00:00 +0000",
           "endTime": "2026/12/06 21:00:00 +0000"
         },
@@ -1285,11 +1250,19 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/4419/image",
           "eventName": "American football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/06 18:00:00 +0000",
           "endTime": "2026/12/06 21:00:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "DAZN SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kciqqiehcn/out/v1/cfc225728c694245ae3fb5ea5fee6145/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "e8065f62b73a614973893fe43ebe613e:9dcba95de592caaa7c88b7cf8b99a47e",
+            "tokenApi": ""
+          },
           {
             "title": "SKY SPORTS - AQ",
             "link": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https|user-agent=Mozilla",
@@ -1336,11 +1309,19 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/4386/image",
           "eventName": "American football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/06 18:00:00 +0000",
           "endTime": "2026/12/06 21:00:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "DAZN SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qehyxznwka/out/v1/266322d18f61449d8b9f330af580c83c/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "1aaba015ba2cac6b69e1cbcbfed63eb9:1fc9f3fc45d42bd0344714bb2fe6c4d1",
+            "tokenApi": ""
+          },
           {
             "title": "Live 1",
             "link": "https://chatgpt.hereisman.net/playlist/62001/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
@@ -1379,11 +1360,19 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/4416/image",
           "eventName": "American football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/06 18:00:00 +0000",
           "endTime": "2026/12/06 21:00:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "DAZN SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/aibqyzv41w/out/v1/943174c2f7ab43eb8aece0ffecc86661/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "c6152ced707c8328c79509405521bb88:4530b04a9ac88c31cfed23f17a37c076",
+            "tokenApi": ""
+          },
           {
             "title": "Live 1",
             "link": "https://chatgpt.hereisman.net/playlist/62002/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
@@ -1422,11 +1411,19 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/4429/image",
           "eventName": "American football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/06 18:00:00 +0000",
           "endTime": "2026/12/06 21:00:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "DAZN SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kxgbc8xtit/out/v1/ae335eed196b4a819872bda3d0d58007/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "c7193b134907577b4e9824ee3a7ec184:7025f73714c7db0116382d4e4990c47e",
+            "tokenApi": ""
+          },
           {
             "title": "Live 1",
             "link": "https://chatgpt.hereisman.net/playlist/61997/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
@@ -1465,11 +1462,19 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/4432/image",
           "eventName": "American football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/06 18:00:00 +0000",
           "endTime": "2026/12/06 21:00:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "DAZN SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsx9yjmrvw/out/v1/4cccf92120be414f90476ffca22c7d7c/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "d370a82fd239a2292105bba19c6d52a6:d0d066cc3dc533e2f480a6fa022fab45",
+            "tokenApi": ""
+          },
           {
             "title": "Live 1",
             "link": "https://chatgpt.hereisman.net/playlist/61998/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
