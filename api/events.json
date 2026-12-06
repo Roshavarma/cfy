@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T19:51:15.973265",
+  "last_updated": "2026-12-06T20:11:07.426961",
   "event_count": 46,
   "events": {
     "events": [
@@ -675,11 +675,19 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/2816/image",
           "eventName": "Football",
           "isHot": "1",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/06 20:00:00 +0000",
           "endTime": "2026/12/06 22:20:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "DAZN SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/r4tho541y6/out/v1/4f5711d329424dfa85b0193eda234fa3/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "88d9e2b756abcdfaf74665d55ae3cb7c:03a0e43ee8b4db91f226e750ddf5b1dc",
+            "tokenApi": ""
+          },
           {
             "title": "PREMIER SPORTS - AQ",
             "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
@@ -697,14 +705,6 @@
             "tokenApi": ""
           },
           {
-            "title": "ESPN DEPORTES - AQ",
-            "link": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7",
-            "tokenApi": ""
-          },
-          {
             "title": "FANCODE - AQ",
             "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
             "logo": "",
@@ -713,8 +713,24 @@
             "tokenApi": ""
           },
           {
+            "title": "ESPN DEPORTES - AQ",
+            "link": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7",
+            "tokenApi": ""
+          },
+          {
             "title": "ESPN DEPORTES HD",
             "link": "https://chatgpt.hereisman.net/playlist/62020/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "HD SERVER ",
+            "link": "https://live01-cn-ali.kdptepw.cn/live/05460957_tsc.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
             "logo": "",
             "type": 0,
             "api": "",
@@ -828,7 +844,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/2831/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/06 20:00:00 +0000",
           "endTime": "2026/12/06 22:20:00 +0000"
         },
