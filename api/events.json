@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T12:51:20.814845",
+  "last_updated": "2026-12-06T13:01:37.593498",
   "event_count": 59,
   "events": {
     "events": [
@@ -15,7 +15,7 @@
           "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6U1hs_95YIb02AiDL1JAgkqMNrA1SkPMUatqqPsO2ZqtNZdmj79TQ71k&s=10",
           "eventName": "Motorsports",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/06 13:00:07 +0000",
           "endTime": "2026/12/06 17:55:11 +0000"
         },
@@ -931,11 +931,19 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/2846/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/06 13:00:00 +0000",
           "endTime": "2026/12/06 15:20:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "DAZN SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jbq6jzimcp/out/v1/7e40febf62444a6a8d1b17d7bf689cfb/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "a85c60dc32f9bf4129016df38f3d68e2:4709421f416676a6b057da53404a5545",
+            "tokenApi": ""
+          },
           {
             "title": "PREMIER SPORTS - AQ",
             "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
@@ -1453,8 +1461,8 @@
         },
         "channels_data": [
           {
-            "title": "Live 1",
-            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "title": "LOW SERVER ",
+            "link": "http://193.47.62.55/hls/K444AAAQQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
             "logo": "",
             "type": 0,
             "api": "",
@@ -1636,7 +1644,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/2826/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/06 13:00:00 +0000",
           "endTime": "2026/12/06 15:20:00 +0000"
         },
@@ -1771,7 +1779,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/3053/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/06 13:00:00 +0000",
           "endTime": "2026/12/06 15:20:00 +0000"
         },
@@ -1806,14 +1814,14 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/7040/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/06 13:00:00 +0000",
           "endTime": "2026/12/06 15:20:00 +0000"
         },
         "channels_data": [
           {
-            "title": "Live 1",
-            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "title": "LOW SERVER ",
+            "link": "http://193.47.62.55/hls/H666QQQQQA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
             "logo": "",
             "type": 0,
             "api": "",
