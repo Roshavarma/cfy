@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-06T15:30:23.904557",
-  "event_count": 48,
+  "last_updated": "2026-12-06T15:42:24.271046",
+  "event_count": 47,
   "events": {
     "events": [
       {
@@ -677,7 +677,7 @@
           "teamAFlag": "https://img.sofascore.com/api/v1/team/33/image",
           "teamBFlag": "https://img.sofascore.com/api/v1/team/42/image",
           "eventName": "Football",
-          "isHot": "0",
+          "isHot": "1",
           "Status": "Upcoming",
           "startTime": "2026/12/06 16:30:00 +0000",
           "endTime": "2026/12/06 18:50:00 +0000"
@@ -827,7 +827,56 @@
           "startTime": "2026/12/06 14:00:00 +0000",
           "endTime": "2026/12/06 16:20:00 +0000"
         },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "DAZN SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4c8n6qxnch/out/v1/2b6f2ce0a14a4cb0bba1a0259642a21f/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "87c45c1266845792aa845d3817a2a751:2ff129856178d3b7c5653090952a2eb3",
+            "tokenApi": ""
+          },
+          {
+            "title": "PARAMOUNT+ - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yzkpi6czmq/out/v1/c21f84a8458946fb8c8a321f404cc4ce/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "08eadbcf0c14afb1527ee8d4b2f2d392:9fa9784bcab8b0b8256aea9784e79b99",
+            "tokenApi": ""
+          },
+          {
+            "title": "FUBO SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mibl1kagx8/out/v1/38d1a6a0ee4e4ff2aa8b760d07cabb9e/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298",
+            "tokenApi": ""
+          },
+          {
+            "title": "DAZN ITALIA - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/u69faavp9f/out/v1/04ffc4a8cac7468c9d41f2642bdf5a14/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "315ccb27deb389085b06f5d6f16db8d3:846f821d0ab88d4582c475047c1b5b90",
+            "tokenApi": ""
+          },
+          {
+            "title": "SPORT 1 CZ - AQ",
+            "link": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+            "tokenApi": ""
+          },
+          {
+            "title": "LOW SERVER ",
+            "link": "http://193.47.62.55/hls/JTTTQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
       },
       {
         "id": 15695,
@@ -981,11 +1030,27 @@
             "tokenApi": ""
           },
           {
+            "title": "Caz\u00e9TV BR - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/iayg0kyrof/out/v1/91dc04907f56415b897faccfa9d252da/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+            "logo": "",
+            "type": 7,
+            "api": "1223d5105392cabf1bb9c2c1fdf6539a:340b409f4b8f78a343e0363a7938df38",
+            "tokenApi": ""
+          },
+          {
             "title": "ESPN DEPORTES - AQ",
             "link": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
             "logo": "",
             "type": 7,
             "api": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7",
+            "tokenApi": ""
+          },
+          {
+            "title": "Caz\u00e9TV BR - ALT",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd|Origin=https://amazon.com&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0",
+            "logo": "",
+            "type": 7,
+            "api": "34475edab991ad5e92548aebd710410a:501b209cccd323ac00bf5ac15b406cb4",
             "tokenApi": ""
           },
           {
@@ -999,6 +1064,14 @@
           {
             "title": "Live 1",
             "link": "https://live01-cn-ali.kdptepw.cn/live/67556671_tsc.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "HD SERVER",
+            "link": "https://rrty-sound.hunbiad.cn/rrty/hd-en-1-4565654_gqzm.m3u8?auth_key=1796573581-0-0-12d086587c45b8b38303ced9784aa132&token=6811e4515af5da25&device=4&platform=rrty",
             "logo": "",
             "type": 0,
             "api": "",
@@ -1081,7 +1154,40 @@
           "startTime": "2026/12/06 20:00:00 +0000",
           "endTime": "2026/12/06 22:20:00 +0000"
         },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "PREMIER SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f",
+            "tokenApi": ""
+          },
+          {
+            "title": "beIN ENGLISH - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8",
+            "tokenApi": ""
+          },
+          {
+            "title": "ESPN DEPORTES - AQ",
+            "link": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7",
+            "tokenApi": ""
+          },
+          {
+            "title": "FANCODE - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+            "logo": "",
+            "type": 7,
+            "api": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
+            "tokenApi": ""
+          }
+        ]
       },
       {
         "id": 15701,
@@ -1150,7 +1256,24 @@
           "startTime": "2026/12/06 16:15:00 +0000",
           "endTime": "2026/12/06 18:35:00 +0000"
         },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "LIGUE1+ - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/pzfm0szw3t/out/v1/f244ee39d25f4816bda1fdd18774befc/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "7dd0e534ce517ad281bfa15319c3a6ac:1506e8621c17bfec3948abd4272daec2",
+            "tokenApi": ""
+          },
+          {
+            "title": "beIN SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+            "logo": "",
+            "type": 7,
+            "api": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c",
+            "tokenApi": ""
+          }
+        ]
       },
       {
         "id": 15703,
@@ -1168,25 +1291,32 @@
           "startTime": "2026/12/06 19:45:00 +0000",
           "endTime": "2026/12/06 22:05:00 +0000"
         },
-        "channels_data": []
-      },
-      {
-        "id": 15710,
-        "title": "AFC Ajax vs FC Utrecht",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "AFC Ajax",
-          "teamB": "FC Utrecht",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/2953/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/2948/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/06 13:30:00 +0000",
-          "endTime": "2026/12/06 15:50:00 +0000"
-        },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "LIGUE1+ - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/pzfm0szw3t/out/v1/f244ee39d25f4816bda1fdd18774befc/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "7dd0e534ce517ad281bfa15319c3a6ac:1506e8621c17bfec3948abd4272daec2",
+            "tokenApi": ""
+          },
+          {
+            "title": "beIN SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+            "logo": "",
+            "type": 7,
+            "api": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe",
+            "tokenApi": ""
+          },
+          {
+            "title": "beIN SPANISH - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+            "logo": "",
+            "type": 7,
+            "api": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c",
+            "tokenApi": ""
+          }
+        ]
       },
       {
         "id": 15711,
@@ -1207,7 +1337,7 @@
         "channels_data": [
           {
             "title": "Live 1",
-            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "link": "http://193.47.62.55/hls/K8888AAAQQQAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
             "logo": "",
             "type": 0,
             "api": "",
@@ -1227,14 +1357,14 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/3010/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/06 15:30:00 +0000",
           "endTime": "2026/12/06 17:50:00 +0000"
         },
         "channels_data": [
           {
             "title": "Live 1",
-            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "link": "http://193.47.62.55/hls/K8888.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
             "logo": "",
             "type": 0,
             "api": "",
@@ -1254,11 +1384,20 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/36365/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/06 15:30:00 +0000",
           "endTime": "2026/12/06 17:50:00 +0000"
         },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "http://193.47.62.55/hls/K8888A.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
       },
       {
         "id": 15714,
@@ -1276,7 +1415,16 @@
           "startTime": "2026/12/06 18:00:00 +0000",
           "endTime": "2026/12/06 20:20:00 +0000"
         },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
       },
       {
         "id": 15715,
@@ -1294,7 +1442,16 @@
           "startTime": "2026/12/06 20:30:00 +0000",
           "endTime": "2026/12/06 22:50:00 +0000"
         },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
       },
       {
         "id": 15717,
@@ -1339,16 +1496,7 @@
           "startTime": "2026/12/06 17:30:00 +0000",
           "endTime": "2026/12/06 19:50:00 +0000"
         },
-        "channels_data": [
-          {
-            "title": "Live 1",
-            "link": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION2/dash_live_ez/HYPERMOTION2.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "5fc8da8b94c447468ffe392157f8c75e:333b934fdde4c1ee87e7f1c5dac4cb8f",
-            "tokenApi": ""
-          }
-        ]
+        "channels_data": []
       },
       {
         "id": 15719,
@@ -1455,7 +1603,16 @@
           "startTime": "2026/12/06 18:00:00 +0000",
           "endTime": "2026/12/06 21:00:00 +0000"
         },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
       },
       {
         "id": 15726,
@@ -1527,7 +1684,16 @@
           "startTime": "2026/12/06 18:00:00 +0000",
           "endTime": "2026/12/06 21:00:00 +0000"
         },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
       },
       {
         "id": 15729,
@@ -1545,7 +1711,16 @@
           "startTime": "2026/12/06 18:00:00 +0000",
           "endTime": "2026/12/06 21:00:00 +0000"
         },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
       },
       {
         "id": 15730,
@@ -1698,7 +1873,16 @@
           "startTime": "2026/12/06 21:25:00 +0000",
           "endTime": "2026/12/07 00:25:00 +0000"
         },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
       },
       {
         "id": 15736,
