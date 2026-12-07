@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T06:11:12.946097",
+  "last_updated": "2026-12-07T06:21:04.802578",
   "event_count": 29,
   "events": {
     "events": [
@@ -490,73 +490,6 @@
         ]
       },
       {
-        "id": 15736,
-        "title": "Pittsburgh Steelers vs Houston Texans",
-        "image": "",
-        "cat": "American football",
-        "eventInfo": {
-          "teamA": "Pittsburgh Steelers",
-          "teamB": "Houston Texans",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/4345/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/4324/image",
-          "eventName": "American football",
-          "isHot": "0",
-          "Status": "Finish",
-          "startTime": "2026/12/07 01:20:00 +0000",
-          "endTime": "2026/12/07 04:20:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "DAZN SPORTS - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xnfffyp9ea/out/v1/b041c08d90044cf0bab3765939d1c40a/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "92c8ad9fed949351d7a7514103b7ab8d:920bddaeafe2ab4ef12da8057659e6fa",
-            "tokenApi": ""
-          },
-          {
-            "title": "TSN SPORTS 1 - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-            "logo": "",
-            "type": 7,
-            "api": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d",
-            "tokenApi": ""
-          },
-          {
-            "title": "SKY TOP EVENT - AQ",
-            "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-            "logo": "",
-            "type": 7,
-            "api": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
-            "tokenApi": ""
-          },
-          {
-            "title": "TSN SPORTS 4 - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-            "logo": "",
-            "type": 7,
-            "api": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7",
-            "tokenApi": ""
-          },
-          {
-            "title": "ESPN SPORTS - AQ",
-            "link": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn2_hd/dash/viya_espn2_hd.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "731a161cdc4d5bf700c2e1fb13ec20ff:bdd7d36590f448c9874e439937a14a56",
-            "tokenApi": ""
-          },
-          {
-            "title": "TSN SPORTS 5 - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-            "logo": "",
-            "type": 7,
-            "api": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
         "id": 15737,
         "title": "Japan U17 vs France U17",
         "image": "",
@@ -1030,6 +963,33 @@
           "Status": "Upcoming",
           "startTime": "2026/12/07 19:45:00 +0000",
           "endTime": "2026/12/07 22:05:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15755,
+        "title": "Seattle Seahawks vs Dallas Cowboys",
+        "image": "",
+        "cat": "American football",
+        "eventInfo": {
+          "teamA": "Seattle Seahawks",
+          "teamB": "Dallas Cowboys",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/4430/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/4392/image",
+          "eventName": "American football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/08 01:15:00 +0000",
+          "endTime": "2026/12/08 04:15:00 +0000"
         },
         "channels_data": [
           {
