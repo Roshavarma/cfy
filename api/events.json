@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-07T16:21:18.355889",
-  "event_count": 25,
+  "last_updated": "2026-12-07T16:31:20.339942",
+  "event_count": 43,
   "events": {
     "events": [
       {
@@ -1058,6 +1058,492 @@
             "logo": "",
             "type": 7,
             "api": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15756,
+        "title": "Viking FK vs Feyenoord",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "Viking FK",
+          "teamB": "Feyenoord",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/1164/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/2959/image",
+          "eventName": "Football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/08 17:45:00 +0000",
+          "endTime": "2026/12/08 20:05:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15757,
+        "title": "Villarreal vs Sabah FK",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "Villarreal",
+          "teamB": "Sabah FK",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/2819/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/267828/image",
+          "eventName": "Football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/08 17:45:00 +0000",
+          "endTime": "2026/12/08 20:05:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15758,
+        "title": "AEK Athens vs Galatasaray",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "AEK Athens",
+          "teamB": "Galatasaray",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/3250/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/3061/image",
+          "eventName": "Football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/08 20:00:00 +0000",
+          "endTime": "2026/12/08 22:20:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15759,
+        "title": "Aston Villa vs Paris Saint-Germain",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "Aston Villa",
+          "teamB": "Paris Saint-Germain",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/40/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/1644/image",
+          "eventName": "Football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/08 20:00:00 +0000",
+          "endTime": "2026/12/08 22:20:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15760,
+        "title": "FC Bayern Munchen vs SK Slavia Praha",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "FC Bayern M\u00fcnchen",
+          "teamB": "SK Slavia Praha",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/2672/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/2216/image",
+          "eventName": "Football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/08 20:00:00 +0000",
+          "endTime": "2026/12/08 22:20:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15761,
+        "title": "FC Barcelona vs Manchester City",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "FC Barcelona",
+          "teamB": "Manchester City",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/2817/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/17/image",
+          "eventName": "Football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/08 20:00:00 +0000",
+          "endTime": "2026/12/08 22:20:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15762,
+        "title": "Manchester United vs RB Leipzig",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "Manchester United",
+          "teamB": "RB Leipzig",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/35/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/36360/image",
+          "eventName": "Football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/08 20:00:00 +0000",
+          "endTime": "2026/12/08 22:20:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15763,
+        "title": "AS Roma vs Sporting CP",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "AS Roma",
+          "teamB": "Sporting CP",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/2702/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/3001/image",
+          "eventName": "Football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/08 20:00:00 +0000",
+          "endTime": "2026/12/08 22:20:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15764,
+        "title": "SSC Napoli vs Club Brugge KV",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "SSC Napoli",
+          "teamB": "Club Brugge KV",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/2714/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/2888/image",
+          "eventName": "Football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/08 20:00:00 +0000",
+          "endTime": "2026/12/08 22:20:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15765,
+        "title": "Real Betis vs Como",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "Real Betis",
+          "teamB": "Como",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/2816/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/2704/image",
+          "eventName": "Football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/09 17:45:00 +0000",
+          "endTime": "2026/12/09 20:05:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15766,
+        "title": "SK Slovan Bratislava vs Shakhtar Donetsk",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "\u0160K Slovan Bratislava",
+          "teamB": "Shakhtar Donetsk",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/2404/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/3313/image",
+          "eventName": "Football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/09 17:45:00 +0000",
+          "endTime": "2026/12/09 20:05:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15767,
+        "title": "Arsenal vs Real Madrid",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "Arsenal",
+          "teamB": "Real Madrid",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/42/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/2829/image",
+          "eventName": "Football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/09 20:00:00 +0000",
+          "endTime": "2026/12/09 22:20:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15768,
+        "title": "Borussia Dortmund vs Inter",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "Borussia Dortmund",
+          "teamB": "Inter",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/2673/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/2697/image",
+          "eventName": "Football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/09 20:00:00 +0000",
+          "endTime": "2026/12/09 22:20:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15769,
+        "title": "LASK vs Fenerbahce",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "LASK",
+          "teamB": "Fenerbah\u00e7e",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/2058/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/3052/image",
+          "eventName": "Football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/09 20:00:00 +0000",
+          "endTime": "2026/12/09 22:20:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15770,
+        "title": "RC Lens vs BodGlimt",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "RC Lens",
+          "teamB": "Bod\u00f8/Glimt",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/1648/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/656/image",
+          "eventName": "Football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/09 20:00:00 +0000",
+          "endTime": "2026/12/09 22:20:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15771,
+        "title": "Liverpool FC vs FC Porto",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "Liverpool FC",
+          "teamB": "FC Porto",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/44/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/3002/image",
+          "eventName": "Football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/09 20:00:00 +0000",
+          "endTime": "2026/12/09 22:20:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15772,
+        "title": "PSV Eindhoven vs Atletico Madrid",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "PSV Eindhoven",
+          "teamB": "Atl\u00e9tico Madrid",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/2952/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/2836/image",
+          "eventName": "Football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/09 20:00:00 +0000",
+          "endTime": "2026/12/09 22:20:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15773,
+        "title": "VfB Stuttgart vs LOSC Lille",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "VfB Stuttgart",
+          "teamB": "LOSC Lille",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/2677/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/1643/image",
+          "eventName": "Football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/09 20:00:00 +0000",
+          "endTime": "2026/12/09 22:20:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
             "tokenApi": ""
           }
         ]
