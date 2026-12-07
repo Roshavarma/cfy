@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-07T18:11:58.921207",
-  "event_count": 51,
+  "last_updated": "2026-12-07T18:21:11.666321",
+  "event_count": 48,
   "events": {
     "events": [
       {
@@ -200,9 +200,9 @@
           "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
           "eventName": "Cricket",
           "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/07 14:30:19 +0000",
-          "endTime": "2026/12/07 18:30:23 +0000"
+          "Status": "Upcoming",
+          "startTime": "2026/12/08 14:30:48 +0000",
+          "endTime": "2026/12/08 18:30:52 +0000"
         },
         "channels_data": [
           {
@@ -399,57 +399,6 @@
         ]
       },
       {
-        "id": 15740,
-        "title": "Spain U17 vs Argentina U17",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Spain U17",
-          "teamB": "Argentina U17",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/22479/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/22576/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/07 16:00:00 +0000",
-          "endTime": "2026/12/07 18:20:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "TSN SPORTS - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-            "logo": "",
-            "type": 7,
-            "api": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37",
-            "tokenApi": ""
-          },
-          {
-            "title": "D SPORTS - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ud6bnhthpj/out/v1/2639a2f4480f4269953de466d5f46463/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "83f81c4cc1443991543de4e22eea7586:ddfd7ca653d6f35543d8edb3c688e20f",
-            "tokenApi": ""
-          },
-          {
-            "title": "HD SERVER ",
-            "link": "https://live3979.zundrixmediapipeline.com/live/channel19.m3u8?|Referer=https://xlz.domainkqt.cc/",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.59/hls/QQQQAAAQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
         "id": 15741,
         "title": "Kasmpasa vs Goztepe",
         "image": "",
@@ -520,63 +469,20 @@
         ]
       },
       {
-        "id": 15746,
-        "title": "Al-Qadsiah vs Al Shamal SC",
+        "id": 15748,
+        "title": "Al-Hilal vs Al-Ain",
         "image": "",
         "cat": "Football",
         "eventInfo": {
-          "teamA": "Al-Qadsiah",
-          "teamB": "Al Shamal SC",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/56027/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/170366/image",
+          "teamA": "Al-Hilal",
+          "teamB": "Al-Ain",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/21895/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/37082/image",
           "eventName": "Football",
           "isHot": "0",
           "Status": "Live",
-          "startTime": "2026/12/07 16:00:00 +0000",
-          "endTime": "2026/12/07 18:20:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "TAPMAD - AQ",
-            "link": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "HD SERVER ",
-            "link": "https://live3979.zundrixmediapipeline.com/live/channel12.m3u8?|Referer=https://xlz.domainkqt.cc/",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.55/hls/KKKKAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
-        "id": 15747,
-        "title": "Al Wasl vs Al-Ittihad",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Al Wasl",
-          "teamB": "Al-Ittihad",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/47674/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/34315/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/07 16:00:00 +0000",
-          "endTime": "2026/12/07 18:20:00 +0000"
+          "startTime": "2026/12/07 18:15:00 +0000",
+          "endTime": "2026/12/07 20:35:00 +0000"
         },
         "channels_data": [
           {
@@ -589,39 +495,12 @@
           },
           {
             "title": "HD SERVER ",
-            "link": "https://live3979.zundrixmediapipeline.com/live/channel2.m3u8?|Referer=https://xlz.domainkqt.cc/",
+            "link": "https://live3979.zundrixmediapipeline.com/live/channel18.m3u8?|Referer=https://xlz.domainkqt.cc/",
             "logo": "",
             "type": 0,
             "api": "",
             "tokenApi": ""
           },
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.55/hls/KKKKAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
-        "id": 15748,
-        "title": "Al-Hilal vs Al-Ain",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Al-Hilal",
-          "teamB": "Al-Ain",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/21895/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/37082/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Upcoming",
-          "startTime": "2026/12/07 18:15:00 +0000",
-          "endTime": "2026/12/07 20:35:00 +0000"
-        },
-        "channels_data": [
           {
             "title": "LOW SERVER ",
             "link": "http://193.47.62.44/hls/vssssAAAQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
@@ -644,11 +523,27 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/213877/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/07 18:15:00 +0000",
           "endTime": "2026/12/07 20:35:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "TAPMAD - AQ",
+            "link": "https://multiregion-asia-cdn.tapmad.com/v1/01a154e351d61ea557841e1612cf79/01a154e3809215fc60e91e1786b098/main.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "HD SERVER ",
+            "link": "https://live3979.zundrixmediapipeline.com/live/channel3.m3u8?|Referer=https://xlz.domainkqt.cc/",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
           {
             "title": "LOW SERVER ",
             "link": "http://193.47.62.44/hls/VFFF.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
@@ -671,7 +566,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/36256/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/07 18:15:00 +0000",
           "endTime": "2026/12/07 20:35:00 +0000"
         },
@@ -757,6 +652,14 @@
             "logo": "",
             "type": 7,
             "api": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7",
+            "tokenApi": ""
+          },
+          {
+            "title": "LOW SERVER ",
+            "link": "http://193.47.62.50/hls/F666QQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "logo": "",
+            "type": 0,
+            "api": "",
             "tokenApi": ""
           }
         ]
@@ -907,6 +810,14 @@
             "logo": "",
             "type": 7,
             "api": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+            "tokenApi": ""
+          },
+          {
+            "title": "LOW SERVER ",
+            "link": "http://193.47.62.50/hls/F666Q.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "logo": "",
+            "type": 0,
+            "api": "",
             "tokenApi": ""
           }
         ]
