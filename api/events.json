@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-08T18:01:52.996254",
-  "event_count": 39,
+  "last_updated": "2026-12-08T18:11:22.257324",
+  "event_count": 36,
   "events": {
     "events": [
       {
@@ -696,7 +696,7 @@
           "teamAFlag": "https://img.sofascore.com/api/v1/team/2817/image",
           "teamBFlag": "https://img.sofascore.com/api/v1/team/17/image",
           "eventName": "Football",
-          "isHot": "0",
+          "isHot": "1",
           "Status": "Upcoming",
           "startTime": "2026/12/08 20:00:00 +0000",
           "endTime": "2026/12/08 22:20:00 +0000"
@@ -1037,159 +1037,6 @@
         ]
       },
       {
-        "id": 15774,
-        "title": "Al-Shorta vs East Bengal FC",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Al-Shorta",
-          "teamB": "East Bengal FC",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/61532/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/40655/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/08 16:00:00 +0000",
-          "endTime": "2026/12/08 18:20:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "TAPMAD - AQ",
-            "link": "https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "Live 1",
-            "link": "https://live3979.zundrixmediapipeline.com/live/channel24.m3u8?|Referer=https://xlz.domainkqt.cc/",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.41/hls/NCCCA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
-        "id": 15775,
-        "title": "Al-Hussein Irbid vs Al Seeb SC",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Al-Hussein Irbid",
-          "teamB": "Al Seeb SC",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/117204/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/71044/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/08 16:00:00 +0000",
-          "endTime": "2026/12/08 18:20:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "TAPMAD - AQ",
-            "link": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "Live 1",
-            "link": "https://live3979.zundrixmediapipeline.com/live/channel18.m3u8?|Referer=https://xlz.domainkqt.cc/",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.41/hls/NCCC.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
-        "id": 15776,
-        "title": "Al-Gharafa vs Al-Nassr",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Al-Gharafa",
-          "teamB": "Al-Nassr",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/34312/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/23400/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/08 16:00:00 +0000",
-          "endTime": "2026/12/08 18:20:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "FANCODE - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0",
-            "logo": "",
-            "type": 7,
-            "api": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
-            "tokenApi": ""
-          },
-          {
-            "title": "TAPMAD - AQ",
-            "link": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "Live 1",
-            "link": "https://live.vivo155.com/live/hd-en-1-4621436.m3u8?txSecret=076b50f4778b6c50dc7b58b52a9c5f58&txTime=6B183D6D|Referer=https://player.on8on8.com/",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "HD SERVER ",
-            "link": "https://live3979.zundrixmediapipeline.com/live/channel6.m3u8?|Referer=https://xlz.domainkqt.cc/",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "Live 2",
-            "link": "https://hdl4.hzzdkj.cn/live/30205969.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.41/hls/NCCCAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
         "id": 15777,
         "title": "Al-Ahli vs Shabab Al-Ahli Dubai",
         "image": "",
@@ -1207,8 +1054,24 @@
         },
         "channels_data": [
           {
+            "title": "TAPMAD - AQ",
+            "link": "https://multiregion-asia-cdn.tapmad.com/v1/01a154e351d61ea557841e1612cf79/01a154e3809215fc60e91e1786b098/main.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
             "title": "Live 1",
-            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "link": "https://live3979.zundrixmediapipeline.com/live/channel20.m3u8?|Referer=https://xlz.domainkqt.cc/",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "LOW SERVER ",
+            "link": "http://193.47.62.41/hls/LTTTAQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
             "logo": "",
             "type": 0,
             "api": "",
