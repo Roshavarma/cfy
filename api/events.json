@@ -1,259 +1,1372 @@
 {
-  "last_updated": "2026-12-08T21:28:32.211820",
-  "event_count": 14,
+  "last_updated": "2026-12-08T21:36:25.847175",
+  "event_count": 31,
   "events": {
     "events": [
       {
-        "id": 1,
-        "title": "All",
-        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-hKIdsTEB8MkBtUuda-NxuqPRc-4fdmRYrH9uJu6Q6fIz9E_5VMJgZGmNF-GrgT7vDm4vFhzvm5KF9ui2GOzn58RAA_MFpg4G02pl0-hOKHze7aKLS_HvdzIeuSqMx6-JjV-PlRMkaeKmz-W091kTM7ZiixDID_UvcYM6rjYdk-KA2l03xczFUaJkhEM/s1600/1000010646.png",
-        "cat": "",
+        "id": 1089,
+        "title": "Smack Down",
+        "image": "null",
+        "cat": "Boxing",
         "eventInfo": {
-          "teamA": "All",
-          "teamB": "",
-          "teamAFlag": "https://www.sofascore.com/static/images/tournaments/world-cup-2026-logo.webp",
-          "teamBFlag": "https://www.sofascore.com/static/images/tournaments/world-cup-2026-logo.webp",
-          "eventName": "All",
+          "teamA": "SmackDown",
+          "teamB": "SmackDown",
+          "teamAFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzZP7kZVz8XPUsapkhsNd-oO8yjHbAA2NXMRuEDPXZteAJRwIeIAUQo5U_6QA4mhPqXAeR5YPVY-Yu5hBVZcOIfWUUFvewgaC2bFmrSLu10iQgvBiLpB0vxEWz320Par_JDjKzTdCYYTcsA4dLb-TjD1fsXvMwGsb6XahN-Pq2ZsexcSsBITIxzXFRYEM/s1600/1000009833.jpg",
+          "teamBFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzZP7kZVz8XPUsapkhsNd-oO8yjHbAA2NXMRuEDPXZteAJRwIeIAUQo5U_6QA4mhPqXAeR5YPVY-Yu5hBVZcOIfWUUFvewgaC2bFmrSLu10iQgvBiLpB0vxEWz320Par_JDjKzTdCYYTcsA4dLb-TjD1fsXvMwGsb6XahN-Pq2ZsexcSsBITIxzXFRYEM/s1600/1000009833.jpg",
+          "eventName": "WWE",
           "isHot": "0",
           "Status": "Upcoming",
-          "startTime": "",
-          "endTime": ""
+          "startTime": "2026/12/12 00:00:22 +0000",
+          "endTime": "2026/12/12 03:00:26 +0000"
         },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://chatgpt.hereisman.net/playlist/58881/load-playlist-multi?|Referer=https://gooz.aapmains.net/",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "WWE LIVE - AQ",
+            "link": "https://navidrome.fromthyheart.site/dailymotion/live/playlist/4.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "Live 2",
+            "link": "https://jellyfin.fromthyheart.site/dailymotion/live/playlist/1.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "SD SERVER",
+            "link": "https://26hrwgorfcmh.windows-devs.top/AccessLog2/83_FHD/apache.m3u8?|Referer=https://26hrwgorfcmh.windows-devs.top/",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "HD SERVER",
+            "link": "https://26hrwgorfcmh.windows-devs.top/AccessLog2/108085_HD/apache.m3u8?|referer=https://26hrwgorfcmh.windows-devs.top/",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
       },
       {
-        "id": 2,
-        "title": "Cricket",
-        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDjbnf-Ujlmu63p2vrgTYcP5aGmNjuiAgRUBTjCjq0_LsB-7SG940YVDzxY3eVphGHaBWyl5cetBcF_Lp_bE5_-19TPaxcdJw-Qz7QdDfipXoYuA-CTQ_hqz5jyR4o4ThBGjxOBB_LpAAwLsiq_ZEnGMEIyxEy5TJc8lM7GdLtlYHTMOZHdwPIFr1FiDw/s1600/1000010573.png",
-        "cat": "",
+        "id": 1090,
+        "title": "WWE Raw",
+        "image": "null",
+        "cat": "Boxing",
         "eventInfo": {
-          "teamA": "Cricket",
-          "teamB": "",
-          "teamAFlag": "https://www.sofascore.com/static/images/tournaments/world-cup-2026-logo.webp",
-          "teamBFlag": "https://www.sofascore.com/static/images/tournaments/world-cup-2026-logo.webp",
+          "teamA": "WWE RAW",
+          "teamB": "WWE RAW",
+          "teamAFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiFW9zq6aPTeuXAbR_LN5vEH39CQlgUwbf9htaAx9-D4oupUZ-ocumYl3T_Kkp6Crzq1rUzGf83Ps4jnJzkLD6XlNh1CW9WjsgdhneuImqgaPDw7UekEqax_YdnYynNmyfmWTxVZ599JunK1yoA5ErRmJBe0fCos9fHoNwIYmOAwgenJizk5e0nhHHPnkM/s1600/20250317_175451.jpg",
+          "teamBFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiFW9zq6aPTeuXAbR_LN5vEH39CQlgUwbf9htaAx9-D4oupUZ-ocumYl3T_Kkp6Crzq1rUzGf83Ps4jnJzkLD6XlNh1CW9WjsgdhneuImqgaPDw7UekEqax_YdnYynNmyfmWTxVZ599JunK1yoA5ErRmJBe0fCos9fHoNwIYmOAwgenJizk5e0nhHHPnkM/s1600/20250317_175451.jpg",
+          "eventName": "WWE",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/15 00:00:05 +0000",
+          "endTime": "2026/12/15 03:00:07 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://chatgpt.hereisman.net/playlist/58315/load-playlist?|Referer=https://gooz.aapmains.net",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "HD SERVER",
+            "link": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/1.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "Live 2",
+            "link": "https://edgestream2.pro/hls/zeuryuegn48.m3u8?|Referer=https://streamscenter.online/&Origin=https://streamscenter.online",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "SD SERVER ",
+            "link": "http://193.47.62.41/hls/TGGGAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 14851,
+        "title": "South Africa vs Bangladesh",
+        "image": "",
+        "cat": "Cricket",
+        "eventInfo": {
+          "teamA": "South Africa",
+          "teamB": "Bangladesh",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/187747/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/187744/image",
           "eventName": "Cricket",
           "isHot": "0",
           "Status": "Upcoming",
-          "startTime": "",
-          "endTime": ""
+          "startTime": "2026/12/10 16:00:53 +0000",
+          "endTime": "2026/12/10 20:30:05 +0000"
         },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "WILLOW - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/h7fw7f6yb8/out/v1/3bb9888487d041f299f2fe165a35f04e/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "cd9b62b9be4a7bd7169539a5c93072f0:00eb90c021a3fb9a2ca01c7ba72708e3",
+            "tokenApi": ""
+          },
+          {
+            "title": "WILLOW - ALT",
+            "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/h7fw7f6yb8/out/v1/3bb9888487d041f299f2fe165a35f04e/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "cd9b62b9be4a7bd7169539a5c93072f0:00eb90c021a3fb9a2ca01c7ba72708e3",
+            "tokenApi": ""
+          },
+          {
+            "title": "FANCODE - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0",
+            "logo": "",
+            "type": 7,
+            "api": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
+            "tokenApi": ""
+          },
+          {
+            "title": "SKY CRICKET - AQ",
+            "link": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https|user-agent=Mozilla",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "EUROSPORT - AQ",
+            "link": "https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814",
+            "tokenApi": ""
+          },
+          {
+            "title": "A SPORTS HD",
+            "link": "https://live.msnetworks.net/a-sports/master.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "LOW SERVER",
+            "link": "http://193.47.62.44/hls/HHHHAAQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
       },
       {
-        "id": 3,
-        "title": "Football",
-        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEieROLn9bEsxaaE0SX9jDmu3RKZUAFsM5cGLX4C1BPvU4rl4Wg_BUePMzgz0S2kENrTSnJIx-LU94iGND2-toy2SyMTaYmCTatjqXvLvEDQGWpLPvn40MrPzRXz0ojJKuiNAbJXNu9cjEnY7NTNp1spjkQYoorFoXRTCOzM9GJriZsnCN-7slOnabjEvSE/s1600/1000010583.png",
-        "cat": "",
+        "id": 15136,
+        "title": "ILT International League T20",
+        "image": "null",
+        "cat": "Cricket",
         "eventInfo": {
-          "teamA": "Football",
-          "teamB": "",
-          "teamAFlag": "https://www.sofascore.com/static/images/tournaments/world-cup-2026-logo.webp",
-          "teamBFlag": "https://www.sofascore.com/static/images/tournaments/world-cup-2026-logo.webp",
+          "teamA": "ILT T20",
+          "teamB": "ILT T20",
+          "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
+          "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
+          "eventName": "Cricket",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/09 14:30:36 +0000",
+          "endTime": "2026/12/09 18:30:41 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "WILLOW - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yxasvwzdif/out/v1/92e7d42863164e149eaf6cab902af505/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "10949eb3849a702b971fc7b2052eb376:07a687cf09cb6085ffc117c603d69c93",
+            "tokenApi": ""
+          },
+          {
+            "title": "TNT SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+            "logo": "",
+            "type": 7,
+            "api": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
+            "tokenApi": ""
+          },
+          {
+            "title": "FANCODE - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+            "logo": "",
+            "type": 7,
+            "api": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
+            "tokenApi": ""
+          },
+          {
+            "title": "WILLOW - ALT",
+            "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/yxasvwzdif/out/v1/92e7d42863164e149eaf6cab902af505/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "10949eb3849a702b971fc7b2052eb376:07a687cf09cb6085ffc117c603d69c93",
+            "tokenApi": ""
+          },
+          {
+            "title": "UNITE8 HIN HD",
+            "link": "http://103.205.132.29:8081/Unite8-sports-1/index.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "TEN SPORTS HD",
+            "link": "https://live.msnetworks.net/ten-sports/master.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "ZEE ZEST - IN",
+            "link": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "ffa2f9e64ca542f9a13f6ebc11292468:ac0b546c754884618e5b2c2c986e4735",
+            "tokenApi": ""
+          },
+          {
+            "title": "UNITE8 SPORTS - IN",
+            "link": "https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "bc07a988d49941908240015df4bcf1ce:0e1aec6204677fe10f2aafaf92f43060",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15610,
+        "title": "Australia vs New Zealand",
+        "image": "",
+        "cat": "Cricket",
+        "eventInfo": {
+          "teamA": "Australia",
+          "teamB": "New Zealand",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/187746/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/187755/image",
+          "eventName": "Cricket",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/09 02:20:00 +0000",
+          "endTime": "2026/12/09 11:00:14 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15611,
+        "title": "West Indies Women vs Pakistan Women",
+        "image": "",
+        "cat": "Cricket",
+        "eventInfo": {
+          "teamA": "West Indies Women",
+          "teamB": "Pakistan Women",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/213120/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/187808/image",
+          "eventName": "Cricket",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/08 22:30:00 +0000",
+          "endTime": "2026/12/09 02:30:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "TNT SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+            "logo": "",
+            "type": 7,
+            "api": "fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408",
+            "tokenApi": ""
+          },
+          {
+            "title": "WILLOW - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247",
+            "tokenApi": ""
+          },
+          {
+            "title": "SKY CRICKET - AQ",
+            "link": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https|user-agent=Mozilla",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15612,
+        "title": "South Africa Women vs India Women",
+        "image": "",
+        "cat": "Cricket",
+        "eventInfo": {
+          "teamA": "South Africa Women",
+          "teamB": "India Women",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/213118/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/213119/image",
+          "eventName": "Cricket",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/09 08:00:00 +0000",
+          "endTime": "2026/12/09 16:00:57 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15686,
+        "title": "New Zealand Women vs Bangladesh Women",
+        "image": "",
+        "cat": "Cricket",
+        "eventInfo": {
+          "teamA": "New Zealand Women",
+          "teamB": "Bangladesh Women",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/213115/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/187809/image",
+          "eventName": "Cricket",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/10 03:00:00 +0000",
+          "endTime": "2026/12/10 07:00:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "WILLOW - AQ",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15687,
+        "title": "Melbourne Renegades vs Perth Scorchers",
+        "image": "",
+        "cat": "Cricket",
+        "eventInfo": {
+          "teamA": "Melbourne Renegades",
+          "teamB": "Perth Scorchers",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/187761/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/187735/image",
+          "eventName": "Cricket",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/12 09:10:00 +0000",
+          "endTime": "2026/12/12 13:10:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "WILLOW - AQ",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15758,
+        "title": "AEK Athens vs Galatasaray",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "AEK Athens",
+          "teamB": "Galatasaray",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/3250/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/3061/image",
+          "eventName": "Football",
+          "isHot": "0",
+          "Status": "Live",
+          "startTime": "2026/12/08 20:00:00 +0000",
+          "endTime": "2026/12/08 22:20:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "PARAMOUNT+ - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/catqnkma2g/out/v1/5e1635b6920d480587a732749dc2d5af/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "d4eb980cf988e3076116e7ed60451606:aaf7ffa1f6880bccf701f4ad8c35365a",
+            "tokenApi": ""
+          },
+          {
+            "title": "DAZN DE - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/o3f3umcizx/out/v1/3afb4cdf0ab3403abf79903ece08ad3f/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "800d4d4078d3170c4e49b3629f60bb2c:065f4412e6a93797b65494536dcbd889",
+            "tokenApi": ""
+          },
+          {
+            "title": "Live 1",
+            "link": "https://chatgpt.hereisman.net/playlist/62133/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "SonyLiv ",
+            "link": "https://sonymtmnew-akamaized.pages.dev/hls/live/2018457/Footlive0812/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=c4d2c635304df96450bf25f750ef94a6-1796758464512",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "LOW SERVER ",
+            "link": "http://193.47.62.50/hls/PPPPA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15759,
+        "title": "Aston Villa vs Paris Saint-Germain",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "Aston Villa",
+          "teamB": "Paris Saint-Germain",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/40/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/1644/image",
+          "eventName": "Football",
+          "isHot": "0",
+          "Status": "Live",
+          "startTime": "2026/12/08 20:00:00 +0000",
+          "endTime": "2026/12/08 22:20:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "PARAMOUNT+ - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/eg0zsho8ni/out/v1/9c3ffc9b630b49f1b5b53be42d15325d/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "e249c09de17f39af2b615e79871199d2:c556b79fd98631e859f992ea1a2cc255",
+            "tokenApi": ""
+          },
+          {
+            "title": "TNT SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+            "logo": "",
+            "type": 7,
+            "api": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
+            "tokenApi": ""
+          },
+          {
+            "title": "DAZN DE - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/eaalqwzavi/out/v1/37a55a1c4bab42879a70ae14a253fc6c/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "3b5c8eb29ed911c1283ce4b7460e2f8a:b7e8fe03e27c547fb7ab20886425429d",
+            "tokenApi": ""
+          },
+          {
+            "title": "PARAMOUNT+ HD",
+            "link": "https://chatgpt.hereisman.net/playlist/62132/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "Live 1",
+            "link": "https://chatgpt.hereisman.net/playlist/62139/load-playlist?|Referer=https://gooz.aapmains.net",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "SonyLiv ",
+            "link": "https://sonymtmnew-akamaized.pages.dev/hls/live/2094589/Footlive0812/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=c4d2c635304df96450bf25f750ef94a6-1796758464512",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "HD SERVER ",
+            "link": "https://hdl4.hzzdkj.cn/live/46858357.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "Live 2",
+            "link": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4628384_gqzm.m3u8?auth_key=1796762286-0-0-668d6536991054a02d715ab386098c2e&token=aaf4946e041fc516&device=4&platform=rrty",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "LOW SERVER ",
+            "link": "http://193.47.62.50/hls/PPPPAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15760,
+        "title": "FC Bayern Munchen vs SK Slavia Praha",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "FC Bayern M\u00fcnchen",
+          "teamB": "SK Slavia Praha",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/2672/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/2216/image",
+          "eventName": "Football",
+          "isHot": "0",
+          "Status": "Live",
+          "startTime": "2026/12/08 20:00:00 +0000",
+          "endTime": "2026/12/08 22:20:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "PARAMOUNT+ - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wrfbhxf7qa/out/v1/26e041ef483344419409c266d47b9e74/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "5399217c0ce5a05cecc1b20df0725410:7523817f0afe1d137081c0ae929a8ed7",
+            "tokenApi": ""
+          },
+          {
+            "title": "TNT SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+            "logo": "",
+            "type": 7,
+            "api": "fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408",
+            "tokenApi": ""
+          },
+          {
+            "title": "Live 1",
+            "link": "https://chatgpt.hereisman.net/playlist/62130/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15761,
+        "title": "FC Barcelona vs Manchester City",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "FC Barcelona",
+          "teamB": "Manchester City",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/2817/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/17/image",
+          "eventName": "Football",
+          "isHot": "1",
+          "Status": "Live",
+          "startTime": "2026/12/08 20:00:00 +0000",
+          "endTime": "2026/12/08 22:20:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "DAZN SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xcrw1txlod/out/v1/894996399d624e939cc923e162848e51/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "dce4a7ff89426ac381484cee47d2ac42:981659f41fbf0c606d76c8a336d99f74",
+            "tokenApi": ""
+          },
+          {
+            "title": "PARAMOUNT+ - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ithc3fpv3d/out/v1/e743da44eb8c4a2f9748a86f1a2e36d5/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "50940476b5f7f79abd26136265bcbe77:e211fb6c1ed269e8740b4ea93b8d2cbb",
+            "tokenApi": ""
+          },
+          {
+            "title": "VIX SPANISH - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ziihltgork/out/v1/dd4c2935bbd1458e96fea050cffb6de3/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "0b39583542a0f4a1a83768664b323307:84f805944d77cc9c599725657c99db3f",
+            "tokenApi": ""
+          },
+          {
+            "title": "DAZN DE - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vfiiarboyn/out/v1/4bdf98f41b064defb23944d37fae6ea6/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "223eefca593ea75194f8467cf5422a43:092a1bb381d725a59111b390ce9644bc",
+            "tokenApi": ""
+          },
+          {
+            "title": "TWO LIVE HD",
+            "link": "https://chatgpt.hereisman.net/playlist/62135/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "PARAMOUNT+ HD",
+            "link": "https://chatgpt.hereisman.net/playlist/62137/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "SonyLiv - ENG",
+            "link": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120308/Footlive0812/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=c4d2c635304df96450bf25f750ef94a6-1796758464512",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "SonyLiv - HIN",
+            "link": "https://sonymtmnew-akamaized.pages.dev/hls/live/2094588/Footlive0812/HIN/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=c4d2c635304df96450bf25f750ef94a6-1796758464512",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "SonyLiv - TAM",
+            "link": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120307/Footlive0812/TAM/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=c4d2c635304df96450bf25f750ef94a6-1796758464512",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "SonyLiv - TEL",
+            "link": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120306/Footlive0812/TEL/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=c4d2c635304df96450bf25f750ef94a6-1796758464512",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "SonyLiv - KAN",
+            "link": "https://sonymtmnew-akamaized.pages.dev/hls/live/2005444/Footlive0812/KAN/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=c4d2c635304df96450bf25f750ef94a6-1796758464512",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "HD SERVER ",
+            "link": "https://hdl4.hzzdkj.cn/live/64564285.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "LOW SERVER ",
+            "link": "http://193.47.62.44/hls/PPPPAAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15762,
+        "title": "Manchester United vs RB Leipzig",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "Manchester United",
+          "teamB": "RB Leipzig",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/35/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/36360/image",
+          "eventName": "Football",
+          "isHot": "0",
+          "Status": "Live",
+          "startTime": "2026/12/08 20:00:00 +0000",
+          "endTime": "2026/12/08 22:20:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "PARAMOUNT+ - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4hvm3rqvmh/out/v1/19cdcbd5ab864561b21dbdd7102bdb71/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "e4ac337f8da0af5839cb3c6c4c2ab980:9458c5ebe84740ca2f4f7279fc3c55a2",
+            "tokenApi": ""
+          },
+          {
+            "title": "TNT SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+            "logo": "",
+            "type": 7,
+            "api": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
+            "tokenApi": ""
+          },
+          {
+            "title": "DAZN DE - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9irgirudgl/out/v1/d616f3bb3c4f44cd84bd9a032f10a989/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "fc3b73199ebefd9274e504164ad74f25:5d67d165e8e315035ade51dbc4ad372e",
+            "tokenApi": ""
+          },
+          {
+            "title": "Live 1",
+            "link": "https://chatgpt.hereisman.net/playlist/62136/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "SonyLiv ",
+            "link": "https://sonymtmnew-akamaized.pages.dev/hls/live/2094587/Footlive0812/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=c4d2c635304df96450bf25f750ef94a6-1796758464512",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "HD SERVER ",
+            "link": "https://hdl4.hzzdkj.cn/live/34188809.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "LOW SERVER ",
+            "link": "http://193.47.62.59/hls/PPPPAAAAQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15763,
+        "title": "AS Roma vs Sporting CP",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "AS Roma",
+          "teamB": "Sporting CP",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/2702/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/3001/image",
+          "eventName": "Football",
+          "isHot": "0",
+          "Status": "Live",
+          "startTime": "2026/12/08 20:00:00 +0000",
+          "endTime": "2026/12/08 22:20:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "PARAMOUNT+ - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2dpztxu41a/out/v1/dd8bf3de162b49d9a223311038ac888a/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "8c89029c7bdf27d5fcb54fc2245017e3:93d6952efbbbe09c24040a6fe2ddec8b",
+            "tokenApi": ""
+          },
+          {
+            "title": "DAZN DE - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tdkqtdm0xz/out/v1/f81b5d2bed6f4e34a88e8997cc64a841/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "a528b9e4fc87ece33b927e0c6725a315:eef9a76314d81d46783d6cd231b68a60",
+            "tokenApi": ""
+          },
+          {
+            "title": "Live 1",
+            "link": "https://chatgpt.hereisman.net/playlist/62131/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "SonyLiv ",
+            "link": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120305/footlive0812/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=c4d2c635304df96450bf25f750ef94a6-1796758464512",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15764,
+        "title": "SSC Napoli vs Club Brugge KV",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "SSC Napoli",
+          "teamB": "Club Brugge KV",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/2714/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/2888/image",
+          "eventName": "Football",
+          "isHot": "0",
+          "Status": "Live",
+          "startTime": "2026/12/08 20:00:00 +0000",
+          "endTime": "2026/12/08 22:20:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "PARAMOUNT+ - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wogigzyyhr/out/v1/bf85aac6801e4deb862b3b01ead557e5/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "813f7e9dcb1db493862e7ca640911004:7e5513acabc6ab987e6d004ff019b4c2",
+            "tokenApi": ""
+          },
+          {
+            "title": "DAZN DE - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/evyiynnkpu/out/v1/b7a38f1f3d054e7a917072b76c3e61af/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "ac98bf65ab13c63ea3e30f77145d6076:0b03a318b2177469786bca2df6c56095",
+            "tokenApi": ""
+          },
+          {
+            "title": "CBS SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|Origin=https://amazon.com&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0",
+            "logo": "",
+            "type": 7,
+            "api": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861",
+            "tokenApi": ""
+          },
+          {
+            "title": "Live 1",
+            "link": "https://chatgpt.hereisman.net/playlist/62134/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "SonyLiv ",
+            "link": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120304/Footlive0812/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=c4d2c635304df96450bf25f750ef94a6-1796758464512",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15765,
+        "title": "Real Betis vs Como",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "Real Betis",
+          "teamB": "Como",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/2816/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/2704/image",
           "eventName": "Football",
           "isHot": "0",
           "Status": "Upcoming",
-          "startTime": "",
-          "endTime": ""
+          "startTime": "2026/12/09 17:45:00 +0000",
+          "endTime": "2026/12/09 20:05:00 +0000"
         },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
       },
       {
-        "id": 4,
-        "title": "Boxing",
-        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0uFuLJNLyJenyGqhzreiekiC_rnp8H1uKe5J1WMevvdZcy33xKE4KQRgRbVGsednFQJhToiqUm-Xc9qosXMsEApNTgrxgXVVyVRsN3rJbPGrFOVPaj-ORmYRJDyqn8h_pPANj5CH2KSJEoeCmW1rOLx7tSrW1LlTR1se4GAlKDcga4_d3rGbypb4dDEQ/s1600/1000010611.png",
-        "cat": "",
+        "id": 15766,
+        "title": "SK Slovan Bratislava vs Shakhtar Donetsk",
+        "image": "",
+        "cat": "Football",
         "eventInfo": {
-          "teamA": "Boxing",
-          "teamB": "",
-          "teamAFlag": "https://www.sofascore.com/static/images/tournaments/world-cup-2026-logo.webp",
-          "teamBFlag": "https://www.sofascore.com/static/images/tournaments/world-cup-2026-logo.webp",
-          "eventName": "Boxing",
+          "teamA": "\u0160K Slovan Bratislava",
+          "teamB": "Shakhtar Donetsk",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/2404/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/3313/image",
+          "eventName": "Football",
           "isHot": "0",
           "Status": "Upcoming",
-          "startTime": "",
-          "endTime": ""
+          "startTime": "2026/12/09 17:45:00 +0000",
+          "endTime": "2026/12/09 20:05:00 +0000"
         },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
       },
       {
-        "id": 5,
-        "title": "Basketball",
-        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiqbsNkqcG25WaIpaz0CM7i8zhcaGKsuhk3cj8cB2X4nwNGuMjdvmntXbhXUFvLFS1rg8IDU8BJ5OTwEjah16j1D3zHrouluOrmbG82qVC6NT-Amn6KjGkG48ey4bGv7di7rm7WGz8baYO3Mw53TKv8wElmjf5eJNsI4G-AuaTC_6naXZBoBsoN9FRJsTA/s1600/1000010603.png",
-        "cat": "",
+        "id": 15767,
+        "title": "Arsenal vs Real Madrid",
+        "image": "",
+        "cat": "Football",
         "eventInfo": {
-          "teamA": "Basketball",
-          "teamB": "",
-          "teamAFlag": "https://www.sofascore.com/static/images/tournaments/world-cup-2026-logo.webp",
-          "teamBFlag": "https://www.sofascore.com/static/images/tournaments/world-cup-2026-logo.webp",
-          "eventName": "Basketball",
+          "teamA": "Arsenal",
+          "teamB": "Real Madrid",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/42/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/2829/image",
+          "eventName": "Football",
           "isHot": "0",
           "Status": "Upcoming",
-          "startTime": "",
-          "endTime": ""
+          "startTime": "2026/12/09 20:00:00 +0000",
+          "endTime": "2026/12/09 22:20:00 +0000"
         },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
       },
       {
-        "id": 6,
-        "title": "Baseball",
-        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjEfafYB3g8cAwFk2Qk7-IAgEq6HMboS3XBMmrMIcKJeCqq5gdcilKDcDzCtqlr3U229TcYujnbimwclSAt8rzNrCKPQyidRbuuZAff0SzTnmdn54hXwXPu54R3ykWz0SEloZMznK2cknox3ivPXEdjnrCNV6woofEMyQAA250QNFFpRZ7aRtVleV-0SAA/s1600/1000010792.png",
-        "cat": "",
+        "id": 15768,
+        "title": "Borussia Dortmund vs Inter",
+        "image": "",
+        "cat": "Football",
         "eventInfo": {
-          "teamA": "Baseball",
-          "teamB": "",
-          "teamAFlag": "https://www.sofascore.com/static/images/tournaments/world-cup-2026-logo.webp",
-          "teamBFlag": "https://www.sofascore.com/static/images/tournaments/world-cup-2026-logo.webp",
-          "eventName": "Baseball",
+          "teamA": "Borussia Dortmund",
+          "teamB": "Inter",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/2673/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/2697/image",
+          "eventName": "Football",
           "isHot": "0",
           "Status": "Upcoming",
-          "startTime": "",
-          "endTime": ""
+          "startTime": "2026/12/09 20:00:00 +0000",
+          "endTime": "2026/12/09 22:20:00 +0000"
         },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
       },
       {
-        "id": 7,
-        "title": "Orioles",
-        "image": "https://img.sofascore.com/api/v1/team/3652/image",
-        "cat": "",
+        "id": 15769,
+        "title": "LASK vs Fenerbahce",
+        "image": "",
+        "cat": "Football",
         "eventInfo": {
-          "teamA": "Orioles",
-          "teamB": "",
-          "teamAFlag": "https://www.sofascore.com/static/images/tournaments/world-cup-2026-logo.webp",
-          "teamBFlag": "https://www.sofascore.com/static/images/tournaments/world-cup-2026-logo.webp",
-          "eventName": "Orioles",
+          "teamA": "LASK",
+          "teamB": "Fenerbah\u00e7e",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/2058/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/3052/image",
+          "eventName": "Football",
           "isHot": "0",
           "Status": "Upcoming",
-          "startTime": "",
-          "endTime": ""
+          "startTime": "2026/12/09 20:00:00 +0000",
+          "endTime": "2026/12/09 22:20:00 +0000"
         },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
       },
       {
-        "id": 9,
-        "title": "Motorsport",
-        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgg6H0T3D97fV0A7WtqE0Lfvvel7FjdsOF-IbFPqOSHXsKhoaYD11FTO1u-3XDzCSpoP-i3eel3YAdFQ44Iua5BsOzCJ9avzNT7U7sYHoWrjqPuEc_cB_fdxETtFVKlCg6TCS_wM3bg7ivdhi6Ga4Bt_tcTkGa9niFeP1-lmTYChaS8j7xI57-NbbDNkFI/s1600/1000010868.png",
-        "cat": "",
+        "id": 15770,
+        "title": "RC Lens vs BodGlimt",
+        "image": "",
+        "cat": "Football",
         "eventInfo": {
-          "teamA": "Motorsport",
-          "teamB": "",
-          "teamAFlag": "https://www.sofascore.com/static/images/tournaments/world-cup-2026-logo.webp",
-          "teamBFlag": "https://www.sofascore.com/static/images/tournaments/world-cup-2026-logo.webp",
-          "eventName": "Motorsport",
+          "teamA": "RC Lens",
+          "teamB": "Bod\u00f8/Glimt",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/1648/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/656/image",
+          "eventName": "Football",
           "isHot": "0",
           "Status": "Upcoming",
-          "startTime": "",
-          "endTime": ""
+          "startTime": "2026/12/09 20:00:00 +0000",
+          "endTime": "2026/12/09 22:20:00 +0000"
         },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
       },
       {
-        "id": 10,
-        "title": "KRK",
-        "image": "https://psl-t20.com/wp-content/uploads/2017/02/psl-karachi-kings.png",
-        "cat": "",
+        "id": 15771,
+        "title": "Liverpool FC vs FC Porto",
+        "image": "",
+        "cat": "Football",
         "eventInfo": {
-          "teamA": "KRK",
-          "teamB": "",
-          "teamAFlag": "https://www.sofascore.com/static/images/tournaments/world-cup-2026-logo.webp",
-          "teamBFlag": "https://www.sofascore.com/static/images/tournaments/world-cup-2026-logo.webp",
-          "eventName": "KRK",
+          "teamA": "Liverpool FC",
+          "teamB": "FC Porto",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/44/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/3002/image",
+          "eventName": "Football",
           "isHot": "0",
           "Status": "Upcoming",
-          "startTime": "",
-          "endTime": ""
+          "startTime": "2026/12/09 20:00:00 +0000",
+          "endTime": "2026/12/09 22:20:00 +0000"
         },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
       },
       {
-        "id": 13,
-        "title": "Tennis",
-        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgCrY-dmvNk5fkUEZiILfkZcx5xzSll5ht5xbIrVbqhg-Jx1Cvr1TC6siu3d-fXrYrIRcDsW6druwt3BVmzncqcN3NaTP4tlgS-kVQWLQje9CLkhjL1pOl8K-X-VkD5da5XNDPVyJik-aPzQy3IwJSsUM5HGikS705TgYCHCJeAXHmN_RKCboqdjnxP2EQ/s1600/1000022992.png",
-        "cat": "",
+        "id": 15772,
+        "title": "PSV Eindhoven vs Atletico Madrid",
+        "image": "",
+        "cat": "Football",
         "eventInfo": {
-          "teamA": "Tennis",
-          "teamB": "",
-          "teamAFlag": "https://www.sofascore.com/static/images/tournaments/world-cup-2026-logo.webp",
-          "teamBFlag": "https://www.sofascore.com/static/images/tournaments/world-cup-2026-logo.webp",
-          "eventName": "Tennis",
+          "teamA": "PSV Eindhoven",
+          "teamB": "Atl\u00e9tico Madrid",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/2952/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/2836/image",
+          "eventName": "Football",
           "isHot": "0",
           "Status": "Upcoming",
-          "startTime": "",
-          "endTime": ""
+          "startTime": "2026/12/09 20:00:00 +0000",
+          "endTime": "2026/12/09 22:20:00 +0000"
         },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
       },
       {
-        "id": 14,
-        "title": "Rugby",
-        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4x4ShGUvl3g_JhOZGT_yZP6LFRI-cN_s9QHUEMYby9mELSm-baBRDOClXP1nU2pii0Z825hIS5L0kvoLSR4q4kiVkdbVI3IdsZud-0Zlg2HLe-cDQDtiLXPZfD-YWN8zMh11d7mf2Ap3onTruJ-7w92MM0EacnaBRA41ySBkn2SEa9BCwNg2Tq2ByJ8A/s1600/1000024818.png",
-        "cat": "",
+        "id": 15773,
+        "title": "VfB Stuttgart vs LOSC Lille",
+        "image": "",
+        "cat": "Football",
         "eventInfo": {
-          "teamA": "Rugby",
-          "teamB": "",
-          "teamAFlag": "https://www.sofascore.com/static/images/tournaments/world-cup-2026-logo.webp",
-          "teamBFlag": "https://www.sofascore.com/static/images/tournaments/world-cup-2026-logo.webp",
-          "eventName": "Rugby",
+          "teamA": "VfB Stuttgart",
+          "teamB": "LOSC Lille",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/2677/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/1643/image",
+          "eventName": "Football",
           "isHot": "0",
           "Status": "Upcoming",
-          "startTime": "",
-          "endTime": ""
+          "startTime": "2026/12/09 20:00:00 +0000",
+          "endTime": "2026/12/09 22:20:00 +0000"
         },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
       },
       {
-        "id": 15,
-        "title": "Aussie Rules",
-        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgtPu3lNgIaW6KP7Lu6xqNhjgzULFIm5QGauzts65B-estxotzsoVMWjvsJxMc29fhN7EB2A-6ZBkWbiKLizQEiFeN9uq2c6kgBMIBDypuyBrLaPLYRg4-ng4VHxXI-Rw-G2aAItcisERzhsyRtFDg5o-8qYIdffklcVjzxGsLzbj6y4N1Yxje0QwzJn1U/s1600/1000025019.png",
-        "cat": "",
+        "id": 15777,
+        "title": "Al-Ahli vs Shabab Al-Ahli Dubai",
+        "image": "",
+        "cat": "Football",
         "eventInfo": {
-          "teamA": "Aussie Rules",
-          "teamB": "",
-          "teamAFlag": "https://www.sofascore.com/static/images/tournaments/world-cup-2026-logo.webp",
-          "teamBFlag": "https://www.sofascore.com/static/images/tournaments/world-cup-2026-logo.webp",
-          "eventName": "Aussie Rules",
+          "teamA": "Al-Ahli",
+          "teamB": "Shabab Al-Ahli Dubai",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/34469/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/264111/image",
+          "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
-          "startTime": "",
-          "endTime": ""
+          "Status": "Finish",
+          "startTime": "2026/12/08 18:15:00 +0000",
+          "endTime": "2026/12/08 20:35:00 +0000"
         },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "TAPMAD - AQ",
+            "link": "https://multiregion-asia-cdn.tapmad.com/v1/01a154e351d61ea557841e1612cf79/01a154e3809215fc60e91e1786b098/main.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "Live 1",
+            "link": "https://live3979.zundrixmediapipeline.com/live/channel20.m3u8?|Referer=https://xlz.domainkqt.cc/",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "LOW SERVER ",
+            "link": "http://193.47.62.41/hls/LTTTAQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
       },
       {
-        "id": 16,
-        "title": "American Football",
-        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCJ4KToes7auDxQR0hjX5-m1DcMDrpjwH97STjt4Xo19jq2B7ERGOiGeLfpD7aX01JDlPpzJ36Y46pVyMFgwY_CMEcrGvMsAkyNIccmlhv4_lNyFu0u7xj9fyS8edAZaNkMtFKr9qoFYA9ApvRcpE_FHNPKdkmJeutApZ34QXkHnsAKv_3fAPNrWPU2rI/s1600/1000025040.png",
-        "cat": "",
+        "id": 15779,
+        "title": "Millwall vs Sheffield United",
+        "image": "",
+        "cat": "Football",
         "eventInfo": {
-          "teamA": "American Football",
-          "teamB": "",
-          "teamAFlag": "https://www.sofascore.com/static/images/tournaments/world-cup-2026-logo.webp",
-          "teamBFlag": "https://www.sofascore.com/static/images/tournaments/world-cup-2026-logo.webp",
-          "eventName": "American Football",
+          "teamA": "Millwall",
+          "teamB": "Sheffield United",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/25/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/15/image",
+          "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
-          "startTime": "",
-          "endTime": ""
+          "Status": "Live",
+          "startTime": "2026/12/08 19:45:00 +0000",
+          "endTime": "2026/12/08 22:05:00 +0000"
         },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "LOW SERVER ",
+            "link": "http://193.47.62.41/hls/GUUUUA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
       },
       {
-        "id": 17,
-        "title": "Ice Hockey",
-        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi112NT5OxLzaa6_YeZTRvc0FfnNDRbyv1C99g4oEPKloGmxlz-aKhXZ-_2ky6G52ewiRFLQaYEh9ZlvumLur_dvDI1-jZ9TjZuMiRVD1cYo7DPftFj8VbUhgbA_oSsrhComDOaQecEEAWI7mRRhyphenhyphen3x4Lr-t8T7cfA6w4Rf9-34lWlOXtLNwsv2D35rpoY/s320/1000026444.png",
-        "cat": "",
+        "id": 15781,
+        "title": "Queens Park Rangers vs Wolverhampton",
+        "image": "",
+        "cat": "Football",
         "eventInfo": {
-          "teamA": "Ice Hockey",
-          "teamB": "",
-          "teamAFlag": "https://www.sofascore.com/static/images/tournaments/world-cup-2026-logo.webp",
-          "teamBFlag": "https://www.sofascore.com/static/images/tournaments/world-cup-2026-logo.webp",
-          "eventName": "Ice Hockey",
+          "teamA": "Queens Park Rangers",
+          "teamB": "Wolverhampton",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/1/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/3/image",
+          "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
-          "startTime": "",
-          "endTime": ""
+          "Status": "Live",
+          "startTime": "2026/12/08 19:45:00 +0000",
+          "endTime": "2026/12/08 22:05:00 +0000"
         },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "LOW SERVER ",
+            "link": "http://193.47.62.41/hls/GUUUUAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15782,
+        "title": "Wrexham vs Charlton Athletic",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "Wrexham",
+          "teamB": "Charlton Athletic",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/64/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/47/image",
+          "eventName": "Football",
+          "isHot": "0",
+          "Status": "Live",
+          "startTime": "2026/12/08 19:45:00 +0000",
+          "endTime": "2026/12/08 22:05:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "PARAMOUNT+ - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2rankxslmq/out/v1/1085efb6842242c6b8d788506e729f5a/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "29034ef3e830aa15fc2ea4f745827fbf:45dc3a02e6f731aa672fa37605910b3b",
+            "tokenApi": ""
+          },
+          {
+            "title": "HD SERVER ",
+            "link": "https://live1.quickscoreboardz.com/live/channel3/playlist.m3u8?wsSecret=bfc01d75947a1a5f7c462b472742af6b&wsABSTime=1796797150|referer=https://soco.domainkqt.cc/",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "LOW SERVER ",
+            "link": "http://193.47.62.41/hls/GUUUUAAAQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15784,
+        "title": "Birmingham City vs Watford",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "Birmingham City",
+          "teamB": "Watford",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/9/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/24/image",
+          "eventName": "Football",
+          "isHot": "0",
+          "Status": "Live",
+          "startTime": "2026/12/08 20:00:00 +0000",
+          "endTime": "2026/12/08 22:20:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "LOW SERVER ",
+            "link": "http://193.47.62.41/hls/GUUUUAAAQQQA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15785,
+        "title": "West Ham United vs Middlesbrough",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "West Ham United",
+          "teamB": "Middlesbrough",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/37/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/36/image",
+          "eventName": "Football",
+          "isHot": "0",
+          "Status": "Live",
+          "startTime": "2026/12/08 20:00:00 +0000",
+          "endTime": "2026/12/08 22:20:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "beIN ENGLISH - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+            "logo": "",
+            "type": 7,
+            "api": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e",
+            "tokenApi": ""
+          },
+          {
+            "title": "LOW SERVER ",
+            "link": "http://193.47.62.41/hls/GUUUUAAAQQQAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
       }
     ]
   }
