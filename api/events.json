@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-09T05:51:04.363456",
-  "event_count": 35,
+  "last_updated": "2026-12-09T06:01:34.611413",
+  "event_count": 37,
   "events": {
     "events": [
       {
@@ -1160,6 +1160,60 @@
           "Status": "Upcoming",
           "startTime": "2026/12/15 04:30:00 +0000",
           "endTime": "2026/12/15 13:00:14 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15803,
+        "title": "Women U19 Asia Cup",
+        "image": "null",
+        "cat": "Cricket",
+        "eventInfo": {
+          "teamA": "Asia Cup",
+          "teamB": "Asia Cup",
+          "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
+          "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
+          "eventName": "Cricket",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/11 04:30:14 +0000",
+          "endTime": "2026/12/11 13:00:19 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "",
+            "link": "ok",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15804,
+        "title": "New England Patriots vs Minnesota Vikings",
+        "image": "",
+        "cat": "American football",
+        "eventInfo": {
+          "teamA": "New England Patriots",
+          "teamB": "Minnesota Vikings",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/4424/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/4423/image",
+          "eventName": "American football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/11 01:15:00 +0000",
+          "endTime": "2026/12/11 04:15:00 +0000"
         },
         "channels_data": [
           {
