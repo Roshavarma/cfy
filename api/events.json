@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T07:41:02.998737",
+  "last_updated": "2026-12-09T07:52:01.544666",
   "event_count": 37,
   "events": {
     "events": [
@@ -407,11 +407,19 @@
         },
         "channels_data": [
           {
-            "title": "Live 1",
-            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "title": "WILLOW - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/s5dn9w3vqh/out/v1/df7e48e8633c40c5af68f8aa9ca43214/cenc.mpd",
             "logo": "",
-            "type": 0,
-            "api": "",
+            "type": 7,
+            "api": "85751dd6b56c7831909a5e290646b585:6604d5607c2c316bc6a35cd02cb933c1",
+            "tokenApi": ""
+          },
+          {
+            "title": "WILLOW - ALT",
+            "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/s5dn9w3vqh/out/v1/df7e48e8633c40c5af68f8aa9ca43214/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "85751dd6b56c7831909a5e290646b585:6604d5607c2c316bc6a35cd02cb933c1",
             "tokenApi": ""
           }
         ]
