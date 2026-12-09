@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-09T05:31:39.687857",
-  "event_count": 33,
+  "last_updated": "2026-12-09T05:41:11.115139",
+  "event_count": 35,
   "events": {
     "events": [
       {
@@ -1106,6 +1106,60 @@
           "Status": "Upcoming",
           "startTime": "2026/12/09 17:00:00 +0000",
           "endTime": "2026/12/09 19:20:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15801,
+        "title": "India vs Sri Lanka",
+        "image": "",
+        "cat": "Cricket",
+        "eventInfo": {
+          "teamA": "India",
+          "teamB": "Sri Lanka",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/187765/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/187756/image",
+          "eventName": "Cricket",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/13 08:30:00 +0000",
+          "endTime": "2026/12/13 05:00:32 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15802,
+        "title": "Sri Lanka Women vs Australia Women",
+        "image": "",
+        "cat": "Cricket",
+        "eventInfo": {
+          "teamA": "Sri Lanka Women",
+          "teamB": "Australia Women",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/187806/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/213117/image",
+          "eventName": "Cricket",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/15 04:30:00 +0000",
+          "endTime": "2026/12/15 13:00:14 +0000"
         },
         "channels_data": [
           {
