@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-09T17:51:23.012667",
-  "event_count": 35,
+  "last_updated": "2026-12-09T18:01:34.275689",
+  "event_count": 31,
   "events": {
     "events": [
       {
@@ -528,6 +528,14 @@
             "tokenApi": ""
           },
           {
+            "title": "SonyLiv Prime - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dxxlsk9med/out/v1/423b78f5b5064a23865a4b01299f08cf/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "64ab1f35e3c82d1832c64606c99d1cbe:7098750516c1f25e87ac8bc2d3eb5145",
+            "tokenApi": ""
+          },
+          {
             "title": "TNT SPORTS - AQ",
             "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
             "logo": "",
@@ -616,6 +624,14 @@
             "logo": "",
             "type": 7,
             "api": "6b06b5a8d1f64fa6d6f940722a3d7d84:e2e971f4fd42967352ffafc7ff21c01f",
+            "tokenApi": ""
+          },
+          {
+            "title": "SonyLiv Prime - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/8nbl6o5nji/out/v1/95a5d5e8af4040d78bab2b54fac02c8d/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "c45a757a21c86c608bcc01d40e1cfd07:8a1d22be171c5f839474887b17efdc3c",
             "tokenApi": ""
           },
           {
@@ -850,146 +866,6 @@
           {
             "title": "Live 1",
             "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
-        "id": 15788,
-        "title": "Al Khaldiya vs Al Kuwait SC",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Al Khaldiya",
-          "teamB": "Al Kuwait SC",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/371631/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/32525/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/09 16:00:00 +0000",
-          "endTime": "2026/12/09 18:20:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "Live 1",
-            "link": "https://live3979.zundrixmediapipeline.com/live/channel16.m3u8?|Referer=https://xlz.domainkqt.cc/",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.55/hls/T666AA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
-        "id": 15789,
-        "title": "Al Nahda SC vs Al Faisaly SC",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Al Nahda SC",
-          "teamB": "Al Faisaly SC",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/40648/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/47482/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/09 16:00:00 +0000",
-          "endTime": "2026/12/09 18:20:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "Live 1",
-            "link": "https://live3979.zundrixmediapipeline.com/live/channel2.m3u8?|Referer=https://xlz.domainkqt.cc/",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.55/hls/T666AAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
-        "id": 15790,
-        "title": "Al-Rayyan vs Al-Taawoun",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Al-Rayyan",
-          "teamB": "Al-Taawoun",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/40660/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/56021/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/09 16:00:00 +0000",
-          "endTime": "2026/12/09 18:20:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "Live 1",
-            "link": "https://live3979.zundrixmediapipeline.com/live/channel6.m3u8?|Referer=https://xlz.domainkqt.cc/",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.55/hls/T666AAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
-        "id": 15791,
-        "title": "Al-Wahda FC vs Nasaf Qarshi",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Al-Wahda FC",
-          "teamB": "Nasaf Qarshi",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/264115/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/34017/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/09 16:00:00 +0000",
-          "endTime": "2026/12/09 18:20:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "Live 1",
-            "link": "https://live3979.zundrixmediapipeline.com/live/channel11.m3u8?|Referer=https://xlz.domainkqt.cc/",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.55/hls/T666.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
             "logo": "",
             "type": 0,
             "api": "",
