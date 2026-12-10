@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T17:42:14.685559",
+  "last_updated": "2026-12-10T17:51:22.205085",
   "event_count": 50,
   "events": {
     "events": [
@@ -614,7 +614,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/2569/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/10 17:45:00 +0000",
           "endTime": "2026/12/10 20:05:00 +0000"
         },
@@ -649,7 +649,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/2205/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/10 17:45:00 +0000",
           "endTime": "2026/12/10 20:05:00 +0000"
         },
@@ -684,17 +684,33 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/2051/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/10 17:45:00 +0000",
           "endTime": "2026/12/10 20:05:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "DAZN SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vrvqv5f5ut/out/v1/5b3685b4da104274a852beb5413728ce/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "c1f593884e41864689473a66a2fbae79:898694b9722c6f643803b53762d2f15e",
+            "tokenApi": ""
+          },
           {
             "title": "PARAMOUNT+ - AQ",
             "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/htnfoivmhm/out/v1/1bd4dde7297b481c966f87297f6ab6ff/cenc.mpd",
             "logo": "",
             "type": 7,
             "api": "6ec45d9d2f75deb9386f0dece4b605a9:1778755fb3243da6a73cad1192033811",
+            "tokenApi": ""
+          },
+          {
+            "title": "SonyLiv ",
+            "link": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120299/Footlive1012/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=565c919e34b8105a8f3cac55992760cc-1796924063011",
+            "logo": "",
+            "type": 0,
+            "api": "",
             "tokenApi": ""
           },
           {
@@ -719,7 +735,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/2687/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/10 17:45:00 +0000",
           "endTime": "2026/12/10 20:05:00 +0000"
         },
@@ -778,11 +794,60 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/7/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/10 17:45:00 +0000",
           "endTime": "2026/12/10 20:05:00 +0000"
         },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "PARAMOUNT+ - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/raiutpsoaw/out/v1/0b1cf6f71cf44023882bd9b2c38505d8/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "5b2e6a8482f2f61682d0195506c3b307:eede2ff858e7ee6a4f0cb15649e5a43d",
+            "tokenApi": ""
+          },
+          {
+            "title": "TNT SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+            "logo": "",
+            "type": 7,
+            "api": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
+            "tokenApi": ""
+          },
+          {
+            "title": "Live 1",
+            "link": "https://chatgpt.hereisman.net/playlist/62271/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "SonyLiv ",
+            "link": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796966317~acl=/*~id=41356765354575455221793786814195~hmac=f68c8c8d0eec639af29fd643b9d262e58bd43ac6b77ff180da22aaa7b953f9e6",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "TAPMAD - AQ",
+            "link": "https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "LOW QUALITY",
+            "link": "http://193.47.62.59/hls/LFFAAF.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
       },
       {
         "id": 15810,
@@ -796,7 +861,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/2821/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/10 17:45:00 +0000",
           "endTime": "2026/12/10 20:05:00 +0000"
         },
@@ -839,7 +904,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/3245/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/10 17:45:00 +0000",
           "endTime": "2026/12/10 20:05:00 +0000"
         },
@@ -874,7 +939,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/2352/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/10 17:45:00 +0000",
           "endTime": "2026/12/10 20:05:00 +0000"
         },
@@ -925,7 +990,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/2032/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/10 17:45:00 +0000",
           "endTime": "2026/12/10 20:05:00 +0000"
         },
@@ -1203,7 +1268,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/2999/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/10 17:45:00 +0000",
           "endTime": "2026/12/10 20:05:00 +0000"
         },
@@ -1238,7 +1303,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/2443/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/10 17:45:00 +0000",
           "endTime": "2026/12/10 20:05:00 +0000"
         },
@@ -1273,7 +1338,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/3248/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/10 17:45:00 +0000",
           "endTime": "2026/12/10 20:05:00 +0000"
         },
@@ -1308,7 +1373,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/37946/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/10 17:45:00 +0000",
           "endTime": "2026/12/10 20:05:00 +0000"
         },
@@ -1343,7 +1408,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/5149/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/10 17:45:00 +0000",
           "endTime": "2026/12/10 20:05:00 +0000"
         },
@@ -1378,7 +1443,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/3275/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/10 17:45:00 +0000",
           "endTime": "2026/12/10 20:05:00 +0000"
         },
@@ -1413,7 +1478,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/1289/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/10 17:45:00 +0000",
           "endTime": "2026/12/10 20:05:00 +0000"
         },
@@ -1448,7 +1513,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/2686/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/10 17:45:00 +0000",
           "endTime": "2026/12/10 20:05:00 +0000"
         },
@@ -1769,7 +1834,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/2962/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/10 17:45:00 +0000",
           "endTime": "2026/12/10 20:05:00 +0000"
         },
