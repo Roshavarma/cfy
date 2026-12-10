@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T17:02:19.377956",
+  "last_updated": "2026-12-10T17:13:56.498273",
   "event_count": 50,
   "events": {
     "events": [
@@ -674,8 +674,16 @@
         },
         "channels_data": [
           {
-            "title": "Live 1",
-            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "title": "PARAMOUNT+ - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/htnfoivmhm/out/v1/1bd4dde7297b481c966f87297f6ab6ff/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "6ec45d9d2f75deb9386f0dece4b605a9:1778755fb3243da6a73cad1192033811",
+            "tokenApi": ""
+          },
+          {
+            "title": "LOW QUALITY",
+            "link": "http://193.47.62.41/hls/GIIIAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
             "logo": "",
             "type": 0,
             "api": "",
