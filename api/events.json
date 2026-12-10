@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T16:02:05.239564",
+  "last_updated": "2026-12-10T16:11:13.749951",
   "event_count": 52,
   "events": {
     "events": [
@@ -165,6 +165,14 @@
           {
             "title": "A SPORTS HD",
             "link": "https://live.msnetworks.net/a-sports/master.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "T SPORTS HD",
+            "link": "http://103.209.196.22:84/feed1001/index.m3u8",
             "logo": "",
             "type": 0,
             "api": "",
