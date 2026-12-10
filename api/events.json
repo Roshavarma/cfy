@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-10T19:21:29.115208",
-  "event_count": 62,
+  "last_updated": "2026-12-10T19:31:41.606336",
+  "event_count": 61,
   "events": {
     "events": [
       {
@@ -125,9 +125,9 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/187744/image",
           "eventName": "Cricket",
           "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/10 16:00:53 +0000",
-          "endTime": "2026/12/10 20:30:05 +0000"
+          "Status": "Upcoming",
+          "startTime": "2026/12/12 16:00:45 +0000",
+          "endTime": "2026/12/12 20:00:49 +0000"
         },
         "channels_data": [
           {
@@ -1332,8 +1332,8 @@
         },
         "channels_data": [
           {
-            "title": "Live 1",
-            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "title": "LOW QUALITY",
+            "link": "http://193.47.62.44/hls/JFFFAAQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
             "logo": "",
             "type": 0,
             "api": "",
@@ -1913,41 +1913,6 @@
         ]
       },
       {
-        "id": 15842,
-        "title": "Diriyah vs Al-Fayha",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Diriyah",
-          "teamB": "Al-Fayha",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/853574/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/168094/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/10 17:30:00 +0000",
-          "endTime": "2026/12/10 19:50:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "Live 1",
-            "link": "https://live3979.zundrixmediapipeline.com/live/channel9.m3u8?|Referer=https://xlz.domainkqt.cc/",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.55/hls/wawawaq.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
         "id": 15845,
         "title": "Leicester City vs Sheffield Wednesday",
         "image": "",
@@ -1965,8 +1930,8 @@
         },
         "channels_data": [
           {
-            "title": "Live 1",
-            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "title": "LOW SERVER ",
+            "link": "http://193.47.62.55/hls/GGGGAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
             "logo": "",
             "type": 0,
             "api": "",
