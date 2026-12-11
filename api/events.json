@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T12:16:45.068860",
+  "last_updated": "2026-12-11T12:20:52.799068",
   "event_count": 24,
   "events": {
     "events": [
@@ -545,7 +545,16 @@
           "startTime": "2026/12/15 04:30:00 +0000",
           "endTime": "2026/12/15 13:00:14 +0000"
         },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
       },
       {
         "id": 15803,
@@ -563,7 +572,64 @@
           "startTime": "2026/12/12 05:00:48 +0000",
           "endTime": "2026/12/12 13:00:52 +0000"
         },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "WILLOW - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9k8afmmgh4/out/v1/09e42dc4fc734e7bb9100103da51ef78/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "e1617e427a19ada8352e29ae3acb14ee:d6efd9d3ddc8c2097355b0695c01c4e7",
+            "tokenApi": ""
+          },
+          {
+            "title": "SonyLiv Prime - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tzgd0fhtge/out/v1/0f3f1b38a97c429e8b74f75eeca263e3/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "3f702778326237adc8b7d60d954a3880:d060eaad8540495db84efad2b92b02a8",
+            "tokenApi": ""
+          },
+          {
+            "title": "STARZPLAY - AQ",
+            "link": "https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9",
+            "tokenApi": ""
+          },
+          {
+            "title": "WILLOW- ALT",
+            "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/9k8afmmgh4/out/v1/09e42dc4fc734e7bb9100103da51ef78/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "e1617e427a19ada8352e29ae3acb14ee:d6efd9d3ddc8c2097355b0695c01c4e7",
+            "tokenApi": ""
+          },
+          {
+            "title": "SonyLiv ",
+            "link": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120299/Criclive1112/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=37de9213e628ee272f796b56eb3913d7-1796978063830",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "TEN CRICKET HD",
+            "link": "https://app.uckingcrazy1.workers.dev/api/play/Ten%20Cricket.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "T SPORTS HD",
+            "link": "http://103.209.196.22:84/feed1001/index.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
       },
       {
         "id": 15847,
@@ -581,7 +647,24 @@
           "startTime": "2026/12/11 11:40:00 +0000",
           "endTime": "2026/12/11 14:00:00 +0000"
         },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "FOX DEPORTES - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811",
+            "tokenApi": ""
+          },
+          {
+            "title": "LOW SERVER ",
+            "link": "http://193.47.62.59/hls/TTTTAAAAQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
       },
       {
         "id": 15848,
@@ -599,7 +682,16 @@
           "startTime": "2026/12/11 17:30:00 +0000",
           "endTime": "2026/12/11 19:50:00 +0000"
         },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
       },
       {
         "id": 15849,
@@ -617,7 +709,16 @@
           "startTime": "2026/12/11 14:50:00 +0000",
           "endTime": "2026/12/11 17:10:00 +0000"
         },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "FOX DEPORTES - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811",
+            "tokenApi": ""
+          }
+        ]
       },
       {
         "id": 15850,
@@ -635,7 +736,16 @@
           "startTime": "2026/12/11 17:00:00 +0000",
           "endTime": "2026/12/11 19:20:00 +0000"
         },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
       },
       {
         "id": 15851,
