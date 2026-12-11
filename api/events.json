@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-11T02:13:38.999759",
-  "event_count": 43,
+  "last_updated": "2026-12-11T02:20:53.739568",
+  "event_count": 25,
   "events": {
     "events": [
       {
@@ -129,7 +129,64 @@
           "startTime": "2026/12/12 16:00:45 +0000",
           "endTime": "2026/12/12 20:00:49 +0000"
         },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "WILLOW - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kszmhqvswj/out/v1/3335458c30b64de1a0fab00786f878bc/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "da30de34e5e45b5d278f8edf9ae04a5f:bebf124f0f6586abd3383104cf66af05",
+            "tokenApi": ""
+          },
+          {
+            "title": "WILLOW - ALT",
+            "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/kszmhqvswj/out/v1/3335458c30b64de1a0fab00786f878bc/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "da30de34e5e45b5d278f8edf9ae04a5f:bebf124f0f6586abd3383104cf66af05",
+            "tokenApi": ""
+          },
+          {
+            "title": "FANCODE - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+            "logo": "",
+            "type": 7,
+            "api": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
+            "tokenApi": ""
+          },
+          {
+            "title": "SKY CRICKET - AQ",
+            "link": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https|user-agent=Mozilla",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "A SPORTS HD",
+            "link": "https://live.msnetworks.net/a-sports/master.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "T SPORTS HD",
+            "link": "http://103.209.196.22:84/feed1001/index.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "LOW SERVER",
+            "link": "http://193.47.62.55/hls/IMMMAAAQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
       },
       {
         "id": 15136,
@@ -225,10 +282,10 @@
         "channels_data": [
           {
             "title": "WILLOW - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vy3sovd0xh/out/v1/64874e6498304db5abd41c1b2553642e/cenc.mpd",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oetrttj7fb/out/v1/242fdaaa5e0446f8aef44a7c7d9bf040/cenc.mpd",
             "logo": "",
             "type": 7,
-            "api": "8067349910a113946777931acd90f325:58561157f7f7a3280f912503a0d170aa",
+            "api": "82f9b429be61ffa503f454003d8d4324:2ddd8e55409b57d91d2cf59748fe203c",
             "tokenApi": ""
           },
           {
@@ -249,10 +306,10 @@
           },
           {
             "title": "WILLOW - ALT",
-            "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/vy3sovd0xh/out/v1/64874e6498304db5abd41c1b2553642e/cenc.mpd",
+            "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/oetrttj7fb/out/v1/242fdaaa5e0446f8aef44a7c7d9bf040/cenc.mpd",
             "logo": "",
             "type": 7,
-            "api": "8067349910a113946777931acd90f325:58561157f7f7a3280f912503a0d170aa",
+            "api": "82f9b429be61ffa503f454003d8d4324:2ddd8e55409b57d91d2cf59748fe203c",
             "tokenApi": ""
           },
           {
@@ -568,330 +625,6 @@
             "tokenApi": ""
           }
         ]
-      },
-      {
-        "id": 15814,
-        "title": "Bayer 04 Leverkusen vs Besiktas JK",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Bayer 04 Leverkusen",
-          "teamB": "Be\u015fikta\u015f JK",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/2681/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/3050/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Finish",
-          "startTime": "2026/12/10 20:00:00 +0000",
-          "endTime": "2026/12/10 22:20:00 +0000"
-        },
-        "channels_data": []
-      },
-      {
-        "id": 15815,
-        "title": "Bournemouth vs FC Viktoria Plzen",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Bournemouth",
-          "teamB": "FC Viktoria Plze\u0148",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/60/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/4502/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Finish",
-          "startTime": "2026/12/10 20:00:00 +0000",
-          "endTime": "2026/12/10 22:20:00 +0000"
-        },
-        "channels_data": []
-      },
-      {
-        "id": 15816,
-        "title": "AC Milan vs Sunderland",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "AC Milan",
-          "teamB": "Sunderland",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/2692/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/41/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Finish",
-          "startTime": "2026/12/10 20:00:00 +0000",
-          "endTime": "2026/12/10 22:20:00 +0000"
-        },
-        "channels_data": []
-      },
-      {
-        "id": 15817,
-        "title": "Benfica vs OFI Crete",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Benfica",
-          "teamB": "OFI Crete",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/3006/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/3241/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Finish",
-          "startTime": "2026/12/10 20:00:00 +0000",
-          "endTime": "2026/12/10 22:20:00 +0000"
-        },
-        "channels_data": []
-      },
-      {
-        "id": 15818,
-        "title": "Lech Poznan vs Ferencvaros TC",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Lech Pozna\u0144",
-          "teamB": "Ferencv\u00e1ros TC",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/3121/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/1925/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Finish",
-          "startTime": "2026/12/10 20:00:00 +0000",
-          "endTime": "2026/12/10 22:20:00 +0000"
-        },
-        "channels_data": []
-      },
-      {
-        "id": 15819,
-        "title": "Levski Sofia vs Lillestrm SK",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Levski Sofia",
-          "teamB": "Lillestr\u00f8m SK",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/3273/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/664/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Finish",
-          "startTime": "2026/12/10 20:00:00 +0000",
-          "endTime": "2026/12/10 22:20:00 +0000"
-        },
-        "channels_data": []
-      },
-      {
-        "id": 15820,
-        "title": "Olympique Lyonnais vs Royale Union Saint-Gilloise",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Olympique Lyonnais",
-          "teamB": "Royale Union Saint-Gilloise",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/1649/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/4860/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Finish",
-          "startTime": "2026/12/10 20:00:00 +0000",
-          "endTime": "2026/12/10 22:20:00 +0000"
-        },
-        "channels_data": []
-      },
-      {
-        "id": 15821,
-        "title": "Real Sociedad vs Torreense",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Real Sociedad",
-          "teamB": "Torreense",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/2824/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/25787/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Finish",
-          "startTime": "2026/12/10 20:00:00 +0000",
-          "endTime": "2026/12/10 22:20:00 +0000"
-        },
-        "channels_data": []
-      },
-      {
-        "id": 15822,
-        "title": "Red Bull Salzburg vs AC Sparta Praha",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Red Bull Salzburg",
-          "teamB": "AC Sparta Praha",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/2046/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/2218/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Finish",
-          "startTime": "2026/12/10 20:00:00 +0000",
-          "endTime": "2026/12/10 22:20:00 +0000"
-        },
-        "channels_data": []
-      },
-      {
-        "id": 15832,
-        "title": "AGF vs FC Twente",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "AGF",
-          "teamB": "FC Twente",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/1291/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/2955/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Finish",
-          "startTime": "2026/12/10 20:00:00 +0000",
-          "endTime": "2026/12/10 22:20:00 +0000"
-        },
-        "channels_data": []
-      },
-      {
-        "id": 15833,
-        "title": "Brighton Hove Albion vs AS Monaco",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Brighton & Hove Albion",
-          "teamB": "AS Monaco",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/30/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/1653/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Finish",
-          "startTime": "2026/12/10 20:00:00 +0000",
-          "endTime": "2026/12/10 22:20:00 +0000"
-        },
-        "channels_data": []
-      },
-      {
-        "id": 15834,
-        "title": "KF Egnatia vs FK Kauno Zalgiris",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "KF Egnatia",
-          "teamB": "FK Kauno \u017dalgiris",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/264619/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/80741/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Finish",
-          "startTime": "2026/12/10 20:00:00 +0000",
-          "endTime": "2026/12/10 22:20:00 +0000"
-        },
-        "channels_data": []
-      },
-      {
-        "id": 15835,
-        "title": "HNK Hajduk Split vs FC Nordsjlland",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "HNK Hajduk Split",
-          "teamB": "FC Nordsj\u00e6lland",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/2036/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/1292/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Finish",
-          "startTime": "2026/12/10 20:00:00 +0000",
-          "endTime": "2026/12/10 22:20:00 +0000"
-        },
-        "channels_data": []
-      },
-      {
-        "id": 15836,
-        "title": "Heart of Midlothian vs FK Borac Banja Luka",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Heart of Midlothian",
-          "teamB": "FK Borac Banja Luka",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/2353/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/5235/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Finish",
-          "startTime": "2026/12/10 20:00:00 +0000",
-          "endTime": "2026/12/10 22:20:00 +0000"
-        },
-        "channels_data": []
-      },
-      {
-        "id": 15837,
-        "title": "Mjallby AIF vs Pafos FC",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Mj\u00e4llby AIF",
-          "teamB": "Pafos FC",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/1783/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/171626/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Finish",
-          "startTime": "2026/12/10 20:00:00 +0000",
-          "endTime": "2026/12/10 22:20:00 +0000"
-        },
-        "channels_data": []
-      },
-      {
-        "id": 15838,
-        "title": "Sint-Truidense VV vs AFC Ajax",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Sint-Truidense VV",
-          "teamB": "AFC Ajax",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/2895/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/2953/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Finish",
-          "startTime": "2026/12/10 20:00:00 +0000",
-          "endTime": "2026/12/10 22:20:00 +0000"
-        },
-        "channels_data": []
-      },
-      {
-        "id": 15839,
-        "title": "FC Thun vs KAA Gent",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "FC Thun",
-          "teamB": "KAA Gent",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/2454/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/2903/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Finish",
-          "startTime": "2026/12/10 20:00:00 +0000",
-          "endTime": "2026/12/10 22:20:00 +0000"
-        },
-        "channels_data": []
-      },
-      {
-        "id": 15845,
-        "title": "Leicester City vs Sheffield Wednesday",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Leicester City",
-          "teamB": "Sheffield Wednesday",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/31/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/12/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Finish",
-          "startTime": "2026/12/10 20:00:00 +0000",
-          "endTime": "2026/12/10 22:20:00 +0000"
-        },
-        "channels_data": []
       },
       {
         "id": 15847,
