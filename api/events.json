@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T01:02:45.526894",
+  "last_updated": "2026-12-11T01:11:04.157052",
   "event_count": 43,
   "events": {
     "events": [
@@ -1222,7 +1222,24 @@
           "startTime": "2026/12/10 20:00:00 +0000",
           "endTime": "2026/12/10 22:20:00 +0000"
         },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "PARAMOUNT+ - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cs05ghgqdf/out/v1/6786ede03255463fa189e437a8551dae/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "d0cd53112642cc42cca26cf556e257ff:28dbe5ee489416a81d11b115efab1a75",
+            "tokenApi": ""
+          },
+          {
+            "title": "LOW QUALITY",
+            "link": "http://193.47.62.55/hls/QZZZA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
       },
       {
         "id": 15836,
