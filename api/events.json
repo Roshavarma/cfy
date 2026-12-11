@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T04:31:17.907847",
+  "last_updated": "2026-12-11T04:41:09.412491",
   "event_count": 25,
   "events": {
     "events": [
@@ -568,14 +568,30 @@
           "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
           "eventName": "Cricket",
           "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/11 04:30:14 +0000",
+          "Status": "Upcoming",
+          "startTime": "2026/12/11 05:00:31 +0000",
           "endTime": "2026/12/11 13:00:19 +0000"
         },
         "channels_data": [
           {
-            "title": "",
-            "link": "ok",
+            "title": "WILLOW - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/q8vcojus01/out/v1/2d41d3343cc14b5ab5b3b6bae5458dd7/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "686a75de44dfbd6d8b7d5b4e9f4ad4d5:7887e700ce88c7c1892306126e963421",
+            "tokenApi": ""
+          },
+          {
+            "title": "WILLOW- ALT",
+            "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/q8vcojus01/out/v1/2d41d3343cc14b5ab5b3b6bae5458dd7/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "686a75de44dfbd6d8b7d5b4e9f4ad4d5:7887e700ce88c7c1892306126e963421",
+            "tokenApi": ""
+          },
+          {
+            "title": "SonyLiv ",
+            "link": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Criclive1112/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797006304~acl=/*~id=13085800564217082804690701018041~hmac=f6ce072ccbc06a099789cdb051d29734167d354dac14c610081667f852070dd5",
             "logo": "",
             "type": 0,
             "api": "",
