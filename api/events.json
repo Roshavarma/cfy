@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T04:05:36.993444",
+  "last_updated": "2026-12-11T04:11:16.990645",
   "event_count": 25,
   "events": {
     "events": [
@@ -545,7 +545,16 @@
           "startTime": "2026/12/15 04:30:00 +0000",
           "endTime": "2026/12/15 13:00:14 +0000"
         },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
       },
       {
         "id": 15803,
@@ -563,7 +572,16 @@
           "startTime": "2026/12/11 04:30:14 +0000",
           "endTime": "2026/12/11 13:00:19 +0000"
         },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "",
+            "link": "ok",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
       },
       {
         "id": 15804,
@@ -581,7 +599,32 @@
           "startTime": "2026/12/11 01:15:00 +0000",
           "endTime": "2026/12/11 04:15:00 +0000"
         },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "DAZN SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/sczfxlozdv/out/v1/3214a872383a45c3abeaf7874d2b578a/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "5031c9d69768cada079dc35fbc80d218:88c7653a57469a848563baeafe4091c6",
+            "tokenApi": ""
+          },
+          {
+            "title": "TSN SPORTS 1 - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+            "logo": "",
+            "type": 7,
+            "api": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d",
+            "tokenApi": ""
+          },
+          {
+            "title": "TSN SPORTS 4 - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+            "logo": "",
+            "type": 7,
+            "api": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7",
+            "tokenApi": ""
+          }
+        ]
       },
       {
         "id": 15847,
