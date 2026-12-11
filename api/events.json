@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T14:40:57.615750",
+  "last_updated": "2026-12-11T14:51:11.732570",
   "event_count": 23,
   "events": {
     "events": [
@@ -678,11 +678,19 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/21895/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/11 14:50:00 +0000",
           "endTime": "2026/12/11 17:10:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "DAZN SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gzkomejr5w/out/v1/e7ccde992da64a4491b68c840f540e56/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "9472e32594dd94354eafff2f13490aca:887a7258c51d93c30b3a882ea4293ba0",
+            "tokenApi": ""
+          },
           {
             "title": "FOX DEPORTES - AQ",
             "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
