@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T08:42:43.494083",
-  "event_count": 62,
+  "last_updated": "2026-12-12T08:51:25.868204",
+  "event_count": 75,
   "events": {
     "events": [
       {
@@ -510,7 +510,39 @@
         "channels_data": [
           {
             "title": "WILLOW - AQ",
-            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247",
+            "tokenApi": ""
+          },
+          {
+            "title": "SKY CRICKET - AQ",
+            "link": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https|user-agent=Mozilla",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "WILLOW - ALT",
+            "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247",
+            "tokenApi": ""
+          },
+          {
+            "title": "EUROSPORTS - AQ",
+            "link": "https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814",
+            "tokenApi": ""
+          },
+          {
+            "title": "TAPMAD - AQ",
+            "link": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
             "logo": "",
             "type": 0,
             "api": "",
@@ -591,10 +623,10 @@
         "channels_data": [
           {
             "title": "WILLOW - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bzro3gwpzk/out/v1/32e8a2249059433b9a21a0ed2736cdc0/cenc.mpd",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wy82xqkbrh/out/v1/b817332e3db94cce977f5378827d8c9f/cenc.mpd",
             "logo": "",
             "type": 7,
-            "api": "c473887bddb7ddc3006774dd6c01b2d2:73dc0813618f7dd6bae38319462bc798",
+            "api": "4aee74c472cc55866aef7fef0841ede6:3b2e530a5ce261cc07c5138715cfa653",
             "tokenApi": ""
           },
           {
@@ -607,15 +639,15 @@
           },
           {
             "title": "WILLOW- ALT",
-            "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/bzro3gwpzk/out/v1/32e8a2249059433b9a21a0ed2736cdc0/cenc.mpd",
+            "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/wy82xqkbrh/out/v1/b817332e3db94cce977f5378827d8c9f/cenc.mpd",
             "logo": "",
             "type": 7,
-            "api": "c473887bddb7ddc3006774dd6c01b2d2:73dc0813618f7dd6bae38319462bc798",
+            "api": "4aee74c472cc55866aef7fef0841ede6:3b2e530a5ce261cc07c5138715cfa653",
             "tokenApi": ""
           },
           {
             "title": "SonyLiv ",
-            "link": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120303/criclive1212/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=aac279f020900a27d355b5eb9b96fa10-1797050063711",
+            "link": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120306/criclive1212/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=68559394b5d9034aaed3d2a57d1fab71-1797064463760",
             "logo": "",
             "type": 0,
             "api": "",
@@ -2089,6 +2121,357 @@
             "logo": "",
             "type": 7,
             "api": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15909,
+        "title": "Cincinnati Bengals vs Kansas City Chiefs",
+        "image": "",
+        "cat": "American football",
+        "eventInfo": {
+          "teamA": "Cincinnati Bengals",
+          "teamB": "Kansas City Chiefs",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/4416/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/4422/image",
+          "eventName": "American football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/13 18:00:00 +0000",
+          "endTime": "2026/12/13 21:00:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15910,
+        "title": "Philadelphia Eagles vs Indianapolis Colts",
+        "image": "",
+        "cat": "American football",
+        "eventInfo": {
+          "teamA": "Philadelphia Eagles",
+          "teamB": "Indianapolis Colts",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/4428/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/4421/image",
+          "eventName": "American football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/13 18:00:00 +0000",
+          "endTime": "2026/12/13 21:00:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15911,
+        "title": "Baltimore Ravens vs Tampa Bay Buccaneers",
+        "image": "",
+        "cat": "American football",
+        "eventInfo": {
+          "teamA": "Baltimore Ravens",
+          "teamB": "Tampa Bay Buccaneers",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/4413/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/4388/image",
+          "eventName": "American football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/13 18:00:00 +0000",
+          "endTime": "2026/12/13 21:00:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15912,
+        "title": "Miami Dolphins vs Chicago Bears",
+        "image": "",
+        "cat": "American football",
+        "eventInfo": {
+          "teamA": "Miami Dolphins",
+          "teamB": "Chicago Bears",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/4287/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/4391/image",
+          "eventName": "American football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/13 18:00:00 +0000",
+          "endTime": "2026/12/13 21:00:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15913,
+        "title": "New York Jets vs Denver Broncos",
+        "image": "",
+        "cat": "American football",
+        "eventInfo": {
+          "teamA": "New York Jets",
+          "teamB": "Denver Broncos",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/4427/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/4418/image",
+          "eventName": "American football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/13 18:00:00 +0000",
+          "endTime": "2026/12/13 21:00:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15914,
+        "title": "Detroit Lions vs Tennessee Titans",
+        "image": "",
+        "cat": "American football",
+        "eventInfo": {
+          "teamA": "Detroit Lions",
+          "teamB": "Tennessee Titans",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/4419/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/4431/image",
+          "eventName": "American football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/13 18:00:00 +0000",
+          "endTime": "2026/12/13 21:00:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15915,
+        "title": "Washington Commanders vs Houston Texans",
+        "image": "",
+        "cat": "American football",
+        "eventInfo": {
+          "teamA": "Washington Commanders",
+          "teamB": "Houston Texans",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/4432/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/4324/image",
+          "eventName": "American football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/13 18:00:00 +0000",
+          "endTime": "2026/12/13 21:00:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15916,
+        "title": "Carolina Panthers vs New Orleans Saints",
+        "image": "",
+        "cat": "American football",
+        "eventInfo": {
+          "teamA": "Carolina Panthers",
+          "teamB": "New Orleans Saints",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/4415/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/4425/image",
+          "eventName": "American football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/13 18:00:00 +0000",
+          "endTime": "2026/12/13 21:00:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15917,
+        "title": "Cleveland Browns vs Atlanta Falcons",
+        "image": "",
+        "cat": "American football",
+        "eventInfo": {
+          "teamA": "Cleveland Browns",
+          "teamB": "Atlanta Falcons",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/4417/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/4393/image",
+          "eventName": "American football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/13 18:00:00 +0000",
+          "endTime": "2026/12/13 21:00:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15918,
+        "title": "Las Vegas Raiders vs Los Angeles Chargers",
+        "image": "",
+        "cat": "American football",
+        "eventInfo": {
+          "teamA": "Las Vegas Raiders",
+          "teamB": "Los Angeles Chargers",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/4390/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/4429/image",
+          "eventName": "American football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/13 21:05:00 +0000",
+          "endTime": "2026/12/14 00:05:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15919,
+        "title": "San Francisco 49ers vs Los Angeles Rams",
+        "image": "",
+        "cat": "American football",
+        "eventInfo": {
+          "teamA": "San Francisco 49ers",
+          "teamB": "Los Angeles Rams",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/4389/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/4387/image",
+          "eventName": "American football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/13 21:25:00 +0000",
+          "endTime": "2026/12/14 00:25:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15920,
+        "title": "Seattle Seahawks vs New York Giants",
+        "image": "",
+        "cat": "American football",
+        "eventInfo": {
+          "teamA": "Seattle Seahawks",
+          "teamB": "New York Giants",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/4430/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/4426/image",
+          "eventName": "American football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/13 21:25:00 +0000",
+          "endTime": "2026/12/14 00:25:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15921,
+        "title": "Green Bay Packers vs Buffalo Bills",
+        "image": "",
+        "cat": "American football",
+        "eventInfo": {
+          "teamA": "Green Bay Packers",
+          "teamB": "Buffalo Bills",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/4420/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/4414/image",
+          "eventName": "American football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/14 01:20:00 +0000",
+          "endTime": "2026/12/14 04:20:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
             "tokenApi": ""
           }
         ]
