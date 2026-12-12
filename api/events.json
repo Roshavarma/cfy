@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T04:24:14.670038",
+  "last_updated": "2026-12-12T04:31:26.100662",
   "event_count": 62,
   "events": {
     "events": [
@@ -1284,7 +1284,16 @@
           "startTime": "2026/12/12 17:30:00 +0000",
           "endTime": "2026/12/12 19:50:00 +0000"
         },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
       },
       {
         "id": 15883,
@@ -1329,7 +1338,16 @@
           "startTime": "2026/12/12 12:30:00 +0000",
           "endTime": "2026/12/12 14:50:00 +0000"
         },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
       },
       {
         "id": 15885,
