@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T16:32:04.417952",
-  "event_count": 65,
+  "last_updated": "2026-12-12T16:44:49.214359",
+  "event_count": 60,
   "events": {
     "events": [
       {
@@ -704,226 +704,6 @@
         ]
       },
       {
-        "id": 15859,
-        "title": "1. FC Koln vs RB Leipzig",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "1. FC K\u00f6ln",
-          "teamB": "RB Leipzig",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/2671/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/36360/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/12 14:30:00 +0000",
-          "endTime": "2026/12/12 16:50:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "DAZN SPORTS - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xocb0nocl9/out/v1/63cd9062ae4f4c0f8f26a072e994c472/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "8890780abb9fe6ffb4c63845d29a3a21:b5b8a78e661e7af4da1ca6c461d6cf67",
-            "tokenApi": ""
-          },
-          {
-            "title": "SKY BUNDESLIGA - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hrejffyflm/out/v1/ad9a8d717bfc45d095f23a92925d7b1f/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "5e0ee93e86d783f011561f18ff8f34e6:b570eceee332c7e50f87fca1f51e0966",
-            "tokenApi": ""
-          },
-          {
-            "title": "HD SERVER ",
-            "link": "https://hlsdemo2.furcaloid.com/live/00588114.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.44/hls/H444AAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
-        "id": 15860,
-        "title": "Borussia Dortmund vs FC Augsburg",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Borussia Dortmund",
-          "teamB": "FC Augsburg",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/2673/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/2600/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/12 14:30:00 +0000",
-          "endTime": "2026/12/12 16:50:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "DAZN SPORTS - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/abiovoqdr9/out/v1/87c64635c67042f282f02cec5e5774bf/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "9f8aa51c8d4c5a8b67e62e633f63942f:144cc2066c4a10ed048a8ba506e61fc1",
-            "tokenApi": ""
-          },
-          {
-            "title": "beIN ENGLISH - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-            "logo": "",
-            "type": 7,
-            "api": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e",
-            "tokenApi": ""
-          },
-          {
-            "title": "SKY BUNDESLIGA - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n59gzaiyg6/out/v1/eea6111c001f40d09881242cf50a4dd8/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "28c270de72ed2ffab8b477c2f3d35c61:dfe35a85f9ba6326a2f9f8514bac99b8",
-            "tokenApi": ""
-          },
-          {
-            "title": "Live 1",
-            "link": "https://chatgpt.hereisman.net/playlist/62396/load-playlist-multi?|Referer=https://gooz.aapmains.net",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "HD SERVER ",
-            "link": "https://hlsdemo2.furcaloid.com/live/00588120.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.44/hls/H444AA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
-        "id": 15861,
-        "title": "SC Paderborn 07 vs SV 07 Elversberg",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "SC Paderborn 07",
-          "teamB": "SV 07 Elversberg",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/2561/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/2598/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/12 14:30:00 +0000",
-          "endTime": "2026/12/12 16:50:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "DAZN SPORTS - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ugx0gqs3ns/out/v1/917d2afe9b614b59b1115548aecd5318/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "f79edcc2a15508b2491458b19894eb04:30aaf496d208fbbce64fbcf944055bc8",
-            "tokenApi": ""
-          },
-          {
-            "title": "SKY BUNDESLIGA - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3rm596wqdw/out/v1/9ba0ea722ef141b782c21d021ba45786/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "42650c79c7a241e79d18488fef3d75da:42c319fd698c3914b7bfbaa38d08e41e",
-            "tokenApi": ""
-          },
-          {
-            "title": "HD SERVER ",
-            "link": "https://hlsdemo2.furcaloid.com/live/00588112.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.44/hls/H444AAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
-        "id": 15862,
-        "title": "VfB Stuttgart vs 1. FC Union Berlin",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "VfB Stuttgart",
-          "teamB": "1. FC Union Berlin",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/2677/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/2547/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/12 14:30:00 +0000",
-          "endTime": "2026/12/12 16:50:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "DAZN SPORTS - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/d4wzd70qdt/out/v1/adfbc349fb584d1b8feee611476d0373/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "62803ceea31d438a90cdfda7a9b6d9ca:0a1762acc30eba2f22890e838c8ce455",
-            "tokenApi": ""
-          },
-          {
-            "title": "SKY BUNDESLIGA - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ubiowncrej/out/v1/def874d66d3b4dfa99c354ee7d0855c0/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "f38ce843871b3e5aa97b8461a093a424:b51d62eeec9c136513c12ea7ec291f6f",
-            "tokenApi": ""
-          },
-          {
-            "title": "Live 1",
-            "link": "https://chatgpt.hereisman.net/playlist/62397/load-playlist-multi?|Referer=https://gooz.aapmains.net",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "HD SERVER ",
-            "link": "https://hlsdemo2.furcaloid.com/live/00588119.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
         "id": 15863,
         "title": "Borussia Mgladbach vs Eintracht Frankfurt",
         "image": "",
@@ -1071,7 +851,7 @@
           "teamAFlag": "https://img.sofascore.com/api/v1/team/17/image",
           "teamBFlag": "https://img.sofascore.com/api/v1/team/38/image",
           "eventName": "Football",
-          "isHot": "0",
+          "isHot": "1",
           "Status": "Upcoming",
           "startTime": "2026/12/12 17:30:00 +0000",
           "endTime": "2026/12/12 19:50:00 +0000"
@@ -1353,7 +1133,7 @@
           "teamAFlag": "https://img.sofascore.com/api/v1/team/2830/image",
           "teamBFlag": "https://img.sofascore.com/api/v1/team/2817/image",
           "eventName": "Football",
-          "isHot": "0",
+          "isHot": "1",
           "Status": "Upcoming",
           "startTime": "2026/12/12 17:30:00 +0000",
           "endTime": "2026/12/12 19:50:00 +0000"
@@ -1564,33 +1344,6 @@
             "logo": "",
             "type": 7,
             "api": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
-        "id": 15881,
-        "title": "Al-Ettifaq vs Al-Hazem",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Al-Ettifaq",
-          "teamB": "Al-Hazem",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/34318/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/168086/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/12 14:25:00 +0000",
-          "endTime": "2026/12/12 16:45:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.44/hls/FIIIAAAQQQQA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
             "tokenApi": ""
           }
         ]
