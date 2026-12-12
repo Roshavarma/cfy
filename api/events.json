@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T13:02:49.205173",
-  "event_count": 76,
+  "last_updated": "2026-12-12T13:12:00.874006",
+  "event_count": 78,
   "events": {
     "events": [
       {
@@ -1467,6 +1467,14 @@
         },
         "channels_data": [
           {
+            "title": "HD SERVER ",
+            "link": "https://live3979.zundrixmediapipeline.com/live/channel8.m3u8?|Referer=https://xlz.domainkqt.cc/",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
             "title": "LOW SERVER ",
             "link": "http://193.47.62.44/hls/JYYYAAAQQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
             "logo": "",
@@ -1582,6 +1590,14 @@
           "endTime": "2026/12/12 14:50:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "HD SERVER ",
+            "link": "https://live3979.zundrixmediapipeline.com/live/channel12.m3u8?|Referer=https://xlz.domainkqt.cc/",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
           {
             "title": "LOW SERVER ",
             "link": "http://193.47.62.44/hls/JYYYAAAQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
@@ -2233,8 +2249,8 @@
         },
         "channels_data": [
           {
-            "title": "Live 1",
-            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "title": "LOW SERVER ",
+            "link": "http://193.47.62.44/hls/AAAAQQQQAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
             "logo": "",
             "type": 0,
             "api": "",
@@ -2635,6 +2651,60 @@
           "Status": "Upcoming",
           "startTime": "2026/12/14 01:20:00 +0000",
           "endTime": "2026/12/14 04:20:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15922,
+        "title": "Brisbane Heat vs Sydney Sixers",
+        "image": "",
+        "cat": "Cricket",
+        "eventInfo": {
+          "teamA": "Brisbane Heat",
+          "teamB": "Sydney Sixers",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/187736/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/187764/image",
+          "eventName": "Cricket",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/15 08:15:00 +0000",
+          "endTime": "2026/12/15 12:15:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15923,
+        "title": "Sydney Thunder vs Adelaide Strikers",
+        "image": "",
+        "cat": "Cricket",
+        "eventInfo": {
+          "teamA": "Sydney Thunder",
+          "teamB": "Adelaide Strikers",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/187758/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/187763/image",
+          "eventName": "Cricket",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/16 08:15:00 +0000",
+          "endTime": "2026/12/16 12:15:00 +0000"
         },
         "channels_data": [
           {
