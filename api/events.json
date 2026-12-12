@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T19:42:02.703900",
-  "event_count": 76,
+  "last_updated": "2026-12-12T19:51:52.992895",
+  "event_count": 74,
   "events": {
     "events": [
       {
@@ -132,10 +132,10 @@
         "channels_data": [
           {
             "title": "TNT SPORTS - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
             "logo": "",
             "type": 7,
-            "api": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca",
+            "api": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
             "tokenApi": ""
           },
           {
@@ -696,81 +696,6 @@
         ]
       },
       {
-        "id": 15866,
-        "title": "Manchester City vs Chelsea",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Manchester City",
-          "teamB": "Chelsea",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/17/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/38/image",
-          "eventName": "Football",
-          "isHot": "1",
-          "Status": "Live",
-          "startTime": "2026/12/12 17:30:00 +0000",
-          "endTime": "2026/12/12 19:50:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "FUBO SPORTS - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ftysnd0q7j/out/v1/4f4679779d1b4c4d9ef5db79174645cd/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "bb880c9bea39aa11d99bb015acfd77a8:c13b2ea5dae6af95380e99bfb61b9932",
-            "tokenApi": ""
-          },
-          {
-            "title": "SKY SPORT PL - AQ",
-            "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-            "logo": "",
-            "type": 7,
-            "api": "1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f",
-            "tokenApi": ""
-          },
-          {
-            "title": "SKY SPORTS EPL",
-            "link": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "Live 1",
-            "link": "https://chatgpt.hereisman.net/playlist/62419/load-playlist-multi?|Referer=https://gooz.aapmains.net",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "HD SERVER ",
-            "link": "https://hlsdemo2.furcaloid.com/live/00584134.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "Live 2",
-            "link": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558640_gqzm.m3u8?auth_key=1797099964-0-0-8b82ad0215c6fc6a482bfeacff3895d1&token=114ae4677e6339a0&device=4&platform=rrty",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.41/hls/HCCCaa.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
         "id": 15870,
         "title": "Como vs Bologna",
         "image": "",
@@ -782,17 +707,41 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/2685/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/12 19:45:00 +0000",
           "endTime": "2026/12/12 22:05:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "PARAMOUNT+ - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zm2h3us5uc/out/v1/44dc90d30b4a45898795101c5d4754c4/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "e9b3c9d98d1d6cbea1f234df85f39718:f8ef71eef2db825325e60123ee23bde2",
+            "tokenApi": ""
+          },
+          {
+            "title": "FUBO SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7",
+            "tokenApi": ""
+          },
           {
             "title": "beIN ENGLISH - AQ",
             "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
             "logo": "",
             "type": 7,
             "api": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e",
+            "tokenApi": ""
+          },
+          {
+            "title": "DAZN ITALIA - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/clz3k7ano8/out/v1/2447e20cead64f5aad34b408df662e81/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "aad2a9ae57afb9f0a3b8a251a2924323:52517472d2a6b2dac6087567be468908",
             "tokenApi": ""
           },
           {
@@ -876,7 +825,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/1659/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/12 19:45:00 +0000",
           "endTime": "2026/12/12 22:05:00 +0000"
         },
@@ -911,7 +860,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/1652/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/12 19:45:00 +0000",
           "endTime": "2026/12/12 22:05:00 +0000"
         },
@@ -954,7 +903,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/1672/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/12 19:45:00 +0000",
           "endTime": "2026/12/12 22:05:00 +0000"
         },
@@ -989,7 +938,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/1648/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/12 19:45:00 +0000",
           "endTime": "2026/12/12 22:05:00 +0000"
         },
@@ -1056,33 +1005,6 @@
           {
             "title": "LOW SERVER ",
             "link": "http://193.47.62.41/hls/GDDDAAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
-        "id": 15898,
-        "title": "SC Heerenveen vs Go Ahead Eagles",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "SC Heerenveen",
-          "teamB": "Go Ahead Eagles",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/2964/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/2979/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/12 17:45:00 +0000",
-          "endTime": "2026/12/12 20:05:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "Live 1",
-            "link": "http://193.47.62.44/hls/K444QQQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
             "logo": "",
             "type": 0,
             "api": "",
