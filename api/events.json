@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T08:21:31.876603",
+  "last_updated": "2026-12-13T08:33:03.010547",
   "event_count": 63,
   "events": {
     "events": [
@@ -119,15 +119,15 @@
         "image": "null",
         "cat": "Boxing",
         "eventInfo": {
-          "teamA": "C. Oliveira",
-          "teamB": "D. Lopes",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/461781/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/475844/image",
+          "teamA": "Yair Rodriguez ",
+          "teamB": "Steve Garcia",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/461458/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/470057/image",
           "eventName": "Boxing",
           "isHot": "0",
-          "Status": "Finish",
-          "startTime": "2026/12/12 22:00:55 +0000",
-          "endTime": "2026/12/13 05:55:58 +0000"
+          "Status": "Upcoming",
+          "startTime": "2027/01/16 22:00:15 +0000",
+          "endTime": "2027/01/17 05:55:22 +0000"
         },
         "channels_data": [
           {
@@ -586,7 +586,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/187756/image",
           "eventName": "Cricket",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/13 08:30:00 +0000",
           "endTime": "2026/12/13 17:00:36 +0000"
         },
@@ -618,6 +618,14 @@
           {
             "title": "TAPMAD - AQ",
             "link": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "FANCODE - IN",
+            "link": "https://in-mc-vod.fancode.com/mumbai/4251161_english_hls_fdc063b21b37783_1ta-di_h264/index.m3u8",
             "logo": "",
             "type": 0,
             "api": "",
