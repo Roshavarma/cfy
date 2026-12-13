@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T13:21:57.595039",
+  "last_updated": "2026-12-13T13:31:57.310990",
   "event_count": 62,
   "events": {
     "events": [
@@ -2016,7 +2016,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/2959/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/13 13:30:00 +0000",
           "endTime": "2026/12/13 15:50:00 +0000"
         },
@@ -2079,11 +2079,20 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/2966/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/13 13:30:00 +0000",
           "endTime": "2026/12/13 15:50:00 +0000"
         },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "LOW SERVER ",
+            "link": "http://193.47.62.44/hls/Y444AAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
       },
       {
         "id": 15952,
