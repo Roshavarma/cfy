@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-13T13:13:07.313244",
-  "event_count": 63,
+  "last_updated": "2026-12-13T13:21:57.595039",
+  "event_count": 62,
   "events": {
     "events": [
       {
@@ -2005,33 +2005,6 @@
         ]
       },
       {
-        "id": 15947,
-        "title": "PSV Eindhoven vs SC Telstar",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "PSV Eindhoven",
-          "teamB": "SC Telstar",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/2952/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/2972/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/13 11:15:00 +0000",
-          "endTime": "2026/12/13 13:35:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "SportDigital Fussball",
-            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
         "id": 15948,
         "title": "FC Groningen vs Feyenoord",
         "image": "",
@@ -2047,7 +2020,16 @@
           "startTime": "2026/12/13 13:30:00 +0000",
           "endTime": "2026/12/13 15:50:00 +0000"
         },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "LOW SERVER ",
+            "link": "http://193.47.62.44/hls/Y444AAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
       },
       {
         "id": 15949,
