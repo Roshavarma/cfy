@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-13T18:31:27.021261",
-  "event_count": 41,
+  "last_updated": "2026-12-13T18:41:26.436717",
+  "event_count": 39,
   "events": {
     "events": [
       {
@@ -1293,116 +1293,6 @@
           {
             "title": "Live 1",
             "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
-        "id": 15925,
-        "title": "TSG Hoffenheim vs FC Bayern Munchen",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "TSG Hoffenheim",
-          "teamB": "FC Bayern M\u00fcnchen",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/2569/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/2672/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/13 16:30:00 +0000",
-          "endTime": "2026/12/13 18:50:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "DAZN SPORTS - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l6rss6gmom/out/v1/229d0bbebb5e4f2fa5d68d0b3b4f52f0/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "fcb04d60ee5384765819ebb2e070ffee:810f9117cf189a89343532b568c38350",
-            "tokenApi": ""
-          },
-          {
-            "title": "DAZN DE - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1dreuhbh4t/out/v1/89405b9592d2467b821c993049f7851e/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "7946f402e6828c7731ef09b089035dda:c11af5729ed62fb4f393009a75e3d16c",
-            "tokenApi": ""
-          },
-          {
-            "title": "Live 1",
-            "link": "https://chatgpt.hereisman.net/playlist/62527/load-playlist-multi?|Referer=https://gooz.aapmains.net",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "HD SERVER ",
-            "link": "https://hdl4.hzzdkj.cn/live/95148614.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.50/hls/LQQQAAAQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
-        "id": 15929,
-        "title": "Coventry City vs Aston Villa",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Coventry City",
-          "teamB": "Aston Villa",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/11/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/40/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/13 16:30:00 +0000",
-          "endTime": "2026/12/13 18:50:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "FUBO SPORTS - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/05jdglmcqf/out/v1/b59284953fcd4c93a6977856612840ae/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "6c8a1e5cbc1751ed3b1993224b091873:539079ab24dce3c343f8ca995682ba15",
-            "tokenApi": ""
-          },
-          {
-            "title": "Live 1",
-            "link": "https://chatgpt.hereisman.net/playlist/62528/load-playlist-multi?|Referer=https://gooz.aapmains.net",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "HD SERVER ",
-            "link": "https://hdl4.hzzdkj.cn/live/82872931.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.56/hls/KIKIKI.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
             "logo": "",
             "type": 0,
             "api": "",
