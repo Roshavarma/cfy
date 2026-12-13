@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-13T15:13:13.737508",
-  "event_count": 61,
+  "last_updated": "2026-12-13T15:26:52.163702",
+  "event_count": 55,
   "events": {
     "events": [
       {
@@ -1585,24 +1585,6 @@
         "channels_data": []
       },
       {
-        "id": 15936,
-        "title": "Atletico Madrid vs Valencia",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Atl\u00e9tico Madrid",
-          "teamB": "Valencia",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/2836/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/2828/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/13 13:00:00 +0000",
-          "endTime": "2026/12/13 15:20:00 +0000"
-        },
-        "channels_data": []
-      },
-      {
         "id": 15937,
         "title": "Deportivo de A Coruna vs Athletic Club",
         "image": "",
@@ -1614,7 +1596,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/2825/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/13 15:15:00 +0000",
           "endTime": "2026/12/13 17:35:00 +0000"
         },
@@ -1636,7 +1618,48 @@
           "startTime": "2026/12/13 17:30:00 +0000",
           "endTime": "2026/12/13 19:50:00 +0000"
         },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "FANCODE - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fdb3pubmek/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "7e9239c1982d984a002df3ed049d0756:1b8a17598129a3618535c8fb05f103fe",
+            "tokenApi": ""
+          },
+          {
+            "title": "HD SERVER",
+            "link": "https://live.vivo200.com/live/hd-en-1-4358445.m3u8?txSecret=8d99be58d5b3b9b9186cf1677d1086ef&txTime=69E95069|Referer=https://player.787200.com/",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "LaLiga TV HD",
+            "link": "https://edge2caster.pro/hls/b0h5fNwDKH.m3u8?|Referer=https://streamscenter.online/&Origin=https://streamscenter.online",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "FHD SERVER",
+            "link": "https://cdn.damitv.live/ppv-extract/play?url=https://pooembed.eu/embed/laliga/2026-04-22/rso-get",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "SD SERVER",
+            "link": "https://cdn.damitv.live/iptv-proxy/streamed/play?source=echo&id=real-sociedad-vs-getafe-football-1391147&streamNo=1",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
       },
       {
         "id": 15939,
@@ -1672,7 +1695,48 @@
           "startTime": "2026/12/13 14:00:00 +0000",
           "endTime": "2026/12/13 16:20:00 +0000"
         },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "DAZN SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/siot80z6ie/out/v1/499cf806c05e409fb51d4a58c0872e4d/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "04fd714c7749d37d7c5c7f46e8118426:7a566ffd1a5839506f0796c627edbde8",
+            "tokenApi": ""
+          },
+          {
+            "title": "LIGUE1+ - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/pzfm0szw3t/out/v1/f244ee39d25f4816bda1fdd18774befc/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "7dd0e534ce517ad281bfa15319c3a6ac:1506e8621c17bfec3948abd4272daec2",
+            "tokenApi": ""
+          },
+          {
+            "title": "beIN SPORTS - AQ",
+            "link": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+            "logo": "",
+            "type": 7,
+            "api": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe",
+            "tokenApi": ""
+          },
+          {
+            "title": "beIN SPANISH - AQ",
+            "link": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+            "logo": "",
+            "type": 7,
+            "api": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c",
+            "tokenApi": ""
+          },
+          {
+            "title": "LOW SERVER ",
+            "link": "http://193.47.62.44/hls/K111.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
       },
       {
         "id": 15941,
@@ -1738,119 +1802,6 @@
           {
             "title": "LOW SERVER ",
             "link": "http://193.47.62.44/hls/K111AAQA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
-        "id": 15944,
-        "title": "VfL Bochum 1848 vs 1. FC Heidenheim",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "VfL Bochum 1848",
-          "teamB": "1. FC Heidenheim",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/2542/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/5885/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Finish",
-          "startTime": "2026/12/13 12:30:00 +0000",
-          "endTime": "2026/12/13 14:50:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "SKY BUNDESLIGA - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oi4rnidcwc/out/v1/0e3c984eb7284664919152f18e7915b1/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "42650c79c7a241e79d18488fef3d75da:42c319fd698c3914b7bfbaa38d08e41e",
-            "tokenApi": ""
-          },
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.44/hls/M777AAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
-        "id": 15945,
-        "title": "SpVgg Greuther Furth vs VfL Wolfsburg",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "SpVgg Greuther F\u00fcrth",
-          "teamB": "VfL Wolfsburg",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/2551/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/2524/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Finish",
-          "startTime": "2026/12/13 12:30:00 +0000",
-          "endTime": "2026/12/13 14:50:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "DAZN SPORTS - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xiergfeqym/out/v1/be461b2085a047328738fbf1277d1b5a/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "134e59ffb583a55a64c2bf5ccbe9144d:64c7fb1610a8f54857f1e83cbea60d0c",
-            "tokenApi": ""
-          },
-          {
-            "title": "SKY BUNDESLIGA - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/w1ad3vckry/out/v1/33ce68a8d21949da84e49f2695e51980/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "5e0ee93e86d783f011561f18ff8f34e6:b570eceee332c7e50f87fca1f51e0966",
-            "tokenApi": ""
-          },
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.44/hls/M777AAAAQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
-        "id": 15946,
-        "title": "VfL Osnabruck vs FC St. Pauli",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "VfL Osnabr\u00fcck",
-          "teamB": "FC St. Pauli",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/2581/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/2526/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Finish",
-          "startTime": "2026/12/13 12:30:00 +0000",
-          "endTime": "2026/12/13 14:50:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "SKY BUNDESLIGA - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pq38ujseug/out/v1/84544ed7c3b04cf08fe395708cfcedc6/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "f38ce843871b3e5aa97b8461a093a424:b51d62eeec9c136513c12ea7ec291f6f",
-            "tokenApi": ""
-          },
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.44/hls/M777AAAAQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
             "logo": "",
             "type": 0,
             "api": "",
@@ -1949,24 +1900,6 @@
         ]
       },
       {
-        "id": 15952,
-        "title": "Eibar vs Sporting Gijon",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Eibar",
-          "teamB": "Sporting Gij\u00f3n",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/2839/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/2852/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/13 13:00:00 +0000",
-          "endTime": "2026/12/13 15:20:00 +0000"
-        },
-        "channels_data": []
-      },
-      {
         "id": 15953,
         "title": "Granada vs Girona FC",
         "image": "",
@@ -1978,7 +1911,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/24264/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/13 15:15:00 +0000",
           "endTime": "2026/12/13 17:35:00 +0000"
         },
@@ -2066,24 +1999,6 @@
         "channels_data": []
       },
       {
-        "id": 15958,
-        "title": "Senegal U17 vs France U17",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Senegal U17",
-          "teamB": "France U17",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/323076/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/22474/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Finish",
-          "startTime": "2026/12/13 12:30:00 +0000",
-          "endTime": "2026/12/13 14:50:00 +0000"
-        },
-        "channels_data": []
-      },
-      {
         "id": 15959,
         "title": "Spain U17 vs Italy U17",
         "image": "",
@@ -2099,32 +2014,7 @@
           "startTime": "2026/12/13 16:00:00 +0000",
           "endTime": "2026/12/13 18:20:00 +0000"
         },
-        "channels_data": [
-          {
-            "title": "TSN SPORTS - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-            "logo": "",
-            "type": 7,
-            "api": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7",
-            "tokenApi": ""
-          },
-          {
-            "title": "FOX SPORTS - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16",
-            "tokenApi": ""
-          },
-          {
-            "title": "D SPORTS - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504",
-            "tokenApi": ""
-          }
-        ]
+        "channels_data": []
       }
     ]
   }
