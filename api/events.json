@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T18:21:02.230880",
+  "last_updated": "2026-12-13T18:31:27.021261",
   "event_count": 41,
   "events": {
     "events": [
@@ -283,9 +283,9 @@
           "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
           "eventName": "Cricket",
           "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/13 14:30:55 +0000",
-          "endTime": "2026/12/13 18:30:48 +0000"
+          "Status": "Upcoming",
+          "startTime": "2026/12/14 14:30:41 +0000",
+          "endTime": "2026/12/14 18:30:45 +0000"
         },
         "channels_data": [
           {
@@ -992,6 +992,14 @@
             "tokenApi": ""
           },
           {
+            "title": "SKY SPORT DE - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ecaigwgyua/out/v1/2ee814e65dda404693ce51fb41bd53a8/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "6143636ed31683e00c86c4e1db64fcbf:bf6b251177b6b056366150d2ee8e40ad",
+            "tokenApi": ""
+          },
+          {
             "title": "Live 1",
             "link": "https://chatgpt.hereisman.net/playlist/62549/load-playlist?|Referer=https://gooz.aapmains.net",
             "logo": "",
@@ -1413,7 +1421,7 @@
           "teamAFlag": "https://img.sofascore.com/api/v1/team/7/image",
           "teamBFlag": "https://img.sofascore.com/api/v1/team/35/image",
           "eventName": "Football",
-          "isHot": "0",
+          "isHot": "1",
           "Status": "Upcoming",
           "startTime": "2026/12/13 19:00:00 +0000",
           "endTime": "2026/12/13 21:20:00 +0000"
@@ -1441,17 +1449,33 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/2681/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/13 18:30:00 +0000",
           "endTime": "2026/12/13 20:50:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "DAZN SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qy9l01qxbx/out/v1/9e80b3ba16d64d3e866cf4d83761747d/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "9206c69f6ccbb1b1d6938057a8d79988:576e26a82c2db2deef5f30c5372ca0e3",
+            "tokenApi": ""
+          },
           {
             "title": "beIN ENGLISH - AQ",
             "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
             "logo": "",
             "type": 7,
             "api": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8",
+            "tokenApi": ""
+          },
+          {
+            "title": "DAZN DE - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/uvrycrv6t5/out/v1/5961fba121c24df2bb2494a23dd76523/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "d90a57910a58a8145a379e8befd4d5f2:ddb9601bb6c30523d0c3e21a3e5e8005",
             "tokenApi": ""
           },
           {
