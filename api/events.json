@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T11:51:54.997983",
+  "last_updated": "2026-12-13T12:02:24.904830",
   "event_count": 63,
   "events": {
     "events": [
@@ -302,14 +302,6 @@
             "logo": "",
             "type": 7,
             "api": "870bf7b72cd31d6999a048e47e24c3a9:2024e0ba79b49c22a435221e735f3020",
-            "tokenApi": ""
-          },
-          {
-            "title": "TNT SPORTS - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-            "logo": "",
-            "type": 7,
-            "api": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca",
             "tokenApi": ""
           },
           {
@@ -1520,7 +1512,80 @@
           "startTime": "2026/12/13 11:30:00 +0000",
           "endTime": "2026/12/13 13:50:00 +0000"
         },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "DAZN SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ievaxrbsxp/out/v1/84bf5abded7244538c12ca5800fe8bbc/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "401cb2709c38c4985c972ace96e40798:750cc3bc476cd5b9fccfa2a57e8d2733",
+            "tokenApi": ""
+          },
+          {
+            "title": "PARAMOUNT+ - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jd6rxbovky/out/v1/87f602e1fa8840f48f82e45419fde1a8/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "02959d7b794aa6a7d21c8348308c7556:9bfe9cb6dc41b7c1d18807465d2a8baf",
+            "tokenApi": ""
+          },
+          {
+            "title": "FUBO SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298",
+            "tokenApi": ""
+          },
+          {
+            "title": "TNT SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+            "logo": "",
+            "type": 7,
+            "api": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca",
+            "tokenApi": ""
+          },
+          {
+            "title": "DAZN ITALIA - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zwajtzs12i/out/v1/1ce9e16d368d4bc7b78b4e5870a4479c/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "8daf80ff3b4da449f742603726b74985:34c3341f9380af008c71e367babc8005",
+            "tokenApi": ""
+          },
+          {
+            "title": "SPORT 1 CZ - AQ",
+            "link": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+            "tokenApi": ""
+          },
+          {
+            "title": "Live 1",
+            "link": "https://chatgpt.hereisman.net/playlist/62510/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "HD SERVER ",
+            "link": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4549230_gqzm.m3u8?auth_key=1797164628-0-0-55bcfa015c97b9884cdcf5b7a5ab9723&token=1b2656ac7a2e73b2&device=4&platform=rrty",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "LOW SERVER ",
+            "link": "http://193.47.62.50/hls/K888AAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
       },
       {
         "id": 15933,
