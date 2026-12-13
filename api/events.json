@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T09:02:59.706769",
+  "last_updated": "2026-12-13T09:15:41.153639",
   "event_count": 63,
   "events": {
     "events": [
@@ -616,6 +616,14 @@
             "tokenApi": ""
           },
           {
+            "title": "DD SPORTS HD",
+            "link": "https://ottlive.dishhome.com.np/protected/jATOzZkB0RDJ74Ryniuo/dash/manifest.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "e13ae85417414468842cf8de441822af:978d6d696c8b097bc86e7b92b9e43c96",
+            "tokenApi": ""
+          },
+          {
             "title": "TAPMAD - AQ",
             "link": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
             "logo": "",
@@ -703,10 +711,10 @@
         "channels_data": [
           {
             "title": "WILLOW - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vnejacyhu2/out/v1/e223c14e22c948368031143a8232f0b9/cenc.mpd",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/myujtaz5ci/out/v1/2554a6a8c4d24a5b930a002a7a4b5141/cenc.mpd",
             "logo": "",
             "type": 7,
-            "api": "b1ce622f57aa08981a0f5af227038bb2:424a5f0cfa1876d9304f7fce6751b469",
+            "api": "2698d34e922969ee472922cb0fea8a28:fc7bf57c1a2a2a2af5a283dc28206a16",
             "tokenApi": ""
           },
           {
@@ -719,10 +727,10 @@
           },
           {
             "title": "WILLOW- ALT",
-            "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/vnejacyhu2/out/v1/e223c14e22c948368031143a8232f0b9/cenc.mpd",
+            "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/myujtaz5ci/out/v1/2554a6a8c4d24a5b930a002a7a4b5141/cenc.mpd",
             "logo": "",
             "type": 7,
-            "api": "b1ce622f57aa08981a0f5af227038bb2:424a5f0cfa1876d9304f7fce6751b469",
+            "api": "2698d34e922969ee472922cb0fea8a28:fc7bf57c1a2a2a2af5a283dc28206a16",
             "tokenApi": ""
           },
           {
@@ -902,16 +910,7 @@
           "startTime": "2026/12/13 18:00:00 +0000",
           "endTime": "2026/12/13 21:00:00 +0000"
         },
-        "channels_data": [
-          {
-            "title": "Live 1",
-            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
+        "channels_data": []
       },
       {
         "id": 15915,
@@ -1584,7 +1583,32 @@
           "startTime": "2026/12/13 13:00:00 +0000",
           "endTime": "2026/12/13 15:20:00 +0000"
         },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "beIN ENGLISH - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281",
+            "tokenApi": ""
+          },
+          {
+            "title": "D SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+            "logo": "",
+            "type": 7,
+            "api": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3",
+            "tokenApi": ""
+          },
+          {
+            "title": "ESPN DEPORTES - AQ",
+            "link": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7",
+            "tokenApi": ""
+          }
+        ]
       },
       {
         "id": 15937,
@@ -1823,7 +1847,16 @@
           "startTime": "2026/12/13 11:15:00 +0000",
           "endTime": "2026/12/13 13:35:00 +0000"
         },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "SportDigital Fussball",
+            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",
+            "tokenApi": ""
+          }
+        ]
       },
       {
         "id": 15948,
@@ -1913,7 +1946,16 @@
           "startTime": "2026/12/13 13:00:00 +0000",
           "endTime": "2026/12/13 15:20:00 +0000"
         },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a",
+            "tokenApi": ""
+          }
+        ]
       },
       {
         "id": 15953,
@@ -2021,7 +2063,32 @@
           "startTime": "2026/12/13 12:30:00 +0000",
           "endTime": "2026/12/13 14:50:00 +0000"
         },
-        "channels_data": []
+        "channels_data": [
+          {
+            "title": "TSN SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+            "logo": "",
+            "type": 7,
+            "api": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7",
+            "tokenApi": ""
+          },
+          {
+            "title": "FOX SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae",
+            "tokenApi": ""
+          },
+          {
+            "title": "SporTV BR - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "9009b7189e3e68cc09d17811f2beb55a:dd3f96a94c909da48ff40c92aabf8cf3",
+            "tokenApi": ""
+          }
+        ]
       },
       {
         "id": 15959,
