@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-13T18:11:08.536025",
-  "event_count": 42,
+  "last_updated": "2026-12-13T18:21:02.230880",
+  "event_count": 41,
   "events": {
     "events": [
       {
@@ -1453,6 +1453,22 @@
             "type": 7,
             "api": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8",
             "tokenApi": ""
+          },
+          {
+            "title": "Live 1",
+            "link": "https://chatgpt.hereisman.net/playlist/62560/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "LOW SERVER ",
+            "link": "http://193.47.62.44/hls/YCCCAAAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
           }
         ]
       },
@@ -1709,57 +1725,6 @@
         ]
       },
       {
-        "id": 15941,
-        "title": "Stade Rennais vs AS Monaco",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Stade Rennais",
-          "teamB": "AS Monaco",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/1658/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/1653/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/13 16:15:00 +0000",
-          "endTime": "2026/12/13 18:35:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "DAZN SPORTS - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mxtws4jbki/out/v1/cf08db31113c4586aa9801117d0e2cc4/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "38db10cb93308d22eefc7b5939236469:7bf1361462245ec6d3d4bd670d660b9a",
-            "tokenApi": ""
-          },
-          {
-            "title": "LIGUE1+ - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/pzfm0szw3t/out/v1/f244ee39d25f4816bda1fdd18774befc/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "7dd0e534ce517ad281bfa15319c3a6ac:1506e8621c17bfec3948abd4272daec2",
-            "tokenApi": ""
-          },
-          {
-            "title": "beIN SPORTS - AQ",
-            "link": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-            "logo": "",
-            "type": 7,
-            "api": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c",
-            "tokenApi": ""
-          },
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.44/hls/LQQQAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
         "id": 15942,
         "title": "Olympique Lyonnais vs Olympique de Marseille",
         "image": "",
@@ -1930,7 +1895,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/22616/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Live",
+          "Status": "Finish",
           "startTime": "2026/12/13 16:00:00 +0000",
           "endTime": "2026/12/13 18:20:00 +0000"
         },
