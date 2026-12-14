@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-14T19:31:17.438160",
-  "event_count": 31,
+  "last_updated": "2026-12-14T19:40:59.007309",
+  "event_count": 29,
   "events": {
     "events": [
       {
@@ -790,49 +790,6 @@
         ]
       },
       {
-        "id": 15961,
-        "title": "Atalanta vs Genoa",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Atalanta",
-          "teamB": "Genoa",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/2686/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/2713/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/14 17:30:00 +0000",
-          "endTime": "2026/12/14 19:50:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "beIN ENGLISH - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-            "logo": "",
-            "type": 7,
-            "api": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e",
-            "tokenApi": ""
-          },
-          {
-            "title": "SPORT 1 CZ - AQ",
-            "link": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
-            "tokenApi": ""
-          },
-          {
-            "title": "CBS SPORTS - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|Origin=https://amazon.com&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0",
-            "logo": "",
-            "type": 7,
-            "api": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
         "id": 15962,
         "title": "Juventus vs Monza",
         "image": "",
@@ -1000,41 +957,6 @@
             "logo": "",
             "type": 7,
             "api": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
-        "id": 15966,
-        "title": "Gaziantep FK vs Besiktas JK",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Gaziantep FK",
-          "teamB": "Be\u015fikta\u015f JK",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/5138/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/3050/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Finish",
-          "startTime": "2026/12/14 17:00:00 +0000",
-          "endTime": "2026/12/14 19:20:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "beIN SPORTS - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-            "logo": "",
-            "type": 7,
-            "api": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe",
-            "tokenApi": ""
-          },
-          {
-            "title": "beIN SPANISH - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-            "logo": "",
-            "type": 7,
-            "api": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c",
             "tokenApi": ""
           }
         ]
