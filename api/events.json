@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-14T09:31:12.119112",
-  "event_count": 30,
+  "last_updated": "2026-12-14T09:41:06.232589",
+  "event_count": 31,
   "events": {
     "events": [
       {
@@ -1185,6 +1185,33 @@
           "Status": "Upcoming",
           "startTime": "2026/12/16 16:00:00 +0000",
           "endTime": "2026/12/16 18:20:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15977,
+        "title": "Jacksonville Jaguars vs Pittsburgh Steelers",
+        "image": "",
+        "cat": "American football",
+        "eventInfo": {
+          "teamA": "Jacksonville Jaguars",
+          "teamB": "Pittsburgh Steelers",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/4386/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/4345/image",
+          "eventName": "American football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/15 01:15:00 +0000",
+          "endTime": "2026/12/15 04:15:00 +0000"
         },
         "channels_data": [
           {
