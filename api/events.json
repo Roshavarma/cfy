@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-15T18:20:54.631623",
-  "event_count": 22,
+  "last_updated": "2026-12-15T18:31:17.324330",
+  "event_count": 23,
   "events": {
     "events": [
       {
@@ -1070,6 +1070,33 @@
           {
             "title": "Live 1",
             "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15979,
+        "title": "IPL Auction 2027",
+        "image": "null",
+        "cat": "Cricket",
+        "eventInfo": {
+          "teamA": "IPL Auction",
+          "teamB": "IPL Auction",
+          "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQanNOkyYzS2NQvcxQnlnxvEAs-Go-XlpZUuTN6reN2rm59Qzoj8d_CRfFK&s=10",
+          "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQanNOkyYzS2NQvcxQnlnxvEAs-Go-XlpZUuTN6reN2rm59Qzoj8d_CRfFK&s=10",
+          "eventName": "Cricket",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/16 05:00:12 +0000",
+          "endTime": "2026/12/16 17:56:15 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "",
+            "link": "ok",
             "logo": "",
             "type": 0,
             "api": "",
