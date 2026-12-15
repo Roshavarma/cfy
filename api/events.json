@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-15T07:40:58.801352",
-  "event_count": 23,
+  "last_updated": "2026-12-15T07:50:49.801512",
+  "event_count": 24,
   "events": {
     "events": [
       {
@@ -1036,6 +1036,33 @@
           "Status": "Upcoming",
           "startTime": "2026/12/16 16:00:00 +0000",
           "endTime": "2026/12/16 18:20:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 15978,
+        "title": "South Africa vs England",
+        "image": "",
+        "cat": "Cricket",
+        "eventInfo": {
+          "teamA": "South Africa",
+          "teamB": "England",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/187747/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/187757/image",
+          "eventName": "Cricket",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/17 08:00:00 +0000",
+          "endTime": "2026/12/17 16:00:42 +0000"
         },
         "channels_data": [
           {
