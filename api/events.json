@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-16T16:11:07.661704",
-  "event_count": 37,
+  "last_updated": "2026-12-16T16:20:55.239046",
+  "event_count": 36,
   "events": {
     "events": [
       {
@@ -417,9 +417,9 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/213119/image",
           "eventName": "Cricket",
           "isHot": "0",
-          "Status": "Finish",
-          "startTime": "2026/12/16 08:00:31 +0000",
-          "endTime": "2026/12/16 16:00:34 +0000"
+          "Status": "Upcoming",
+          "startTime": "2026/12/19 12:00:29 +0000",
+          "endTime": "2026/12/19 20:00:36 +0000"
         },
         "channels_data": [
           {
@@ -731,73 +731,6 @@
           {
             "title": "Live 1",
             "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
-        "id": 15979,
-        "title": "IPL Auction 2027",
-        "image": "null",
-        "cat": "Cricket",
-        "eventInfo": {
-          "teamA": "IPL Auction",
-          "teamB": "IPL Auction",
-          "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQanNOkyYzS2NQvcxQnlnxvEAs-Go-XlpZUuTN6reN2rm59Qzoj8d_CRfFK&s=10",
-          "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQanNOkyYzS2NQvcxQnlnxvEAs-Go-XlpZUuTN6reN2rm59Qzoj8d_CRfFK&s=10",
-          "eventName": "Cricket",
-          "isHot": "0",
-          "Status": "Finish",
-          "startTime": "2026/12/16 05:00:12 +0000",
-          "endTime": "2026/12/16 13:50:36 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "WILLOW - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kc5sbhumen/out/v1/f90907f7cd05488a8883c1c321604728/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "8818013edcd9c3fdd7897277ea50fce5:5fd5fb550ef5edf426c2d32f40b5d70c",
-            "tokenApi": ""
-          },
-          {
-            "title": "WILLOW - ALT",
-            "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/kc5sbhumen/out/v1/f90907f7cd05488a8883c1c321604728/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "8818013edcd9c3fdd7897277ea50fce5:5fd5fb550ef5edf426c2d32f40b5d70c",
-            "tokenApi": ""
-          },
-          {
-            "title": "HOTSTAR HIN - IN",
-            "link": "https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd|Cookie=hdntl=exp=1797435264~acl=%2f*~id=fa30de8744d2374ca225ecc67ab62472~data=hdntl~hmac=b425615e6e5cc6d3653ab4d64ffe2beeb1ad1c7cd2db6c204ba0d65a4a98ff49&User-Agent=Virat&Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com",
-            "logo": "",
-            "type": 7,
-            "api": "b9f1cb8a1361457bbd8097f8c2590000:1960274b7ba344cb899eba2e80916774",
-            "tokenApi": ""
-          },
-          {
-            "title": "HOTSTAR ENG - IN",
-            "link": "https://livetv.hotstar.com/mp1/gec-india-1540068247/9a6e7c30f9194cc1a6a6250cedb115fb/index.mpd|Cookie=hdntl=exp=1797435264~acl=%2f*~id=fa30de8744d2374ca225ecc67ab62472~data=hdntl~hmac=b425615e6e5cc6d3653ab4d64ffe2beeb1ad1c7cd2db6c204ba0d65a4a98ff49&User-Agent=Virat&Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com",
-            "logo": "",
-            "type": 7,
-            "api": "e85897bf6e594d698b7c82646c8e0000:d2dda31234ae40538843e871cd4dcc2a",
-            "tokenApi": ""
-          },
-          {
-            "title": "STAR ENGLISH HD",
-            "link": "https://spchown.bondsplive.site/852142/logosp.webp??|Referer=https://xlz.domainkqt.cc/",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "STAR HINDI HD",
-            "link": "https://spchown.bondsplive.site/852143/logosp.webp??|Referer=https://xlz.domainkqt.cc/",
             "logo": "",
             "type": 0,
             "api": "",
