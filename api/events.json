@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-16T18:01:39.028791",
-  "event_count": 36,
+  "last_updated": "2026-12-16T18:11:07.645744",
+  "event_count": 33,
   "events": {
     "events": [
       {
@@ -216,9 +216,9 @@
           "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
           "eventName": "Cricket",
           "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/16 14:30:41 +0000",
-          "endTime": "2026/12/16 18:30:45 +0000"
+          "Status": "Upcoming",
+          "startTime": "2026/12/17 14:30:45 +0000",
+          "endTime": "2026/12/17 18:30:50 +0000"
         },
         "channels_data": [
           {
@@ -511,9 +511,9 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/187756/image",
           "eventName": "Cricket",
           "isHot": "0",
-          "Status": "Finish",
-          "startTime": "2026/12/16 08:30:18 +0000",
-          "endTime": "2026/12/16 17:00:22 +0000"
+          "Status": "Upcoming",
+          "startTime": "2026/12/19 08:30:30 +0000",
+          "endTime": "2026/12/19 17:00:36 +0000"
         },
         "channels_data": [
           {
@@ -731,135 +731,6 @@
           {
             "title": "Live 1",
             "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
-        "id": 15980,
-        "title": "Al-Fateh vs Al-Kholood",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Al-Fateh",
-          "teamB": "Al-Kholood",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/56023/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/269199/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Finish",
-          "startTime": "2026/12/16 14:30:00 +0000",
-          "endTime": "2026/12/16 16:50:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "Live 1",
-            "link": "https://live3979.zundrixmediapipeline.com/live/channel18.m3u8?|Referer=https://xlz.domainkqt.cc/",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.41/hls/JRRRAAAAAQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
-        "id": 15981,
-        "title": "Al-Shabab vs Neom SC",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Al-Shabab",
-          "teamB": "Neom SC",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/34313/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/530631/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Finish",
-          "startTime": "2026/12/16 14:45:00 +0000",
-          "endTime": "2026/12/16 17:05:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "Live 1",
-            "link": "https://live3979.zundrixmediapipeline.com/live/channel16.m3u8?|Referer=https://xlz.domainkqt.cc/",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.41/hls/HHVV.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
-        "id": 15982,
-        "title": "Al-Fayha vs Al-Nassr",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Al-Fayha",
-          "teamB": "Al-Nassr",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/168094/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/23400/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/16 16:00:00 +0000",
-          "endTime": "2026/12/16 18:20:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "DAZN SPORTS - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/krutqlgdkg/out/v1/23e45d438edf4c71a591a10c13227cb4/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "a2d7501fc88a6575009dca5908730cf5:d59c3b13ef502c24b8621a5fa0f72fb5",
-            "tokenApi": ""
-          },
-          {
-            "title": "FOX SPORTS - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae",
-            "tokenApi": ""
-          },
-          {
-            "title": "FOX DEPORTES - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811",
-            "tokenApi": ""
-          },
-          {
-            "title": "SportDigital Fussball ",
-            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",
-            "tokenApi": ""
-          },
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.41/hls/HIIIIA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
             "logo": "",
             "type": 0,
             "api": "",
