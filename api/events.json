@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-16T07:40:58.571360",
-  "event_count": 37,
+  "last_updated": "2026-12-16T07:51:04.018909",
+  "event_count": 38,
   "events": {
     "events": [
       {
@@ -424,18 +424,18 @@
         "channels_data": [
           {
             "title": "WILLOW - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jmgjdcga5e/out/v1/5b69217a4434448ba85eab7ea5759eb7/cenc.mpd",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/i8vysxy0ic/out/v1/06ca19c5652c4e71b48ef52b3cadb3ab/cenc.mpd",
             "logo": "",
             "type": 7,
-            "api": "3afca093706d4f60b266a597f558db01:39f371b255686f8bb20500ea8c2e2cd8",
+            "api": "51c613a7b3e5a4e6cf9ff5133c492db2:3d316c332b31bdcd70a27125199b5903",
             "tokenApi": ""
           },
           {
             "title": "WILLOW - ALT",
-            "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/jmgjdcga5e/out/v1/5b69217a4434448ba85eab7ea5759eb7/cenc.mpd",
+            "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/i8vysxy0ic/out/v1/06ca19c5652c4e71b48ef52b3cadb3ab/cenc.mpd",
             "logo": "",
             "type": 7,
-            "api": "3afca093706d4f60b266a597f558db01:39f371b255686f8bb20500ea8c2e2cd8",
+            "api": "51c613a7b3e5a4e6cf9ff5133c492db2:3d316c332b31bdcd70a27125199b5903",
             "tokenApi": ""
           },
           {
@@ -788,14 +788,6 @@
             "logo": "",
             "type": 7,
             "api": "8818013edcd9c3fdd7897277ea50fce5:5fd5fb550ef5edf426c2d32f40b5d70c",
-            "tokenApi": ""
-          },
-          {
-            "title": "SKY CRICKET - AQ",
-            "link": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https|user-agent=Mozilla",
-            "logo": "",
-            "type": 0,
-            "api": "",
             "tokenApi": ""
           },
           {
@@ -1414,6 +1406,33 @@
           "Status": "Upcoming",
           "startTime": "2026/12/16 20:00:00 +0000",
           "endTime": "2026/12/16 22:20:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 16002,
+        "title": "Los Angeles Chargers vs San Francisco 49ers",
+        "image": "",
+        "cat": "American football",
+        "eventInfo": {
+          "teamA": "Los Angeles Chargers",
+          "teamB": "San Francisco 49ers",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/4429/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/4389/image",
+          "eventName": "American football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/18 01:15:00 +0000",
+          "endTime": "2026/12/18 04:15:00 +0000"
         },
         "channels_data": [
           {
