@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T20:10:59.122116",
+  "last_updated": "2026-12-17T20:21:08.917683",
   "event_count": 36,
   "events": {
     "events": [
@@ -747,7 +747,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/2852/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Live",
+          "Status": "Finish",
           "startTime": "2026/12/17 18:00:00 +0000",
           "endTime": "2026/12/17 20:20:00 +0000"
         },
@@ -782,7 +782,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/2822/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Live",
+          "Status": "Finish",
           "startTime": "2026/12/17 18:00:00 +0000",
           "endTime": "2026/12/17 20:20:00 +0000"
         },
@@ -882,16 +882,16 @@
             "tokenApi": ""
           },
           {
-            "title": "ESPN DEPORTES - AQ",
-            "link": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
+            "title": "ESPN DEPORTES HD ",
+            "link": "https://chatgpt.hereisman.net/playlist/62804/load-playlist-multi?|Referer=https://gooz.aapmains.net",
             "logo": "",
-            "type": 7,
-            "api": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7",
+            "type": 0,
+            "api": "",
             "tokenApi": ""
           },
           {
             "title": "Live 1",
-            "link": "https://chatgpt.hereisman.net/playlist/62804/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+            "link": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4675822_gqzm.m3u8?auth_key=1797541192-0-0-9a105c48b3d5afdf07e94a0d537ed43c&token=fc168adde227ddc8&device=4&platform=rrty",
             "logo": "",
             "type": 0,
             "api": "",
@@ -1320,11 +1320,27 @@
         },
         "channels_data": [
           {
+            "title": "DAZN SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nzjnhmy5bt/out/v1/ce228924eb1b40d7a021e0f6bcf34511/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "2f301b0d57675015616bead67eece179:10af406468c8cae871c113cc09ede1d4",
+            "tokenApi": ""
+          },
+          {
             "title": "PARAMOUNT+ - AQ",
             "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/y3gqoz2lmx/out/v1/d0697904f0674514be7f68a0c3c948f4/cenc.mpd",
             "logo": "",
             "type": 7,
             "api": "99fcf2f230b27383e341ed823f1f48f3:48e174bb0d07e490393caf80c292aec3",
+            "tokenApi": ""
+          },
+          {
+            "title": "SonyLiv ",
+            "link": "https://sonymtmnew-akamaized.pages.dev/hls/live/2018458/footlive1712/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=6263f6533469af2efb324c87a1934f78-1797536064108",
+            "logo": "",
+            "type": 0,
+            "api": "",
             "tokenApi": ""
           },
           {
@@ -1495,11 +1511,27 @@
         },
         "channels_data": [
           {
+            "title": "DAZN SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7ob7ve7hfj/out/v1/12dc0d45d9f84c76a04af6d200acb592/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "2a316d8408d332bd2a31ca09042cb507:f15ce94535250c3176ba923f0332a199",
+            "tokenApi": ""
+          },
+          {
             "title": "PARAMOUNT+ - AQ",
             "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kvgteutj8p/out/v1/52578da1ec084aab828dd50b4358a514/cenc.mpd",
             "logo": "",
             "type": 7,
             "api": "58f012e185077362d903a2d8a7ab5fed:4ae5a01952dbd8431d97dd39106241db",
+            "tokenApi": ""
+          },
+          {
+            "title": "SonyLiv ",
+            "link": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120304/footlive1712/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=6263f6533469af2efb324c87a1934f78-1797536064108",
+            "logo": "",
+            "type": 0,
+            "api": "",
             "tokenApi": ""
           },
           {
@@ -1573,6 +1605,14 @@
         },
         "channels_data": [
           {
+            "title": "DAZN SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pbqokbjrnl/out/v1/1bd65aa32f2d4f6da835bc7c2168b13f/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "8a56b0b63382672004b3a8c5b7916e8a:2e4fcc3d8268e775c7bd1040cd2007f5",
+            "tokenApi": ""
+          },
+          {
             "title": "PARAMOUNT+ - AQ",
             "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ol5bk3gkwu/out/v1/52ec26b138c8467ba72ddb053bd7f3a6/cenc.mpd",
             "logo": "",
@@ -1589,16 +1629,16 @@
             "tokenApi": ""
           },
           {
-            "title": "PREMIER SPORTS - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+            "title": "Live 1",
+            "link": "https://chatgpt.hereisman.net/playlist/62808/load-playlist-multi?|Referer=https://gooz.aapmains.net",
             "logo": "",
-            "type": 7,
-            "api": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f",
+            "type": 0,
+            "api": "",
             "tokenApi": ""
           },
           {
-            "title": "Live 1",
-            "link": "https://chatgpt.hereisman.net/playlist/62808/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+            "title": "SonyLiv ",
+            "link": "https://sonymtmnew-akamaized.pages.dev/hls/live/2022317/footlive1712/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=6263f6533469af2efb324c87a1934f78-1797536064108",
             "logo": "",
             "type": 0,
             "api": "",
