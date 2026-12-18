@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T08:10:59.743519",
+  "last_updated": "2026-12-18T08:20:58.893542",
   "event_count": 28,
   "events": {
     "events": [
@@ -299,9 +299,9 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/187755/image",
           "eventName": "Cricket",
           "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/18 00:30:03 +0000",
-          "endTime": "2026/12/18 09:00:07 +0000"
+          "Status": "Upcoming",
+          "startTime": "2026/12/19 00:30:07 +0000",
+          "endTime": "2026/12/19 09:00:10 +0000"
         },
         "channels_data": [
           {
@@ -558,10 +558,10 @@
         "channels_data": [
           {
             "title": "FANCODE - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0",
             "logo": "",
             "type": 7,
-            "api": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
+            "api": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
             "tokenApi": ""
           },
           {
@@ -586,8 +586,8 @@
           "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
           "eventName": "Cricket",
           "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/18 05:00:51 +0000",
+          "Status": "Upcoming",
+          "startTime": "2026/12/18 09:00:07 +0000",
           "endTime": "2026/12/18 13:00:54 +0000"
         },
         "channels_data": [
@@ -644,18 +644,18 @@
         "channels_data": [
           {
             "title": "WILLOW - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ujy7ekln62/out/v1/7677b48dd546466ebfd1a2bfaa378580/cenc.mpd",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2chqropqfi/out/v1/729d26467399413eb025fa1a339c48bb/cenc.mpd",
             "logo": "",
             "type": 7,
-            "api": "7b374b1e00ad0c1c18751a5579346068:effba77a422c3797ea7100f9de347f69",
+            "api": "f125f6171dec544a156978a1a5253443:ac1368074676f47eb1fab240a510a702",
             "tokenApi": ""
           },
           {
             "title": "WILLOW - ALT",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ujy7ekln62/out/v1/7677b48dd546466ebfd1a2bfaa378580/cenc.mpd",
+            "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/2chqropqfi/out/v1/729d26467399413eb025fa1a339c48bb/cenc.mpd",
             "logo": "",
             "type": 7,
-            "api": "7b374b1e00ad0c1c18751a5579346068:effba77a422c3797ea7100f9de347f69",
+            "api": "f125f6171dec544a156978a1a5253443:ac1368074676f47eb1fab240a510a702",
             "tokenApi": ""
           },
           {
@@ -763,14 +763,54 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/187763/image",
           "eventName": "Cricket",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/18 08:15:00 +0000",
           "endTime": "2026/12/18 12:15:00 +0000"
         },
         "channels_data": [
           {
-            "title": "Live 1",
-            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "title": "WILLOW - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6uyekaqur/out/v1/eb82d460905e45bb928bd7da04509bad/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "9b663a06b65f5cf8700d07ae83f232ba:f477d836e95cf9c8ae93eaf778350b1a",
+            "tokenApi": ""
+          },
+          {
+            "title": "WILLOW - ALT",
+            "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/m6uyekaqur/out/v1/eb82d460905e45bb928bd7da04509bad/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "9b663a06b65f5cf8700d07ae83f232ba:f477d836e95cf9c8ae93eaf778350b1a",
+            "tokenApi": ""
+          },
+          {
+            "title": "TEN SPORTS HD",
+            "link": "https://live.msnetworks.net/ten-sports/master.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "PTV SPORTS HD",
+            "link": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "TAPMAD - AQ",
+            "link": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "LOW SERVER ",
+            "link": "http://193.47.62.44/hls/GCCC.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
             "logo": "",
             "type": 0,
             "api": "",
