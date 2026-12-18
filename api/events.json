@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-18T10:11:19.407477",
-  "event_count": 29,
+  "last_updated": "2026-12-18T10:21:01.508308",
+  "event_count": 31,
   "events": {
     "events": [
       {
@@ -551,9 +551,9 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/213117/image",
           "eventName": "Cricket",
           "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/18 04:30:58 +0000",
-          "endTime": "2026/12/18 13:00:03 +0000"
+          "Status": "Upcoming",
+          "startTime": "2026/12/20 04:30:37 +0000",
+          "endTime": "2026/12/20 13:00:41 +0000"
         },
         "channels_data": [
           {
@@ -1206,6 +1206,60 @@
           "Status": "Upcoming",
           "startTime": "2026/12/20 01:20:00 +0000",
           "endTime": "2026/12/20 04:20:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 16047,
+        "title": "Sydney Thunder vs Sydney Sixers",
+        "image": "",
+        "cat": "Cricket",
+        "eventInfo": {
+          "teamA": "Sydney Thunder",
+          "teamB": "Sydney Sixers",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/187758/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/187764/image",
+          "eventName": "Cricket",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/19 08:15:00 +0000",
+          "endTime": "2026/12/19 12:15:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 16048,
+        "title": "Perth Scorchers vs Hobart Hurricanes",
+        "image": "",
+        "cat": "Cricket",
+        "eventInfo": {
+          "teamA": "Perth Scorchers",
+          "teamB": "Hobart Hurricanes",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/187735/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/187759/image",
+          "eventName": "Cricket",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/20 08:15:00 +0000",
+          "endTime": "2026/12/20 12:15:00 +0000"
         },
         "channels_data": [
           {
