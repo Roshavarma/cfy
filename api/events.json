@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-18T09:20:58.276044",
-  "event_count": 27,
+  "last_updated": "2026-12-18T09:31:15.372379",
+  "event_count": 29,
   "events": {
     "events": [
       {
@@ -593,10 +593,10 @@
         "channels_data": [
           {
             "title": "WILLOW - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tjkyrwyeic/out/v1/ee583f57283a4ffd86e2f315135908ce/cenc.mpd",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/sgealfuxqe/out/v1/07c8adab51364248b446e8724fdf1b52/cenc.mpd",
             "logo": "",
             "type": 7,
-            "api": "70328959c4ac088a63bfe5778d130055:5aca5003d7a0a56e1cdcf140d8c9ff6c",
+            "api": "9c38e6674312a55246c951765da95725:65d3a0d47f0dd2d49048eaa21ad339e1",
             "tokenApi": ""
           },
           {
@@ -609,10 +609,10 @@
           },
           {
             "title": "WILLOW - ALT",
-            "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/tjkyrwyeic/out/v1/ee583f57283a4ffd86e2f315135908ce/cenc.mpd",
+            "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/sgealfuxqe/out/v1/07c8adab51364248b446e8724fdf1b52/cenc.mpd",
             "logo": "",
             "type": 7,
-            "api": "70328959c4ac088a63bfe5778d130055:5aca5003d7a0a56e1cdcf140d8c9ff6c",
+            "api": "9c38e6674312a55246c951765da95725:65d3a0d47f0dd2d49048eaa21ad339e1",
             "tokenApi": ""
           },
           {
@@ -1152,6 +1152,60 @@
           "Status": "Upcoming",
           "startTime": "2026/12/18 19:45:00 +0000",
           "endTime": "2026/12/18 22:05:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 16045,
+        "title": "Philadelphia Eagles vs Seattle Seahawks",
+        "image": "",
+        "cat": "American football",
+        "eventInfo": {
+          "teamA": "Philadelphia Eagles",
+          "teamB": "Seattle Seahawks",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/4428/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/4430/image",
+          "eventName": "American football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/19 22:00:00 +0000",
+          "endTime": "2026/12/20 01:00:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 16046,
+        "title": "Buffalo Bills vs Chicago Bears",
+        "image": "",
+        "cat": "American football",
+        "eventInfo": {
+          "teamA": "Buffalo Bills",
+          "teamB": "Chicago Bears",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/4414/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/4391/image",
+          "eventName": "American football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/20 01:20:00 +0000",
+          "endTime": "2026/12/20 04:20:00 +0000"
         },
         "channels_data": [
           {
