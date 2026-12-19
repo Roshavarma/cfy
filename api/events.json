@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-19T14:01:37.710568",
-  "event_count": 59,
+  "last_updated": "2026-12-19T14:11:09.132112",
+  "event_count": 56,
   "events": {
     "events": [
       {
@@ -1692,111 +1692,6 @@
           {
             "title": "Live 1",
             "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
-        "id": 16078,
-        "title": "Karlsruher SC vs SG Dynamo Dresden",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Karlsruher SC",
-          "teamB": "SG Dynamo Dresden",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/2553/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/2595/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/19 12:00:00 +0000",
-          "endTime": "2026/12/19 14:20:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "SKY BUNDESLIGA - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pq38ujseug/out/v1/84544ed7c3b04cf08fe395708cfcedc6/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "f38ce843871b3e5aa97b8461a093a424:b51d62eeec9c136513c12ea7ec291f6f",
-            "tokenApi": ""
-          },
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.41/hls/J555AAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
-        "id": 16079,
-        "title": "FC St. Pauli vs Hertha BSC",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "FC St. Pauli",
-          "teamB": "Hertha BSC",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/2526/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/2528/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/19 12:00:00 +0000",
-          "endTime": "2026/12/19 14:20:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "SKY BUNDESLIGA - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oi4rnidcwc/out/v1/0e3c984eb7284664919152f18e7915b1/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "42650c79c7a241e79d18488fef3d75da:42c319fd698c3914b7bfbaa38d08e41e",
-            "tokenApi": ""
-          },
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.41/hls/J555AAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
-        "id": 16080,
-        "title": "VfL Wolfsburg vs Arminia Bielefeld",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "VfL Wolfsburg",
-          "teamB": "Arminia Bielefeld",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/2524/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/2540/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/19 12:00:00 +0000",
-          "endTime": "2026/12/19 14:20:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "SKY BUNDESLIGA - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5khejitbfa/out/v1/cd1b46757d9741bfbf3edbc84a179f39/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "eb5d2d0b9a495fd6d6e3564017b4114c:e6c14d3d9c6b4f3933991cb90324f1da",
-            "tokenApi": ""
-          },
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.41/hls/J555AAAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
             "logo": "",
             "type": 0,
             "api": "",
