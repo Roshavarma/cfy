@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T12:51:09.969062",
+  "last_updated": "2026-12-19T13:02:02.791377",
   "event_count": 59,
   "events": {
     "events": [
@@ -1208,11 +1208,27 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/2835/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/19 13:00:00 +0000",
           "endTime": "2026/12/19 15:20:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "DAZN SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tkvi8i5vrq/out/v1/b6b7b7cedee64808802e3779784872fa/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "1c99633d3841cea5e8325435a36ee75c:ba16499bbbb3be1ee57de490d07c72ba",
+            "tokenApi": ""
+          },
+          {
+            "title": "FANCODE - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0",
+            "logo": "",
+            "type": 7,
+            "api": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
+            "tokenApi": ""
+          },
           {
             "title": "D SPORTS - AQ",
             "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
@@ -1868,7 +1884,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/6577/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/19 13:00:00 +0000",
           "endTime": "2026/12/19 15:20:00 +0000"
         },
