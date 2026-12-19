@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-19T14:51:08.054176",
-  "event_count": 53,
+  "last_updated": "2026-12-19T15:01:36.439257",
+  "event_count": 50,
   "events": {
     "events": [
       {
@@ -1000,7 +1000,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/11/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/19 15:00:00 +0000",
           "endTime": "2026/12/19 17:20:00 +0000"
         },
@@ -1043,7 +1043,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/43/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/19 15:00:00 +0000",
           "endTime": "2026/12/19 17:20:00 +0000"
         },
@@ -1054,6 +1054,14 @@
             "logo": "",
             "type": 7,
             "api": "0785d7e1b294ce5bb05674bf6ac65092:b6803ee18b8e4fee4b2a4325ae4c7a2d",
+            "tokenApi": ""
+          },
+          {
+            "title": "SKY SPORT PL - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oln41tn1gj/out/v1/1247ce6ac92b4ee3be02e7082954348a/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0",
             "tokenApi": ""
           },
           {
@@ -1086,7 +1094,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/96/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/19 15:00:00 +0000",
           "endTime": "2026/12/19 17:20:00 +0000"
         },
@@ -1282,73 +1290,6 @@
         ]
       },
       {
-        "id": 16062,
-        "title": "Sevilla vs Real Racing Club",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Sevilla",
-          "teamB": "Real Racing Club",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/2833/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/2835/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/19 13:00:00 +0000",
-          "endTime": "2026/12/19 15:20:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "DAZN SPORTS - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tkvi8i5vrq/out/v1/b6b7b7cedee64808802e3779784872fa/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "1c99633d3841cea5e8325435a36ee75c:ba16499bbbb3be1ee57de490d07c72ba",
-            "tokenApi": ""
-          },
-          {
-            "title": "FANCODE - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0",
-            "logo": "",
-            "type": 7,
-            "api": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
-            "tokenApi": ""
-          },
-          {
-            "title": "D SPORTS - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-            "logo": "",
-            "type": 7,
-            "api": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3",
-            "tokenApi": ""
-          },
-          {
-            "title": "ESPN DEPORTES - AQ",
-            "link": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7",
-            "tokenApi": ""
-          },
-          {
-            "title": "Live 1",
-            "link": "https://chatgpt.hereisman.net/playlist/62911/load-playlist-multi?|Referer=https://gooz.aapmains.net",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.59/hls/FMMMAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
         "id": 16063,
         "title": "Valencia vs Espanyol",
         "image": "",
@@ -1371,6 +1312,14 @@
             "logo": "",
             "type": 7,
             "api": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7",
+            "tokenApi": ""
+          },
+          {
+            "title": "Live 1",
+            "link": "https://chatgpt.hereisman.net/playlist/62918/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+            "logo": "",
+            "type": 0,
+            "api": "",
             "tokenApi": ""
           }
         ]
@@ -1508,7 +1457,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/29/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/19 15:00:00 +0000",
           "endTime": "2026/12/19 17:20:00 +0000"
         },
@@ -1532,33 +1481,6 @@
         ]
       },
       {
-        "id": 16073,
-        "title": "Derby County vs Lincoln City",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Derby County",
-          "teamB": "Lincoln City",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/27/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/92/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Upcoming",
-          "startTime": "2026/12/19 15:00:00 +0000",
-          "endTime": "2026/12/19 17:20:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.55/hls/BKKKAAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
         "id": 16074,
         "title": "Middlesbrough vs Portsmouth",
         "image": "",
@@ -1570,7 +1492,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/2/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/19 15:00:00 +0000",
           "endTime": "2026/12/19 17:20:00 +0000"
         },
@@ -1605,11 +1527,19 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/3/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/19 15:00:00 +0000",
           "endTime": "2026/12/19 17:20:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "PARAMOUNT+ - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/6sctzuw6gp/out/v1/76a08776af29425bb26cc9054d8374b3/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "dbf0d3b1f068db6e2df896687cab862e:87526bc4e5ff670c7344159543a35956",
+            "tokenApi": ""
+          },
           {
             "title": "LOW SERVER ",
             "link": "http://193.47.62.44/hls/BFFFAAAQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
@@ -1632,11 +1562,19 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/46/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/19 15:00:00 +0000",
           "endTime": "2026/12/19 17:20:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "PARAMOUNT+ - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ksbsogxs75/out/v1/c334855531db495391abb7b61e5ce48c/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "6c940ba49fafebae5bf3b20d3a05601d:c31267e8a49a1c84acdca429c29430a9",
+            "tokenApi": ""
+          },
           {
             "title": "LOW SERVER ",
             "link": "http://193.47.62.50/hls/IVVVAaaaa.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
@@ -1659,11 +1597,19 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/1/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/19 15:00:00 +0000",
           "endTime": "2026/12/19 17:20:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "PARAMOUNT+ - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ecitwvfxjf/out/v1/f54d9392fd4543b28aa60016e2b725aa/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "1bd76a1b3102d3f45ba63296a5cc2157:feaec7b9cf25831bf65bdfe83d593b57",
+            "tokenApi": ""
+          },
           {
             "title": "LOW SERVER ",
             "link": "http://193.47.62.55/hls/BKKKAAAAQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
@@ -1778,33 +1724,6 @@
             "logo": "",
             "type": 0,
             "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
-        "id": 16085,
-        "title": "CE Sabadell vs UD Las Palmas",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "CE Sabadell",
-          "teamB": "UD Las Palmas",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/24335/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/6577/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/19 13:00:00 +0000",
-          "endTime": "2026/12/19 15:20:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "Live 1",
-            "link": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a",
             "tokenApi": ""
           }
         ]
