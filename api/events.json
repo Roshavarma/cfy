@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-20T15:11:13.542658",
-  "event_count": 46,
+  "last_updated": "2026-12-20T15:21:08.408360",
+  "event_count": 47,
   "events": {
     "events": [
       {
@@ -1067,7 +1067,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/2836/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/20 15:15:00 +0000",
           "endTime": "2026/12/20 17:35:00 +0000"
         },
@@ -1390,7 +1390,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/2851/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/20 15:15:00 +0000",
           "endTime": "2026/12/20 17:35:00 +0000"
         },
@@ -1830,6 +1830,33 @@
           {
             "title": "Live 1",
             "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 16142,
+        "title": "D3 T20 Trophy",
+        "image": "null",
+        "cat": "Cricket",
+        "eventInfo": {
+          "teamA": "D3 T20",
+          "teamB": "D3 T20",
+          "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+          "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+          "eventName": "Cricket",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/23 12:30:54 +0000",
+          "endTime": "2026/12/23 16:30:58 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "",
+            "link": "ok",
             "logo": "",
             "type": 0,
             "api": "",
