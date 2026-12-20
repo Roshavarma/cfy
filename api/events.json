@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-20T18:01:26.595496",
-  "event_count": 36,
+  "last_updated": "2026-12-20T18:11:00.823384",
+  "event_count": 34,
   "events": {
     "events": [
       {
@@ -999,65 +999,6 @@
         ]
       },
       {
-        "id": 16114,
-        "title": "Al-Nassr vs Al-Kholood",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Al-Nassr",
-          "teamB": "Al-Kholood",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/23400/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/269199/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/20 16:00:00 +0000",
-          "endTime": "2026/12/20 18:20:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "FOX DEPORTES - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811",
-            "tokenApi": ""
-          },
-          {
-            "title": "FOX SPORTS - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae",
-            "tokenApi": ""
-          },
-          {
-            "title": "DAZN DE - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gar4khwutu/out/v1/3daea7445d444de69b1b5e2fa9216a11/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "b581d1e0e7b78b1e7d752fb5ba9371f9:4438d629e3aeef1ba1a3527983e45808",
-            "tokenApi": ""
-          },
-          {
-            "title": "HD SERVER ",
-            "link": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4658725_gqzm.m3u8?auth_key=1797785993-0-0-7445913e8e8885720080dd3363d06bff&token=3c61f76c97d281b0&device=4&platform=rrty",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.50/hls/K444AA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
         "id": 16118,
         "title": "PSV Eindhoven vs PEC Zwolle",
         "image": "",
@@ -1166,41 +1107,6 @@
         ]
       },
       {
-        "id": 16129,
-        "title": "Besiktas JK vs Caykur Rizespor",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Be\u015fikta\u015f JK",
-          "teamB": "\u00c7aykur Rizespor",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/3050/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/3064/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/20 16:00:00 +0000",
-          "endTime": "2026/12/20 18:20:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "beIN SPORTS - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-            "logo": "",
-            "type": 7,
-            "api": "4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c",
-            "tokenApi": ""
-          },
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.50/hls/K444A.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
         "id": 16130,
         "title": "Pittsburgh Steelers vs Baltimore Ravens",
         "image": "",
@@ -1217,6 +1123,14 @@
           "endTime": "2026/12/20 21:00:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "NFL GAMEPASS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/g29ozb46vw/out/v1/f8252e5b35e14ccea40f4300ed0d0b30/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "b646ab71b720aa0b4e67a7c9306e9e57:157d96bb3c9ad25626bfb7f770cbd9ec",
+            "tokenApi": ""
+          },
           {
             "title": "Live 1",
             "link": "https://chatgpt.hereisman.net/playlist/63049/load-playlist?|Referer=https://gooz.aapmains.net",
@@ -1260,6 +1174,14 @@
           "endTime": "2026/12/20 21:00:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "NFL GAMEPASS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9ujeozwr13/out/v1/d99993fc4e8a4ad486bc2fcfa27800df/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "c85c0a5e9cdaebbc79692449860be33d:581436a3b40a2fe9fbdef1ff87c3ca2c",
+            "tokenApi": ""
+          },
           {
             "title": "Live 1",
             "link": "https://chatgpt.hereisman.net/playlist/63034/load-playlist?|Referer=https://gooz.aapmains.net",
@@ -1406,6 +1328,14 @@
         },
         "channels_data": [
           {
+            "title": "NFL GAMEPASS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nesqude3as/out/v1/b3b8187c0f7b4a3ebabee1761bc089d2/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "d337254506e7975095a6cf6b304fe110:b43bde85645e3ece95d9e01afbf71bd4",
+            "tokenApi": ""
+          },
+          {
             "title": "Live 1",
             "link": "https://chatgpt.hereisman.net/playlist/63045/load-playlist?|Referer=https://gooz.aapmains.net",
             "logo": "",
@@ -1448,6 +1378,14 @@
           "endTime": "2026/12/20 21:00:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "NFL GAMEPASS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/q4yvu7t4cp/out/v1/f53de8e45b044d8f869cd0b2b19a150b/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "118c9199d68328e3c7749363eed4d67a:3fb7da4acf3bafde89c54d81a46b74c1",
+            "tokenApi": ""
+          },
           {
             "title": "Live 1",
             "link": "https://chatgpt.hereisman.net/playlist/63043/load-playlist?|Referer=https://gooz.aapmains.net",
@@ -1492,6 +1430,14 @@
         },
         "channels_data": [
           {
+            "title": "NFL GAMEPASS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zpnih5t9yx/out/v1/d2c19471ac0141b5898b58ea52e4a029/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "9e3e56861728ad491720d7fac115c8cb:c8917a5f5dac35296b92307c00906e91",
+            "tokenApi": ""
+          },
+          {
             "title": "Live 1",
             "link": "https://chatgpt.hereisman.net/playlist/63047/load-playlist?|Referer=https://gooz.aapmains.net",
             "logo": "",
@@ -1534,6 +1480,14 @@
           "endTime": "2026/12/20 21:00:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "NFL GAMEPASS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/csbix1jcyp/out/v1/6165c627202e4692b14985c8ac28df01/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "e50aff6d1dd1cdab43cfdb4fb07b9a0b:1e6c3613e9b9e0c6c575d6fa2986c187",
+            "tokenApi": ""
+          },
           {
             "title": "Live 1",
             "link": "https://chatgpt.hereisman.net/playlist/63057/load-playlist?|Referer=https://gooz.aapmains.net ",
