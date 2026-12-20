@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T08:11:27.679817",
+  "last_updated": "2026-12-20T08:21:07.347110",
   "event_count": 56,
   "events": {
     "events": [
@@ -299,9 +299,9 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/187755/image",
           "eventName": "Cricket",
           "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/20 00:30:56 +0000",
-          "endTime": "2026/12/20 09:00:00 +0000"
+          "Status": "Upcoming",
+          "startTime": "2026/12/21 00:30:18 +0000",
+          "endTime": "2026/12/21 09:00:21 +0000"
         },
         "channels_data": [
           {
@@ -536,16 +536,16 @@
           "eventName": "Cricket",
           "isHot": "0",
           "Status": "Upcoming",
-          "startTime": "2026/12/20 09:00:47 +0000",
+          "startTime": "2026/12/20 08:30:13 +0000",
           "endTime": "2026/12/20 14:00:51 +0000"
         },
         "channels_data": [
           {
             "title": "WILLOW - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/sgealfuxqe/out/v1/07c8adab51364248b446e8724fdf1b52/cenc.mpd",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1fwtuo10tc/out/v1/8089af4bfab143539991efe82710068a/cenc.mpd",
             "logo": "",
             "type": 7,
-            "api": "9c38e6674312a55246c951765da95725:65d3a0d47f0dd2d49048eaa21ad339e1",
+            "api": "563b5df93bdb2a73ca41413f818274ae:695228e4ce30976ad11444800472f3ea",
             "tokenApi": ""
           },
           {
@@ -558,15 +558,23 @@
           },
           {
             "title": "WILLOW - ALT",
-            "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/sgealfuxqe/out/v1/07c8adab51364248b446e8724fdf1b52/cenc.mpd",
+            "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/1fwtuo10tc/out/v1/8089af4bfab143539991efe82710068a/cenc.mpd",
             "logo": "",
             "type": 7,
-            "api": "9c38e6674312a55246c951765da95725:65d3a0d47f0dd2d49048eaa21ad339e1",
+            "api": "563b5df93bdb2a73ca41413f818274ae:695228e4ce30976ad11444800472f3ea",
             "tokenApi": ""
           },
           {
             "title": "SonyLiv ",
-            "link": "https://sonymtmnew-akamaized.pages.dev/hls/live/2094590/criclive1812/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=42abbb7f3f8e1ee0dd4719a4ec8ce08f-1797582863377",
+            "link": "https://dai.google.com/linear/hls/event/_wNibTTjRKGbTJkQbT7_mQ/master.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "T SPORTS HD",
+            "link": "http://103.209.196.22:84/feed1001/index.m3u8",
             "logo": "",
             "type": 0,
             "api": "",
@@ -624,8 +632,16 @@
             "tokenApi": ""
           },
           {
+            "title": "EUROSPORT HD",
+            "link": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
             "title": "TAPMAD - AQ",
-            "link": "https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8",
+            "link": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
             "logo": "",
             "type": 0,
             "api": "",
@@ -653,7 +669,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/187759/image",
           "eventName": "Cricket",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/20 08:15:00 +0000",
           "endTime": "2026/12/20 12:15:00 +0000"
         },
