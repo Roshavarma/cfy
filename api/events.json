@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-20T15:01:34.132486",
-  "event_count": 49,
+  "last_updated": "2026-12-20T15:11:13.542658",
+  "event_count": 46,
   "events": {
     "events": [
       {
@@ -1056,65 +1056,6 @@
         ]
       },
       {
-        "id": 16109,
-        "title": "Rayo Vallecano vs Malaga CF",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Rayo Vallecano",
-          "teamB": "M\u00e1laga CF",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/2818/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/2830/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/20 13:00:00 +0000",
-          "endTime": "2026/12/20 15:20:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "DAZN SPORTS - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yxfoooobra/out/v1/8b97f58300ae4ffeb0e3330b3b223bbe/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "6cbfdcc1f1b891383d1b4799b2e855ae:b77e9ec06fc019d88fc04f66fba940e1",
-            "tokenApi": ""
-          },
-          {
-            "title": "PREMIER SPORTS - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f",
-            "tokenApi": ""
-          },
-          {
-            "title": "beIN ENGLISH - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8",
-            "tokenApi": ""
-          },
-          {
-            "title": "ESPN DEPORTES HD ",
-            "link": "https://chatgpt.hereisman.net/playlist/63022/load-playlist-multi?|Referer=https://gooz.aapmains.net",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.50/hls/EBBBAAAAQQQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
         "id": 16110,
         "title": "Celta Vigo vs Atletico Madrid",
         "image": "",
@@ -1132,6 +1073,14 @@
         },
         "channels_data": [
           {
+            "title": "DAZN SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bvizczf2b9/out/v1/4cf4dcc2bff247d3903ecde40ece12e7/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "dce06d1e279162e99b8a2ee2c81dc5ec:a92cfbddedeb35ae7cac473849bc06dd",
+            "tokenApi": ""
+          },
+          {
             "title": "PREMIER SPORTS - AQ",
             "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
             "logo": "",
@@ -1148,11 +1097,35 @@
             "tokenApi": ""
           },
           {
+            "title": "FANCODE - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0",
+            "logo": "",
+            "type": 7,
+            "api": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
+            "tokenApi": ""
+          },
+          {
             "title": "ESPN DEPORTES - AQ",
             "link": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
             "logo": "",
             "type": 7,
             "api": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7",
+            "tokenApi": ""
+          },
+          {
+            "title": "ESPN DEPORTES HD",
+            "link": "https://chatgpt.hereisman.net/playlist/63029/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "LOW SERVER ",
+            "link": "http://193.47.62.50/hls/VYYYAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "logo": "",
+            "type": 0,
+            "api": "",
             "tokenApi": ""
           }
         ]
@@ -1406,33 +1379,6 @@
         ]
       },
       {
-        "id": 16123,
-        "title": "Albacete Balompie vs Mallorca",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Albacete Balompi\u00e9",
-          "teamB": "Mallorca",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/2848/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/2826/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/20 13:00:00 +0000",
-          "endTime": "2026/12/20 15:20:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "Live 1",
-            "link": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
         "id": 16124,
         "title": "CD Tenerife vs Real Oviedo",
         "image": "",
@@ -1533,33 +1479,6 @@
           {
             "title": "Live 1",
             "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
-        "id": 16128,
-        "title": "Samsunspor vs Gaziantep FK",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Samsunspor",
-          "teamB": "Gaziantep FK",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/3053/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/5138/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/20 13:00:00 +0000",
-          "endTime": "2026/12/20 15:20:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "Live 1",
-            "link": "http://193.47.62.50/hls/EBBBAAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
             "logo": "",
             "type": 0,
             "api": "",
