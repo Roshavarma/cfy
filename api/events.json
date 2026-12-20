@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-20T16:21:03.598852",
-  "event_count": 40,
+  "last_updated": "2026-12-20T16:31:19.561469",
+  "event_count": 39,
   "events": {
     "events": [
       {
@@ -602,11 +602,19 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/2569/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/20 16:30:00 +0000",
           "endTime": "2026/12/20 18:50:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "DAZN SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pprqqyvm7w/out/v1/4c6588c96eb04d15b089daa6efc16c15/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "ba6a968fc6aacd4f36a43bd41bfce64f:b79e56529de9dc37bfbee88ca5537487",
+            "tokenApi": ""
+          },
           {
             "title": "Live 1",
             "link": "https://chatgpt.hereisman.net/playlist/63041/load-playlist-multi?|Referer=https://gooz.aapmains.net",
@@ -618,57 +626,6 @@
           {
             "title": "LOW SERVER ",
             "link": "http://193.47.62.50/hls/K444AAAAAQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
-        "id": 16098,
-        "title": "SC Freiburg vs VfB Stuttgart",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "SC Freiburg",
-          "teamB": "VfB Stuttgart",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/2538/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/2677/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/20 14:30:00 +0000",
-          "endTime": "2026/12/20 16:50:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "DAZN SPORTS - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/i7e169yryf/out/v1/28c33006c7f54a87ac193aaeb2a09664/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "c2596f01f2561c0c65baa128e0b8a0d5:0d4fbd8f24ecf04cebcb2d193fb6f6b6",
-            "tokenApi": ""
-          },
-          {
-            "title": "Live 1",
-            "link": "https://chatgpt.hereisman.net/playlist/63030/load-playlist-multi?|Referer=https://gooz.aapmains.net",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "HD SERVER ",
-            "link": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4566294_gqzm.m3u8?auth_key=1797779553-0-0-8d7933e87b4082bd144786b198fb0d36&token=a177f36c86daa66d&device=4&platform=rrty",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.50/hls/RPPPAAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
             "logo": "",
             "type": 0,
             "api": "",
@@ -715,11 +672,19 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/35/image",
           "eventName": "Football",
           "isHot": "1",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/20 16:30:00 +0000",
           "endTime": "2026/12/20 18:50:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "FUBO SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ojjpmcvi0p/out/v1/42dd830cfc8140aea984c2c01166fd1c/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "166fd8c83362f4a2913b27305f2891e5:1563b4a77c145a7b5e386d76de6b4d1a",
+            "tokenApi": ""
+          },
           {
             "title": "FUBO SPORTS - ALT ",
             "link": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
