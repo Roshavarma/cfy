@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T08:21:07.347110",
+  "last_updated": "2026-12-20T08:31:36.970425",
   "event_count": 56,
   "events": {
     "events": [
@@ -535,7 +535,7 @@
           "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
           "eventName": "Cricket",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/20 08:30:13 +0000",
           "endTime": "2026/12/20 14:00:51 +0000"
         },
@@ -566,7 +566,15 @@
           },
           {
             "title": "SonyLiv ",
-            "link": "https://dai.google.com/linear/hls/event/_wNibTTjRKGbTJkQbT7_mQ/master.m3u8",
+            "link": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797797649~acl=/*~id=77368822778234091303874676739049~hmac=75507f97501e95c10f1ce1ae5a2430d93f0e54955d0298117de141d8ad96a257",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "TEN CRICKET - AQ",
+            "link": "https://app.uckingcrazy1.workers.dev/api/play/Ten%20Cricket.m3u8",
             "logo": "",
             "type": 0,
             "api": "",
@@ -575,6 +583,14 @@
           {
             "title": "T SPORTS HD",
             "link": "http://103.209.196.22:84/feed1001/index.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "HD SERVER ",
+            "link": "https://dai.google.com/linear/hls/event/_wNibTTjRKGbTJkQbT7_mQ/master.m3u8",
             "logo": "",
             "type": 0,
             "api": "",
@@ -701,6 +717,14 @@
           {
             "title": "PTV SPORTS HD",
             "link": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "TAPMAD - AQ",
+            "link": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
             "logo": "",
             "type": 0,
             "api": "",
