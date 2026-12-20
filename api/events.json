@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-20T15:31:40.234320",
-  "event_count": 47,
+  "last_updated": "2026-12-20T15:41:09.639465",
+  "event_count": 45,
   "events": {
     "events": [
       {
@@ -1313,64 +1313,10 @@
             "type": 7,
             "api": "83f81c4cc1443991543de4e22eea7586:ddfd7ca653d6f35543d8edb3c688e20f",
             "tokenApi": ""
-          }
-        ]
-      },
-      {
-        "id": 16120,
-        "title": "Feyenoord vs FC Twente",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Feyenoord",
-          "teamB": "FC Twente",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/2959/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/2955/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/20 13:30:00 +0000",
-          "endTime": "2026/12/20 15:50:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "SportDigital Fussball ",
-            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",
-            "tokenApi": ""
           },
           {
             "title": "LOW SERVER ",
-            "link": "http://193.47.62.50/hls/ZIIIAAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
-        "id": 16121,
-        "title": "SC Cambuur vs FC Groningen",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "SC Cambuur",
-          "teamB": "FC Groningen",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/2970/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/2951/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/20 13:30:00 +0000",
-          "endTime": "2026/12/20 15:50:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "Live 1",
-            "link": "http://193.47.62.50/hls/ZIIIAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "link": "http://193.47.62.50/hls/VYYYAAAAQQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
             "logo": "",
             "type": 0,
             "api": "",
@@ -1509,6 +1455,14 @@
             "logo": "",
             "type": 7,
             "api": "4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c",
+            "tokenApi": ""
+          },
+          {
+            "title": "LOW SERVER ",
+            "link": "http://193.47.62.50/hls/K444A.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "logo": "",
+            "type": 0,
+            "api": "",
             "tokenApi": ""
           }
         ]
