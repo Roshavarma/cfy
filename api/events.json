@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-21T03:20:57.206606",
-  "event_count": 18,
+  "last_updated": "2026-12-21T03:31:12.534935",
+  "event_count": 20,
   "events": {
     "events": [
       {
@@ -813,6 +813,60 @@
           "Status": "Upcoming",
           "startTime": "2026/12/21 19:30:00 +0000",
           "endTime": "2026/12/21 21:50:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 16151,
+        "title": "Melbourne Stars vs Brisbane Heat",
+        "image": "",
+        "cat": "Cricket",
+        "eventInfo": {
+          "teamA": "Melbourne Stars",
+          "teamB": "Brisbane Heat",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/187762/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/187736/image",
+          "eventName": "Cricket",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/21 08:15:00 +0000",
+          "endTime": "2026/12/21 12:15:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 16152,
+        "title": "Sydney Sixers vs Melbourne Renegades",
+        "image": "",
+        "cat": "Cricket",
+        "eventInfo": {
+          "teamA": "Sydney Sixers",
+          "teamB": "Melbourne Renegades",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/187764/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/187761/image",
+          "eventName": "Cricket",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/22 08:15:00 +0000",
+          "endTime": "2026/12/22 12:15:00 +0000"
         },
         "channels_data": [
           {
