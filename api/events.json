@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T15:51:03.843475",
+  "last_updated": "2026-12-23T16:01:32.153545",
   "event_count": 34,
   "events": {
     "events": [
@@ -543,7 +543,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/23400/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/23 16:00:00 +0000",
           "endTime": "2026/12/23 18:20:00 +0000"
         },
@@ -554,6 +554,14 @@
             "logo": "",
             "type": 7,
             "api": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae",
+            "tokenApi": ""
+          },
+          {
+            "title": "DAZN DE - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tvlds7cvri/out/v1/0d0b6c558e0043d3b3e33f4bd67e76c2/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "c42b5b27e94b9251b89b75dc00d68c7c:db0379735f8f8725ad589f6ed373635d",
             "tokenApi": ""
           },
           {
@@ -570,6 +578,14 @@
             "logo": "",
             "type": 7,
             "api": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811",
+            "tokenApi": ""
+          },
+          {
+            "title": "LOW SERVER ",
+            "link": "http://193.47.62.59/hls/kzzzA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "logo": "",
+            "type": 0,
+            "api": "",
             "tokenApi": ""
           }
         ]
