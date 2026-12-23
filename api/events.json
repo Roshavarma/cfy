@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T12:50:59.896080",
+  "last_updated": "2026-12-23T13:01:30.550149",
   "event_count": 34,
   "events": {
     "events": [
@@ -514,8 +514,16 @@
         },
         "channels_data": [
           {
-            "title": "T SPORTS HD",
+            "title": "T SPORTS - AQ",
             "link": "http://103.209.196.22:84/feed1001/index.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "T SPORTS HD",
+            "link": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
             "logo": "",
             "type": 0,
             "api": "",
