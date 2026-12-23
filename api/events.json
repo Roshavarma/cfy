@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-23T01:01:38.793428",
-  "event_count": 35,
+  "last_updated": "2026-12-23T01:11:01.279372",
+  "event_count": 36,
   "events": {
     "events": [
       {
@@ -1253,6 +1253,33 @@
           {
             "title": "Live 1",
             "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 16184,
+        "title": "APL Afghanistan Premier League",
+        "image": "null",
+        "cat": "Cricket",
+        "eventInfo": {
+          "teamA": "APL",
+          "teamB": "APL",
+          "teamAFlag": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Afghanistan_Premier_League.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+          "teamBFlag": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Afghanistan_Premier_League.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+          "eventName": "Cricket",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/27 15:30:33 +0000",
+          "endTime": "2026/12/27 20:00:57 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "",
+            "link": "ok",
             "logo": "",
             "type": 0,
             "api": "",
