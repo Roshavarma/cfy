@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-24T11:01:29.966075",
-  "event_count": 33,
+  "last_updated": "2026-12-24T11:11:06.608015",
+  "event_count": 34,
   "events": {
     "events": [
       {
@@ -1239,6 +1239,33 @@
           {
             "title": "",
             "link": "ok",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 16185,
+        "title": "Philadelphia Eagles vs Houston Texans",
+        "image": "",
+        "cat": "American football",
+        "eventInfo": {
+          "teamA": "Philadelphia Eagles",
+          "teamB": "Houston Texans",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/4428/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/4324/image",
+          "eventName": "American football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/25 01:15:00 +0000",
+          "endTime": "2026/12/25 04:15:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
             "logo": "",
             "type": 0,
             "api": "",
