@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T17:20:53.248636",
+  "last_updated": "2026-12-26T17:31:14.216170",
   "event_count": 18,
   "events": {
     "events": [
@@ -543,11 +543,19 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/44/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/26 17:30:00 +0000",
           "endTime": "2026/12/26 19:50:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "FUBO SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ws1cfg2j3a/out/v1/4f4679779d1b4c4d9ef5db79174645cd/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "73329c109c07e0c01a93a957d481b901:4afe000e122fa45a4ef8656401cf379b",
+            "tokenApi": ""
+          },
           {
             "title": "SKY SPORT PL - AQ",
             "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
@@ -567,6 +575,14 @@
           {
             "title": "Live 1",
             "link": "https://chatgpt.hereisman.net/playlist/63424/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "HD SERVER ",
+            "link": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558710_gqzm.m3u8?auth_key=1798309123-0-0-b53b51403578182637655e2b34d3081c&token=d289d5e2c19f2d53&device=4&platform=rrty",
             "logo": "",
             "type": 0,
             "api": "",
