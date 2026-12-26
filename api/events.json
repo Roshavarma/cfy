@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-26T08:01:49.158160",
-  "event_count": 35,
+  "last_updated": "2026-12-26T08:11:14.182834",
+  "event_count": 37,
   "events": {
     "events": [
       {
@@ -1264,6 +1264,100 @@
           "Status": "Upcoming",
           "startTime": "2026/12/26 10:15:00 +0000",
           "endTime": "2026/12/26 14:15:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "WILLOW - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247",
+            "tokenApi": ""
+          },
+          {
+            "title": "WILLOW - ALT",
+            "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247",
+            "tokenApi": ""
+          },
+          {
+            "title": "TEN SPORTS HD",
+            "link": "https://live.msnetworks.net/ten-sports/master.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "PTV SPORTS HD",
+            "link": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "EUROSPORT HD",
+            "link": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "TAPMAD - AQ",
+            "link": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 16189,
+        "title": "Indianapolis Colts vs Cincinnati Bengals",
+        "image": "",
+        "cat": "American football",
+        "eventInfo": {
+          "teamA": "Indianapolis Colts",
+          "teamB": "Cincinnati Bengals",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/4421/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/4416/image",
+          "eventName": "American football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/26 21:30:00 +0000",
+          "endTime": "2026/12/27 00:30:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 16190,
+        "title": "Minnesota Vikings vs Washington Commanders",
+        "image": "",
+        "cat": "American football",
+        "eventInfo": {
+          "teamA": "Minnesota Vikings",
+          "teamB": "Washington Commanders",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/4423/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/4432/image",
+          "eventName": "American football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/27 01:00:00 +0000",
+          "endTime": "2026/12/27 04:00:00 +0000"
         },
         "channels_data": [
           {
