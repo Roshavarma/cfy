@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-27T07:20:51.115900",
-  "event_count": 14,
+  "last_updated": "2026-12-27T07:31:16.900553",
+  "event_count": 24,
   "events": {
     "events": [
       {
@@ -216,9 +216,9 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/187755/image",
           "eventName": "Cricket",
           "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/26 23:00:19 +0000",
-          "endTime": "2026/12/27 08:00:23 +0000"
+          "Status": "Upcoming",
+          "startTime": "2026/12/27 23:00:50 +0000",
+          "endTime": "2026/12/28 08:00:54 +0000"
         },
         "channels_data": [
           {
@@ -681,6 +681,276 @@
           "Status": "Upcoming",
           "startTime": "2026/12/27 08:15:00 +0000",
           "endTime": "2026/12/27 12:15:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 16191,
+        "title": "Atlanta Falcons vs Tampa Bay Buccaneers",
+        "image": "",
+        "cat": "American football",
+        "eventInfo": {
+          "teamA": "Atlanta Falcons",
+          "teamB": "Tampa Bay Buccaneers",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/4393/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/4388/image",
+          "eventName": "American football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/27 18:00:00 +0000",
+          "endTime": "2026/12/27 21:00:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 16192,
+        "title": "Baltimore Ravens vs Cleveland Browns",
+        "image": "",
+        "cat": "American football",
+        "eventInfo": {
+          "teamA": "Baltimore Ravens",
+          "teamB": "Cleveland Browns",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/4413/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/4417/image",
+          "eventName": "American football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/27 18:00:00 +0000",
+          "endTime": "2026/12/27 21:00:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 16193,
+        "title": "Miami Dolphins vs Los Angeles Chargers",
+        "image": "",
+        "cat": "American football",
+        "eventInfo": {
+          "teamA": "Miami Dolphins",
+          "teamB": "Los Angeles Chargers",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/4287/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/4429/image",
+          "eventName": "American football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/27 18:00:00 +0000",
+          "endTime": "2026/12/27 21:00:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 16194,
+        "title": "New Orleans Saints vs Arizona Cardinals",
+        "image": "",
+        "cat": "American football",
+        "eventInfo": {
+          "teamA": "New Orleans Saints",
+          "teamB": "Arizona Cardinals",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/4425/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/4412/image",
+          "eventName": "American football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/27 18:00:00 +0000",
+          "endTime": "2026/12/27 21:00:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 16195,
+        "title": "New York Jets vs New England Patriots",
+        "image": "",
+        "cat": "American football",
+        "eventInfo": {
+          "teamA": "New York Jets",
+          "teamB": "New England Patriots",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/4427/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/4424/image",
+          "eventName": "American football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/27 18:00:00 +0000",
+          "endTime": "2026/12/27 21:00:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 16196,
+        "title": "Pittsburgh Steelers vs Carolina Panthers",
+        "image": "",
+        "cat": "American football",
+        "eventInfo": {
+          "teamA": "Pittsburgh Steelers",
+          "teamB": "Carolina Panthers",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/4345/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/4415/image",
+          "eventName": "American football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/27 18:00:00 +0000",
+          "endTime": "2026/12/27 21:00:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 16197,
+        "title": "Las Vegas Raiders vs Tennessee Titans",
+        "image": "",
+        "cat": "American football",
+        "eventInfo": {
+          "teamA": "Las Vegas Raiders",
+          "teamB": "Tennessee Titans",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/4390/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/4431/image",
+          "eventName": "American football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/27 21:05:00 +0000",
+          "endTime": "2026/12/28 00:05:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 16198,
+        "title": "Kansas City Chiefs vs San Francisco 49ers",
+        "image": "",
+        "cat": "American football",
+        "eventInfo": {
+          "teamA": "Kansas City Chiefs",
+          "teamB": "San Francisco 49ers",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/4422/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/4389/image",
+          "eventName": "American football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/27 21:25:00 +0000",
+          "endTime": "2026/12/28 00:25:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 16199,
+        "title": "Dallas Cowboys vs Jacksonville Jaguars",
+        "image": "",
+        "cat": "American football",
+        "eventInfo": {
+          "teamA": "Dallas Cowboys",
+          "teamB": "Jacksonville Jaguars",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/4392/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/4386/image",
+          "eventName": "American football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/28 01:20:00 +0000",
+          "endTime": "2026/12/28 04:20:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 16200,
+        "title": "Detroit Lions vs New York Giants",
+        "image": "",
+        "cat": "American football",
+        "eventInfo": {
+          "teamA": "Detroit Lions",
+          "teamB": "New York Giants",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/4419/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/4426/image",
+          "eventName": "American football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/29 01:15:00 +0000",
+          "endTime": "2026/12/29 04:15:00 +0000"
         },
         "channels_data": [
           {
