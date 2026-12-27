@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-27T12:41:43.956720",
-  "event_count": 23,
+  "last_updated": "2026-12-27T12:50:54.491193",
+  "event_count": 25,
   "events": {
     "events": [
       {
@@ -996,6 +996,60 @@
           "Status": "Upcoming",
           "startTime": "2026/12/29 01:15:00 +0000",
           "endTime": "2026/12/29 04:15:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 16201,
+        "title": "Brisbane Heat vs Adelaide Strikers",
+        "image": "",
+        "cat": "Cricket",
+        "eventInfo": {
+          "teamA": "Brisbane Heat",
+          "teamB": "Adelaide Strikers",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/187736/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/187763/image",
+          "eventName": "Cricket",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/28 08:15:00 +0000",
+          "endTime": "2026/12/28 12:15:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 16202,
+        "title": "Hobart Hurricanes vs Melbourne Stars",
+        "image": "",
+        "cat": "Cricket",
+        "eventInfo": {
+          "teamA": "Hobart Hurricanes",
+          "teamB": "Melbourne Stars",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/187759/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/187762/image",
+          "eventName": "Cricket",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2026/12/29 08:15:00 +0000",
+          "endTime": "2026/12/29 12:15:00 +0000"
         },
         "channels_data": [
           {
