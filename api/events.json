@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T08:11:04.112192",
+  "last_updated": "2026-12-27T08:20:59.071555",
   "event_count": 24,
   "events": {
     "events": [
@@ -750,7 +750,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/187761/image",
           "eventName": "Cricket",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/27 08:15:00 +0000",
           "endTime": "2026/12/27 12:15:00 +0000"
         },
@@ -772,14 +772,6 @@
             "tokenApi": ""
           },
           {
-            "title": "SKY CRICKET - AQ",
-            "link": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https|user-agent=Mozilla",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
             "title": "TEN SPORTS HD",
             "link": "https://live.msnetworks.net/ten-sports/master.m3u8",
             "logo": "",
@@ -796,16 +788,16 @@
             "tokenApi": ""
           },
           {
-            "title": "TAPMAD - AQ",
-            "link": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
+            "title": "EUROSPORT HD",
+            "link": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
             "logo": "",
             "type": 0,
             "api": "",
             "tokenApi": ""
           },
           {
-            "title": "EUROSPORT HD",
-            "link": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
+            "title": "TAPMAD - AQ",
+            "link": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8|referer=https://tapmad.com/",
             "logo": "",
             "type": 0,
             "api": "",
