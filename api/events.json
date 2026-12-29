@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T19:41:03.379434",
+  "last_updated": "2026-12-29T19:51:03.834154",
   "event_count": 37,
   "events": {
     "events": [
@@ -493,11 +493,27 @@
         },
         "channels_data": [
           {
+            "title": "PEACOCK - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/zfcylopn9q/out/v1/56b894523e884207945a98a130704f6e/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+            "logo": "",
+            "type": 7,
+            "api": "a322795ed05d3f7b1dfc8a4edddf3126:266caa1ca091475595a0e69cb89a4411",
+            "tokenApi": ""
+          },
+          {
             "title": "FUBO SPORTS - AQ",
             "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1btnyyt1sh/out/v1/4379e830995b4993a974c6cd682b8b54/cenc.mpd",
             "logo": "",
             "type": 7,
             "api": "fe0866fb28eda8c1061d549ed39ae0c9:2e1d9ace10bb55055a74f8fd4c2fb6b7",
+            "tokenApi": ""
+          },
+          {
+            "title": "SKY SPORT PL - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/8yj32icorp/out/v1/3320b7dfb14e497084c2cc300cda1aa5/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+            "logo": "",
+            "type": 7,
+            "api": "91565164d4913d938841e7f93904c3f3:d236a927234545cdac6e916658366aad",
             "tokenApi": ""
           },
           {
@@ -511,6 +527,14 @@
           {
             "title": "HD SERVER ",
             "link": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558742_gqzm.m3u8?auth_key=1798575569-0-0-40fbc039d0358fc364297528ae088ad0&token=da75023f4cb5b0e0&device=4&platform=rrty",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "Live 2",
+            "link": "https://live.vivo155.com/live/hd-en-1-4558742.m3u8?txSecret=eed500f46935e38ec0f35fa75f35b5d8&txTime=6B341FA6|Referer=https://player.on7z.com/",
             "logo": "",
             "type": 0,
             "api": "",
@@ -544,6 +568,14 @@
         },
         "channels_data": [
           {
+            "title": "PEACOCK - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/sakrnmxfws/out/v1/cbb68acc9f204b1985e23c377222f6ca/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+            "logo": "",
+            "type": 7,
+            "api": "a3fa8b66d7841394e5ecf04fab482888:70c78f1dfb584ec879be46a0865ab6f2",
+            "tokenApi": ""
+          },
+          {
             "title": "FUBO SPORTS - AQ",
             "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd",
             "logo": "",
@@ -570,6 +602,14 @@
           {
             "title": "HD SERVER ",
             "link": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558751_gqzm.m3u8?auth_key=1798575569-0-0-4d63204264a5af01599d18409ca565b8&token=9e53ed709d98aa82&device=4&platform=rrty",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "Live 2",
+            "link": "https://live.vivo155.com/live/hd-en-1-4558751.m3u8?txSecret=1026247ae35264c3992fef80fd5e8cb5&txTime=6B341EBF|Referer=https://player.on7z.com/",
             "logo": "",
             "type": 0,
             "api": "",
@@ -608,6 +648,14 @@
             "logo": "",
             "type": 7,
             "api": "36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e",
+            "tokenApi": ""
+          },
+          {
+            "title": "USA NETWORK HD ",
+            "link": "https://chatgpt.hereisman.net/playlist/63609/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+            "logo": "",
+            "type": 0,
+            "api": "",
             "tokenApi": ""
           },
           {
@@ -896,7 +944,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/29/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/29 19:45:00 +0000",
           "endTime": "2026/12/29 22:05:00 +0000"
         },
@@ -931,7 +979,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/92/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/29 19:45:00 +0000",
           "endTime": "2026/12/29 22:05:00 +0000"
         },
@@ -946,6 +994,14 @@
           },
           {
             "title": "Live 1",
+            "link": "https://chatgpt.hereisman.net/playlist/63605/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "HD SERVER ",
             "link": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4563781_gqzm.m3u8?auth_key=1798572845-0-0-8a6740d218b73bfa751b4e617cb1285d&token=7b0ec992cb51acf2&device=4&platform=rrty",
             "logo": "",
             "type": 0,
@@ -974,7 +1030,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/5/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/29 19:45:00 +0000",
           "endTime": "2026/12/29 22:05:00 +0000"
         },
@@ -1017,11 +1073,27 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/15/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/29 19:45:00 +0000",
           "endTime": "2026/12/29 22:05:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://live.vivo155.com/live/sd-1-4563782.m3u8?txSecret=33089e1d5595a9245e971102bb75ddbf&txTime=6B342017|Referer=https://player.on7z.com/",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "HD SERVER ",
+            "link": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4563782_gqzm.m3u8?auth_key=1798572845-0-0-2b8248fb09d83e1744233ec3bb85825c&token=e206c3294c18107d&device=4&platform=rrty",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
           {
             "title": "beIN ENGLISH - AQ",
             "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
@@ -1036,14 +1108,6 @@
             "logo": "",
             "type": 7,
             "api": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861",
-            "tokenApi": ""
-          },
-          {
-            "title": "HD SERVER ",
-            "link": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4563782_gqzm.m3u8?auth_key=1798572845-0-0-2b8248fb09d83e1744233ec3bb85825c&token=e206c3294c18107d&device=4&platform=rrty",
-            "logo": "",
-            "type": 0,
-            "api": "",
             "tokenApi": ""
           },
           {
@@ -1068,7 +1132,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/2/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/29 19:45:00 +0000",
           "endTime": "2026/12/29 22:05:00 +0000"
         },
@@ -1103,7 +1167,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/47/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/29 19:45:00 +0000",
           "endTime": "2026/12/29 22:05:00 +0000"
         },
@@ -1111,6 +1175,14 @@
           {
             "title": "Live 1",
             "link": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4563785_gqzm.m3u8?auth_key=1798573097-0-0-1df6de18f8b3e0bd6982499cf0f8131c&token=e517e2c0b28117e4&device=4&platform=rrty",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "HD SERVER ",
+            "link": "https://live.vivo155.com/live/sd-1-4563785.m3u8?txSecret=45216c14c5ed7e65ff03616d56540f65&txTime=6B34221B|Referer=https://player.on7z.com/",
             "logo": "",
             "type": 0,
             "api": "",
@@ -1138,7 +1210,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/1/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/29 19:45:00 +0000",
           "endTime": "2026/12/29 22:05:00 +0000"
         },
@@ -1181,7 +1253,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/3/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/29 19:45:00 +0000",
           "endTime": "2026/12/29 22:05:00 +0000"
         },
@@ -1224,7 +1296,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/21/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2026/12/29 19:45:00 +0000",
           "endTime": "2026/12/29 22:05:00 +0000"
         },
