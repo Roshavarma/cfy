@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-30T06:01:25.861153",
-  "event_count": 24,
+  "last_updated": "2026-12-30T06:11:09.032156",
+  "event_count": 25,
   "events": {
     "events": [
       {
@@ -216,9 +216,9 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/187755/image",
           "eventName": "Cricket",
           "isHot": "0",
-          "Status": "Live",
-          "startTime": "2026/12/29 23:00:25 +0000",
-          "endTime": "2026/12/30 08:00:30 +0000"
+          "Status": "Upcoming",
+          "startTime": "2027/01/03 23:30:46 +0000",
+          "endTime": "2027/01/04 08:00:54 +0000"
         },
         "channels_data": [
           {
@@ -1039,6 +1039,33 @@
           "Status": "Upcoming",
           "startTime": "2026/12/31 17:00:00 +0000",
           "endTime": "2026/12/31 19:20:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 16236,
+        "title": "India vs Zimbabwe",
+        "image": "",
+        "cat": "Cricket",
+        "eventInfo": {
+          "teamA": "India",
+          "teamB": "Zimbabwe",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/187765/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/187745/image",
+          "eventName": "Cricket",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2027/01/03 08:30:00 +0000",
+          "endTime": "2027/01/03 17:00:46 +0000"
         },
         "channels_data": [
           {
