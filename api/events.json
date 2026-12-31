@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-31T17:41:20.394723",
-  "event_count": 56,
+  "last_updated": "2026-12-31T17:51:11.571901",
+  "event_count": 55,
   "events": {
     "events": [
       {
@@ -358,9 +358,9 @@
           "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
           "eventName": "Cricket",
           "isHot": "0",
-          "Status": "Finish",
-          "startTime": "2026/12/31 12:00:51 +0000",
-          "endTime": "2026/12/31 16:30:33 +0000"
+          "Status": "Upcoming",
+          "startTime": "2027/01/01 07:45:38 +0000",
+          "endTime": "2027/01/01 17:00:46 +0000"
         },
         "channels_data": [
           {
@@ -573,33 +573,6 @@
         ]
       },
       {
-        "id": 16234,
-        "title": "Al-Kholood vs Al-Hazem",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Al-Kholood",
-          "teamB": "Al-Hazem",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/269199/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/168086/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Finish",
-          "startTime": "2026/12/31 15:10:00 +0000",
-          "endTime": "2026/12/31 17:30:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "Live 1",
-            "link": "https://live1080.nyxelledgepipeline.com/live/channel2.m3u8?|Referer=https://xlz.domainkqt.cc/",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
         "id": 16235,
         "title": "Al-Ittihad vs Al-Taawoun",
         "image": "",
@@ -617,6 +590,14 @@
         },
         "channels_data": [
           {
+            "title": "DAZN SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/txeqcabf8x/out/v1/92e464b8d85f4909a0fb036b4d6f09b1/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "ebba618c9afd4dc7939ea1e010f7e30a:a9dc79b0fa8a78b826796c59b3532159",
+            "tokenApi": ""
+          },
+          {
             "title": "FOX DEPORTES - AQ",
             "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
             "logo": "",
@@ -630,6 +611,14 @@
             "logo": "",
             "type": 7,
             "api": "f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f",
+            "tokenApi": ""
+          },
+          {
+            "title": "LOW SERVER ",
+            "link": "http://193.47.62.59/hls/J888A.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "logo": "",
+            "type": 0,
+            "api": "",
             "tokenApi": ""
           }
         ]
