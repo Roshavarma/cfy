@@ -1,6 +1,6 @@
 {
-  "last_updated": "2027-01-01T16:21:34.732477",
-  "event_count": 53,
+  "last_updated": "2027-01-01T16:31:28.094980",
+  "event_count": 52,
   "events": {
     "events": [
       {
@@ -1522,24 +1522,6 @@
         ]
       },
       {
-        "id": 16272,
-        "title": "Neom SC vs Al-Ahli",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Neom SC",
-          "teamB": "Al-Ahli",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/530631/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/34469/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Finish",
-          "startTime": "2027/01/01 14:00:00 +0000",
-          "endTime": "2027/01/01 16:20:00 +0000"
-        },
-        "channels_data": []
-      },
-      {
         "id": 16273,
         "title": "Al-Nassr vs Al-Hilal",
         "image": "",
@@ -1551,11 +1533,19 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/21895/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2027/01/01 16:30:00 +0000",
           "endTime": "2027/01/01 18:50:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "DAZN SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rzuhtntmdc/out/v1/27703b768d1b412e8cf056bf215682dd/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "e7975ba65e4793daf36adf7352eef83a:388d523c8278deb83553fc97ee38265c",
+            "tokenApi": ""
+          },
           {
             "title": "FOX SPORTS - AQ",
             "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
@@ -1578,6 +1568,30 @@
             "logo": "",
             "type": 7,
             "api": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",
+            "tokenApi": ""
+          },
+          {
+            "title": "Live 1",
+            "link": "https://chatgpt.hereisman.net/playlist/63818/load-playlist-multi?|Referer=https://gooz.aapmains.net ",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "HD SERVER ",
+            "link": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4599690_gqzm.m3u8?auth_key=1798823419-0-0-4a91e5ed0b0169ed2191bf72226c709b&token=cbe89daa8d057bad&device=4&platform=rrty",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "LOW SERVER ",
+            "link": "http://193.47.62.55/hls/BSSSAAAAAQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "logo": "",
+            "type": 0,
+            "api": "",
             "tokenApi": ""
           }
         ]
