@@ -1,6 +1,6 @@
 {
-  "last_updated": "2027-01-01T12:01:43.987094",
-  "event_count": 56,
+  "last_updated": "2027-01-01T12:11:30.075495",
+  "event_count": 55,
   "events": {
     "events": [
       {
@@ -358,8 +358,8 @@
           "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
           "eventName": "Cricket",
           "isHot": "0",
-          "Status": "Live",
-          "startTime": "2027/01/01 07:45:38 +0000",
+          "Status": "Upcoming",
+          "startTime": "2027/01/01 12:45:12 +0000",
           "endTime": "2027/01/01 17:00:46 +0000"
         },
         "channels_data": [
@@ -463,97 +463,6 @@
             "logo": "",
             "type": 7,
             "api": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
-        "id": 16230,
-        "title": "Brisbane Heat vs Hobart Hurricanes",
-        "image": "",
-        "cat": "Cricket",
-        "eventInfo": {
-          "teamA": "Brisbane Heat",
-          "teamB": "Hobart Hurricanes",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/187736/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/187759/image",
-          "eventName": "Cricket",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2027/01/01 08:15:00 +0000",
-          "endTime": "2027/01/01 12:15:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "WILLOW - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mid2o9mr2e/out/v1/5c000b8c1eac4c9499f1fda7b2d4258c/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "8b54f8d471bb91db806cba9e6605fb57:9e23e4c5909d2b90a1426e984cd4e7fc",
-            "tokenApi": ""
-          },
-          {
-            "title": "FOX CRICKET - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/playback/m/cvvfy4sle2/cvvfy4sle2/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "3fde22d2acee6652aa6db76827cb9754:820fe0ab0e825c9478fc783caee46f3e",
-            "tokenApi": ""
-          },
-          {
-            "title": "WILLOW - ALT",
-            "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/mid2o9mr2e/out/v1/5c000b8c1eac4c9499f1fda7b2d4258c/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "8b54f8d471bb91db806cba9e6605fb57:9e23e4c5909d2b90a1426e984cd4e7fc",
-            "tokenApi": ""
-          },
-          {
-            "title": "SKY CRICKET - AQ",
-            "link": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https|user-agent=Mozilla",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "TEN SPORTS HD",
-            "link": "https://live.msnetworks.net/ten-sports/master.m3u8",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "PTV SPORTS HD",
-            "link": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "EUROSPORT HD",
-            "link": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "TAPMAD - AQ",
-            "link": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.50/hls/SSSSAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
             "tokenApi": ""
           }
         ]
