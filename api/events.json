@@ -1,6 +1,6 @@
 {
-  "last_updated": "2027-01-01T08:31:41.869286",
-  "event_count": 55,
+  "last_updated": "2027-01-01T08:41:05.981564",
+  "event_count": 56,
   "events": {
     "events": [
       {
@@ -468,89 +468,6 @@
         ]
       },
       {
-        "id": 16229,
-        "title": "Melbourne Renegades vs Sydney Sixers",
-        "image": "",
-        "cat": "Cricket",
-        "eventInfo": {
-          "teamA": "Melbourne Renegades",
-          "teamB": "Sydney Sixers",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/187761/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/187764/image",
-          "eventName": "Cricket",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2027/01/01 05:00:00 +0000",
-          "endTime": "2027/01/01 09:00:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "WILLOW - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ixkkslpgh6/out/v1/601bbd2d2deb408bbd841c5b662cf199/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "9eb0e46fb18a0c9ad5bdacfc07985698:eefba0941cceb8419e7eabf5ad3b6831",
-            "tokenApi": ""
-          },
-          {
-            "title": "FOX SPORTS - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/playback/m/cvvfy4sle2/cvvfy4sle2/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "3fde22d2acee6652aa6db76827cb9754:820fe0ab0e825c9478fc783caee46f3e",
-            "tokenApi": ""
-          },
-          {
-            "title": "WILLOW - ALT",
-            "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ixkkslpgh6/out/v1/601bbd2d2deb408bbd841c5b662cf199/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "9eb0e46fb18a0c9ad5bdacfc07985698:eefba0941cceb8419e7eabf5ad3b6831",
-            "tokenApi": ""
-          },
-          {
-            "title": "TEN SPORTS HD",
-            "link": "https://live.msnetworks.net/ten-sports/master.m3u8",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "PTV SPORTS HD",
-            "link": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "EUROSPORT HD",
-            "link": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "TAPMAD - AQ",
-            "link": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8|referer=https://tapmad.com/",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.50/hls/SSSSAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
         "id": 16230,
         "title": "Brisbane Heat vs Hobart Hurricanes",
         "image": "",
@@ -573,6 +490,14 @@
             "logo": "",
             "type": 7,
             "api": "8b54f8d471bb91db806cba9e6605fb57:9e23e4c5909d2b90a1426e984cd4e7fc",
+            "tokenApi": ""
+          },
+          {
+            "title": "FOX CRICKET - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/playback/m/cvvfy4sle2/cvvfy4sle2/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "3fde22d2acee6652aa6db76827cb9754:820fe0ab0e825c9478fc783caee46f3e",
             "tokenApi": ""
           },
           {
@@ -1852,6 +1777,60 @@
           "Status": "Upcoming",
           "startTime": "2027/01/03 01:00:00 +0000",
           "endTime": "2027/01/03 04:00:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 16281,
+        "title": "Sydney Thunder vs Perth Scorchers",
+        "image": "",
+        "cat": "Cricket",
+        "eventInfo": {
+          "teamA": "Sydney Thunder",
+          "teamB": "Perth Scorchers",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/187758/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/187735/image",
+          "eventName": "Cricket",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2027/01/02 08:15:00 +0000",
+          "endTime": "2027/01/02 12:15:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 16282,
+        "title": "Sydney Sixers vs Adelaide Strikers",
+        "image": "",
+        "cat": "Cricket",
+        "eventInfo": {
+          "teamA": "Sydney Sixers",
+          "teamB": "Adelaide Strikers",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/187764/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/187763/image",
+          "eventName": "Cricket",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2027/01/03 08:15:00 +0000",
+          "endTime": "2027/01/03 12:15:00 +0000"
         },
         "channels_data": [
           {
