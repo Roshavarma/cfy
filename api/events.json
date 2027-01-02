@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02T17:20:51.338797",
+  "last_updated": "2027-01-02T17:31:12.446591",
   "event_count": 25,
   "events": {
     "events": [
@@ -455,11 +455,19 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/40/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2027/01/02 17:30:00 +0000",
           "endTime": "2027/01/02 19:50:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "FUBO SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7",
+            "tokenApi": ""
+          },
           {
             "title": "FOX SPORTS PL - AQ",
             "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/worucjnctz/out/v1/20ac5ecdc9b848dc92e7f1188bdf6ff6/cenc.mpd",
@@ -528,6 +536,14 @@
         },
         "channels_data": [
           {
+            "title": "DAZN SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/srtzz3vfzb/out/v1/17ffb3da246943afa4f190a363176b64/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "f3a2d35931f07be1207a0cfeb98423a0:c5827c206fc1d5eb802da7c1a7de2ad6",
+            "tokenApi": ""
+          },
+          {
             "title": "PARAMOUNT+ - AQ",
             "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/urcrdbqeo5/out/v1/97c5fbcf2a1343ddb7bbf0aa9a777a78/cenc.mpd",
             "logo": "",
@@ -545,10 +561,10 @@
           },
           {
             "title": "DAZN ITALIA - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/srtzz3vfzb/out/v1/17ffb3da246943afa4f190a363176b64/cenc.mpd",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ps4g86gc9g/out/v1/f80ac8220edb452681adb2602e7592ec/cenc.mpd",
             "logo": "",
             "type": 7,
-            "api": "f3a2d35931f07be1207a0cfeb98423a0:c5827c206fc1d5eb802da7c1a7de2ad6",
+            "api": "1fa8ccb0bdd4934ffe50a171da58ea6c:b0931a0ddae2e661838389a23f92f40c",
             "tokenApi": ""
           },
           {
@@ -632,11 +648,19 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/2820/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2027/01/02 17:30:00 +0000",
           "endTime": "2027/01/02 19:50:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "DAZN SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4ytqagsyjl/out/v1/869c264f4e2c4970bba5308adc502f00/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "3340dcf3ee380bcf9dd82c656e9ed452:1ef92acb2622dd2dc3d8385c704b839c",
+            "tokenApi": ""
+          },
           {
             "title": "beIN ENGLISH - AQ",
             "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
@@ -925,7 +949,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/2854/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2027/01/02 17:30:00 +0000",
           "endTime": "2027/01/02 19:50:00 +0000"
         },
