@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02T15:11:04.353825",
+  "last_updated": "2027-01-02T15:20:54.414980",
   "event_count": 34,
   "events": {
     "events": [
@@ -868,11 +868,19 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/2828/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2027/01/02 15:15:00 +0000",
           "endTime": "2027/01/02 17:35:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "DAZN SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bnib04qkfn/out/v1/a57d42e67ddc4cd8a11d19dd481d50ea/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "1b2a6db6c621a9bda4ab61788085f0c9:08574671610c85f0effd482e09041c4b",
+            "tokenApi": ""
+          },
           {
             "title": "beIN ENGLISH - AQ",
             "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
@@ -1325,7 +1333,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/24335/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2027/01/02 15:15:00 +0000",
           "endTime": "2027/01/02 17:35:00 +0000"
         },
