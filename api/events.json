@@ -1,6 +1,6 @@
 {
-  "last_updated": "2027-01-02T14:50:59.595745",
-  "event_count": 36,
+  "last_updated": "2027-01-02T15:01:32.634068",
+  "event_count": 34,
   "events": {
     "events": [
       {
@@ -455,7 +455,7 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/32/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2027/01/02 15:00:00 +0000",
           "endTime": "2027/01/02 17:20:00 +0000"
         },
@@ -506,11 +506,19 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/7/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2027/01/02 15:00:00 +0000",
           "endTime": "2027/01/02 17:20:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "FUBO SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f7bbuvzdid/out/v1/d7f4f63d6d22400abc3e83956523a283/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "8ee6419067d33608c79f3d907ca9634c:4715285955a8cf4d06ae962d7dd241c1",
+            "tokenApi": ""
+          },
           {
             "title": "Live 1",
             "link": "https://chatgpt.hereisman.net/playlist/63876/load-playlist-multi?|Referer=https://gooz.aapmains.net",
@@ -549,11 +557,19 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/11/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2027/01/02 15:00:00 +0000",
           "endTime": "2027/01/02 17:20:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "FUBO SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/h9ibjyauj4/out/v1/42dd830cfc8140aea984c2c01166fd1c/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "aa4648fb62b4d003a02ac652adc15c22:9a1d693ff6f5713ba6b53e6099f81490",
+            "tokenApi": ""
+          },
           {
             "title": "USA NETWORK HD ",
             "link": "https://chatgpt.hereisman.net/playlist/63873/load-playlist-multi?|Referer=https://gooz.aapmains.net",
@@ -592,11 +608,19 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/43/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2027/01/02 15:00:00 +0000",
           "endTime": "2027/01/02 17:20:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "FUBO SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wttq5axllg/out/v1/9a01afb3983444c9b0ebd5d4df2e47e2/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "30309be0d9215f683b2d9948fba8d599:acc2c0f9c6f054f8461c84558d40d42c",
+            "tokenApi": ""
+          },
           {
             "title": "Live 1",
             "link": "https://chatgpt.hereisman.net/playlist/63874/load-playlist-multi?|Referer=https://gooz.aapmains.net",
@@ -635,11 +659,19 @@
           "teamBFlag": "https://img.sofascore.com/api/v1/team/96/image",
           "eventName": "Football",
           "isHot": "0",
-          "Status": "Upcoming",
+          "Status": "Live",
           "startTime": "2027/01/02 15:00:00 +0000",
           "endTime": "2027/01/02 17:20:00 +0000"
         },
         "channels_data": [
+          {
+            "title": "FUBO SPORTS - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7pwvzhtksl/out/v1/de058960bb97403fa0291d38b662be1f/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "7cee39a6ca714e07a07c259880573937:0ebc9f26f0de9cd50b93c9d0db639877",
+            "tokenApi": ""
+          },
           {
             "title": "Live 1",
             "link": "https://chatgpt.hereisman.net/playlist/63872/load-playlist-multi?|Referer=https://gooz.aapmains.net",
@@ -917,89 +949,6 @@
             "logo": "",
             "type": 7,
             "api": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
-        "id": 16262,
-        "title": "Rayo Vallecano vs Atletico Madrid",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Rayo Vallecano",
-          "teamB": "Atl\u00e9tico Madrid",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/2818/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/2836/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2027/01/02 13:00:00 +0000",
-          "endTime": "2027/01/02 15:20:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "DAZN SPORTS - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2mwcybldte/out/v1/18b4a6dd47b944e6952464925988b083/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "42abe3670cb60a0360df0701e990ff55:3c0c1d28a3e78d1339832a51b03bc3a5",
-            "tokenApi": ""
-          },
-          {
-            "title": "beIN ENGLISH - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8",
-            "tokenApi": ""
-          },
-          {
-            "title": "D SPORTS - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-            "logo": "",
-            "type": 7,
-            "api": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3",
-            "tokenApi": ""
-          },
-          {
-            "title": "beIN LaLiga - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5pcujat5qp/out/v1/9549c38c8ecb4920bb9a86274fb23c82/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "14c480a4e02b511c2686238e497770a1:3a48af6173a9a12fcd56e5a0f82e1305",
-            "tokenApi": ""
-          },
-          {
-            "title": "ESPN DEPORTES HD",
-            "link": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7",
-            "tokenApi": ""
-          },
-          {
-            "title": "Live 1",
-            "link": "https://chatgpt.hereisman.net/playlist/63869/load-playlist-multi?|Referer=https://gooz.aapmains.net",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "HD SERVER ",
-            "link": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4565689_gqzm.m3u8?auth_key=1798897591-0-0-5b6cf793f44204c0a628ad41b664a8cf&token=16b0cb0bcdd6bda8&device=4&platform=rrty",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.55/hls/KK111AAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
             "tokenApi": ""
           }
         ]
@@ -1320,33 +1269,6 @@
             "logo": "",
             "type": 0,
             "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
-        "id": 16274,
-        "title": "Eibar vs Real Sociedad B",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Eibar",
-          "teamB": "Real Sociedad B",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/2839/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/24360/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2027/01/02 13:00:00 +0000",
-          "endTime": "2027/01/02 15:20:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "Live 1",
-            "link": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a",
             "tokenApi": ""
           }
         ]
