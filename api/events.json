@@ -1,6 +1,6 @@
 {
-  "last_updated": "2027-01-02T19:10:50.948001",
-  "event_count": 25,
+  "last_updated": "2027-01-02T19:20:50.017735",
+  "event_count": 22,
   "events": {
     "events": [
       {
@@ -527,81 +527,6 @@
         ]
       },
       {
-        "id": 16260,
-        "title": "AS Roma vs Frosinone",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "AS Roma",
-          "teamB": "Frosinone",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/2702/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/2801/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Live",
-          "startTime": "2027/01/02 17:00:00 +0000",
-          "endTime": "2027/01/02 19:20:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "DAZN SPORTS - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/srtzz3vfzb/out/v1/17ffb3da246943afa4f190a363176b64/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "f3a2d35931f07be1207a0cfeb98423a0:c5827c206fc1d5eb802da7c1a7de2ad6",
-            "tokenApi": ""
-          },
-          {
-            "title": "PARAMOUNT+ - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/urcrdbqeo5/out/v1/97c5fbcf2a1343ddb7bbf0aa9a777a78/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "ded202d6872f6eff62c1647efec8073c:fcb845cb3ba8906359ddd84153699ca2",
-            "tokenApi": ""
-          },
-          {
-            "title": "FUBO SPORTS - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cpag9pgdng/out/v1/4da9b7d2b1414cb28afd976da2c3b840/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "981b0790d9e2a84d374942493768ae3b:799e8e6d03233a19a8e18fbd7d988d10",
-            "tokenApi": ""
-          },
-          {
-            "title": "DAZN ITALIA - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ps4g86gc9g/out/v1/f80ac8220edb452681adb2602e7592ec/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "1fa8ccb0bdd4934ffe50a171da58ea6c:b0931a0ddae2e661838389a23f92f40c",
-            "tokenApi": ""
-          },
-          {
-            "title": "Live 1",
-            "link": "https://chatgpt.hereisman.net/playlist/63883/load-playlist-multi?|Referer=https://gooz.aapmains.net",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "HD SERVER ",
-            "link": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4549246_gqzm.m3u8?auth_key=1798911972-0-0-20118c9107989f16c116605d88623f23&token=7c77d4f483408a4d&device=4&platform=rrty",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.59/hls/JV555.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
         "id": 16261,
         "title": "Monza vs AC Milan",
         "image": "",
@@ -766,65 +691,6 @@
             "logo": "",
             "type": 7,
             "api": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
-        "id": 16266,
-        "title": "Stade Brestois vs Olympique de Marseille",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Stade Brestois",
-          "teamB": "Olympique de Marseille",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/1715/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/1641/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Finish",
-          "startTime": "2027/01/02 16:00:00 +0000",
-          "endTime": "2027/01/02 18:20:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "beIN SPORTS - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-            "logo": "",
-            "type": 7,
-            "api": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe",
-            "tokenApi": ""
-          },
-          {
-            "title": "beIN SPANISH - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-            "logo": "",
-            "type": 7,
-            "api": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c",
-            "tokenApi": ""
-          },
-          {
-            "title": "NOVA SPORTS - AQ",
-            "link": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
-            "tokenApi": ""
-          },
-          {
-            "title": "HD SERVER ",
-            "link": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4550968_gqzm.m3u8?auth_key=1798907975-0-0-503b8dffd54e1d6ff3baf351417dd100&token=bb5420b86d71bbd0&device=4&platform=rrty",
-            "logo": "",
-            "type": 0,
-            "api": "",
-            "tokenApi": ""
-          },
-          {
-            "title": "LOW SERVER ",
-            "link": "http://193.47.62.55/hls/J999AAAQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "logo": "",
-            "type": 0,
-            "api": "",
             "tokenApi": ""
           }
         ]
@@ -1143,41 +1009,6 @@
             "logo": "",
             "type": 0,
             "api": "",
-            "tokenApi": ""
-          }
-        ]
-      },
-      {
-        "id": 16283,
-        "title": "Al-Qadsiah vs Al-Khaleej",
-        "image": "",
-        "cat": "Football",
-        "eventInfo": {
-          "teamA": "Al-Qadsiah",
-          "teamB": "Al-Khaleej",
-          "teamAFlag": "https://img.sofascore.com/api/v1/team/56027/image",
-          "teamBFlag": "https://img.sofascore.com/api/v1/team/167228/image",
-          "eventName": "Football",
-          "isHot": "0",
-          "Status": "Finish",
-          "startTime": "2027/01/02 16:30:00 +0000",
-          "endTime": "2027/01/02 18:50:00 +0000"
-        },
-        "channels_data": [
-          {
-            "title": "FOX DEPORTES - AQ",
-            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811",
-            "tokenApi": ""
-          },
-          {
-            "title": "FOX SOCCER+ HD",
-            "link": "https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd",
-            "logo": "",
-            "type": 7,
-            "api": "f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f",
             "tokenApi": ""
           }
         ]
