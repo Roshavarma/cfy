@@ -1,6 +1,6 @@
 {
-  "last_updated": "2027-01-02T19:20:50.017735",
-  "event_count": 22,
+  "last_updated": "2027-01-02T19:31:24.766963",
+  "event_count": 43,
   "events": {
     "events": [
       {
@@ -1001,6 +1001,621 @@
           "Status": "Upcoming",
           "startTime": "2027/01/03 08:15:00 +0000",
           "endTime": "2027/01/03 12:15:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "WILLOW - AQ",
+            "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247",
+            "tokenApi": ""
+          },
+          {
+            "title": "WILLOW - ALT",
+            "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+            "logo": "",
+            "type": 7,
+            "api": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247",
+            "tokenApi": ""
+          },
+          {
+            "title": "SKY CRICKET - AQ",
+            "link": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https|user-agent=Mozilla",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "TEN SPORTS HD",
+            "link": "https://live.msnetworks.net/ten-sports/master.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "PTV SPORTS HD",
+            "link": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "EUROSPORT HD",
+            "link": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          },
+          {
+            "title": "TAPMAD - AQ",
+            "link": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8|referer=https://tapmad.com/",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 16284,
+        "title": "Chelsea vs Newcastle United",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "Chelsea",
+          "teamB": "Newcastle United",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/38/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/39/image",
+          "eventName": "Football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2027/01/03 14:00:00 +0000",
+          "endTime": "2027/01/03 16:20:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 16285,
+        "title": "Manchester City vs Tottenham Hotspur",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "Manchester City",
+          "teamB": "Tottenham Hotspur",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/17/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/33/image",
+          "eventName": "Football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2027/01/03 16:30:00 +0000",
+          "endTime": "2027/01/03 18:50:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 16286,
+        "title": "Inter vs Sassuolo",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "Inter",
+          "teamB": "Sassuolo",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/2697/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/2793/image",
+          "eventName": "Football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2027/01/03 11:30:00 +0000",
+          "endTime": "2027/01/03 13:50:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 16287,
+        "title": "Como vs Lecce",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "Como",
+          "teamB": "Lecce",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/2704/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/2689/image",
+          "eventName": "Football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2027/01/03 14:00:00 +0000",
+          "endTime": "2027/01/03 16:20:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 16288,
+        "title": "Udinese vs Atalanta",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "Udinese",
+          "teamB": "Atalanta",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/2695/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/2686/image",
+          "eventName": "Football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2027/01/03 14:00:00 +0000",
+          "endTime": "2027/01/03 16:20:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 16289,
+        "title": "Parma vs SSC Napoli",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "Parma",
+          "teamB": "SSC Napoli",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/2690/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/2714/image",
+          "eventName": "Football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2027/01/03 17:00:00 +0000",
+          "endTime": "2027/01/03 19:20:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 16290,
+        "title": "Bologna vs Juventus",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "Bologna",
+          "teamB": "Juventus",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/2685/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/2687/image",
+          "eventName": "Football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2027/01/03 19:45:00 +0000",
+          "endTime": "2027/01/03 22:05:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 16291,
+        "title": "Villarreal vs Sevilla",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "Villarreal",
+          "teamB": "Sevilla",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/2819/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/2833/image",
+          "eventName": "Football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2027/01/03 13:00:00 +0000",
+          "endTime": "2027/01/03 15:20:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 16292,
+        "title": "Real Madrid vs Getafe",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "Real Madrid",
+          "teamB": "Getafe",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/2829/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/2859/image",
+          "eventName": "Football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2027/01/03 15:15:00 +0000",
+          "endTime": "2027/01/03 17:35:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 16293,
+        "title": "Malaga CF vs Elche",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "M\u00e1laga CF",
+          "teamB": "Elche",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/2830/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/2846/image",
+          "eventName": "Football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2027/01/03 17:30:00 +0000",
+          "endTime": "2027/01/03 19:50:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 16294,
+        "title": "Real Racing Club vs Athletic Club",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "Real Racing Club",
+          "teamB": "Athletic Club",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/2835/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/2825/image",
+          "eventName": "Football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2027/01/03 17:30:00 +0000",
+          "endTime": "2027/01/03 19:50:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 16295,
+        "title": "Celta Vigo vs Deportivo de A Coruna",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "Celta Vigo",
+          "teamB": "Deportivo de A Coru\u00f1a",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/2821/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/2832/image",
+          "eventName": "Football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2027/01/03 20:00:00 +0000",
+          "endTime": "2027/01/03 22:20:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 16296,
+        "title": "Le Mans vs Olympique Lyonnais",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "Le Mans",
+          "teamB": "Olympique Lyonnais",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/1672/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/1649/image",
+          "eventName": "Football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2027/01/03 14:00:00 +0000",
+          "endTime": "2027/01/03 16:20:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 16297,
+        "title": "LOSC Lille vs RC Strasbourg",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "LOSC Lille",
+          "teamB": "RC Strasbourg",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/1643/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/1659/image",
+          "eventName": "Football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2027/01/03 16:15:00 +0000",
+          "endTime": "2027/01/03 18:35:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 16298,
+        "title": "Paris FC vs Le Havre",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "Paris FC",
+          "teamB": "Le Havre",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/6070/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/1662/image",
+          "eventName": "Football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2027/01/03 16:15:00 +0000",
+          "endTime": "2027/01/03 18:35:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 16299,
+        "title": "RC Lens vs Paris Saint-Germain",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "RC Lens",
+          "teamB": "Paris Saint-Germain",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/1648/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/1644/image",
+          "eventName": "Football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2027/01/03 19:45:00 +0000",
+          "endTime": "2027/01/03 22:05:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 16300,
+        "title": "Cordoba vs FC Andorra",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "C\u00f3rdoba",
+          "teamB": "FC Andorra",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/2850/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/324871/image",
+          "eventName": "Football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2027/01/03 13:00:00 +0000",
+          "endTime": "2027/01/03 15:20:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 16301,
+        "title": "Cadiz vs Albacete Balompie",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "C\u00e1diz",
+          "teamB": "Albacete Balompi\u00e9",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/4488/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/2848/image",
+          "eventName": "Football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2027/01/03 15:15:00 +0000",
+          "endTime": "2027/01/03 17:35:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 16302,
+        "title": "UD Las Palmas vs CD Tenerife",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "UD Las Palmas",
+          "teamB": "CD Tenerife",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/6577/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/2822/image",
+          "eventName": "Football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2027/01/03 17:30:00 +0000",
+          "endTime": "2027/01/03 19:50:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 16303,
+        "title": "Real Oviedo vs CD Castellon",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "Real Oviedo",
+          "teamB": "CD Castell\u00f3n",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/2851/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/5067/image",
+          "eventName": "Football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2027/01/03 17:30:00 +0000",
+          "endTime": "2027/01/03 19:50:00 +0000"
+        },
+        "channels_data": [
+          {
+            "title": "Live 1",
+            "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+            "logo": "",
+            "type": 0,
+            "api": "",
+            "tokenApi": ""
+          }
+        ]
+      },
+      {
+        "id": 16304,
+        "title": "Mallorca vs Sporting Gijon",
+        "image": "",
+        "cat": "Football",
+        "eventInfo": {
+          "teamA": "Mallorca",
+          "teamB": "Sporting Gij\u00f3n",
+          "teamAFlag": "https://img.sofascore.com/api/v1/team/2826/image",
+          "teamBFlag": "https://img.sofascore.com/api/v1/team/2852/image",
+          "eventName": "Football",
+          "isHot": "0",
+          "Status": "Upcoming",
+          "startTime": "2027/01/03 20:00:00 +0000",
+          "endTime": "2027/01/03 22:20:00 +0000"
         },
         "channels_data": [
           {
